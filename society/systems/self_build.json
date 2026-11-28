@@ -1,6 +1,6 @@
 {
  "version": 1,
- "cycle_index": 445,
+ "cycle_index": 448,
  "active": {
   "id": "bp_1a40beac596f0ebe",
   "signature": "1a40beac596f0ebe",
@@ -165,7 +165,7 @@
  },
  "macros": {},
  "last_run": {
-  "cycle_id": "20261128T214106Z_90f5e4",
+  "cycle_id": "20261128T215833Z_053cf6",
   "blueprint": "bp_1a40beac596f0ebe",
   "ran": [
    {
@@ -174,29 +174,29 @@
     "actions": 1,
     "counts": {
      "expressions": 260,
-     "fitted": 140,
-     "duplicate": 8,
-     "trivial_formal": 11,
-     "trivial_shuffle_null": 2,
-     "trivial_idle_part": 19,
-     "trivial_implied_parts": 55,
-     "trivial_shared_operand": 4,
+     "fitted": 123,
+     "duplicate": 9,
+     "trivial_formal": 7,
+     "trivial_shuffle_null": 0,
+     "trivial_idle_part": 24,
+     "trivial_implied_parts": 48,
+     "trivial_shared_operand": 5,
      "trivial_growth_dominance": 0,
      "trivial_case_split": 0,
-     "trivial_parity_rules": 10,
+     "trivial_parity_rules": 8,
      "trivial_running_sum_tail": 0,
-     "trivial_basic_inequality": 4,
+     "trivial_basic_inequality": 0,
      "trivial_rewrite_closure": 0,
      "trivial_digit_rule": 0,
      "expected_by_closure": 8,
-     "loose_inequality": 1,
-     "tested": 18,
-     "survived": 13,
-     "falsified": 5,
+     "loose_inequality": 0,
+     "tested": 15,
+     "survived": 11,
+     "falsified": 4,
      "machine_checked": 8,
      "surprises": 0,
      "known_result": 0,
-     "oeis_known": 1,
+     "oeis_known": 0,
      "oeis_unchecked": 3,
      "retested": 0,
      "false_surprises": 0
@@ -204,10 +204,10 @@
    }
   ],
   "actions": 1,
-  "cpu_s": 1.989
+  "cpu_s": 2.684
  },
  "last_skip": {
-  "cycle_id": "20261128T214106Z_90f5e4",
+  "cycle_id": "20261128T215833Z_053cf6",
   "reason": "no_candidate_passed_self_test",
   "rejected": [
    {
@@ -277,7 +277,7 @@
  "inconclusive_count": 4,
  "voided_count": 18,
  "heal_turn": null,
- "last_propose_cycle": "20261128T214106Z_90f5e4",
+ "last_propose_cycle": "20261128T215833Z_053cf6",
  "operator_stats": {
   "add": {
    "tried": 3,

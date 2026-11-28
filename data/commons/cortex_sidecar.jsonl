@@ -1594,3 +1594,6 @@
 {"ts": "2026-11-28T21:32:54Z", "cycle_id": "20261128T213015Z_b00d37", "drift": 0.073757, "memory_reuse": 0.75, "inform_only": true, "durable_accept": false}
 {"ts": "2026-11-28T21:38:57Z", "cycle_id": "20261128T213634Z_5bb21a", "drift": 0.074054, "memory_reuse": 0.75, "inform_only": true, "durable_accept": false}
 {"ts": "2026-11-28T21:43:28Z", "cycle_id": "20261128T214106Z_90f5e4", "drift": 0.073831, "memory_reuse": 0.75, "inform_only": true, "durable_accept": false}
+{"ts": "2026-11-28T21:50:39Z", "cycle_id": "20261128T214800Z_3b7f39", "drift": 0.073646, "memory_reuse": 0.75, "inform_only": true, "durable_accept": false}
+{"ts": "2026-11-28T21:55:59Z", "cycle_id": "20261128T215313Z_3d0124", "drift": 0.073807, "memory_reuse": 0.75, "inform_only": true, "durable_accept": false}
+{"ts": "2026-11-28T22:01:22Z", "cycle_id": "20261128T215833Z_053cf6", "drift": 0.073646, "memory_reuse": 0.75, "inform_only": true, "durable_accept": false}
