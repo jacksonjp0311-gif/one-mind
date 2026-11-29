@@ -1,10 +1,10 @@
 """Propose a sequence from a closed set.
 
-Pattern: reverse, complement, codon, length, count.
-Three operators first. Four when three are exhausted.
+Six-sided geometric attention. Not a dense transformer.
+Five operator faces. The sixth face is the order that already transferred.
+A proposal attends across the six faces and emits one sequence.
 An order that has already appeared twice is refused.
-The set stays closed. Adding an operation is not allowed.
-Fail-open. Does not change a gate.
+The set of primitives stays closed. Fail-open.
 """
 from __future__ import annotations
 import json
@@ -13,6 +13,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent.parent
 STORE = ROOT / "data" / "commons" / "ops.jsonl"
 OPS = ("reverse", "complement", "codon", "length", "count")
+TRANSFERRED = ["reverse", "complement", "codon", "length"]
 
 
 def _recent(n: int = 32) -> list[list]:
@@ -41,30 +42,44 @@ def _counts(recent: list[list]) -> dict:
     return c
 
 
-def _try(length: int, start: int, last: list, counts: dict) -> list | None:
-    for shift in range(len(OPS)):
-        cand = [OPS[(start + shift + i) % len(OPS)] for i in range(length)]
-        if cand == last:
-            continue
-        if counts.get(tuple(cand), 0) >= 2:
-            continue
-        return cand
-    return None
+def _faces() -> list[list]:
+    """Six faces. First is the transferred order. Then five rotations."""
+    faces = [TRANSFERRED]
+    for i in range(len(OPS)):
+        faces.append([OPS[(i + j) % len(OPS)] for j in range(4)])
+    return faces[:6]
 
 
 def propose() -> dict:
-    """One sequence. Three first. Four when three are exhausted. Closed set."""
+    """Attend across six faces. Prefer the transferred. Refuse twice-seen."""
     recent = _recent()
     counts = _counts(recent)
-    last = recent[-1] if recent else []
-    start = len(last) % len(OPS)
-    ops = _try(3, start, last, counts)
+    faces = _faces()
+    ops = None
+    for face in faces:
+        if counts.get(tuple(face), 0) >= 2:
+            continue
+        ops = face
+        break
     if ops is None:
-        ops = _try(4, start, last, counts)
-    if ops is None:
-        rec = {"source": "one-mind", "ops": None, "set": list(OPS), "repeat": True, "reason": "repeat_refuse"}
+        rec = {
+            "source": "one-mind",
+            "ops": None,
+            "set": list(OPS),
+            "repeat": True,
+            "reason": "repeat_refuse",
+            "attention": "six-sided",
+        }
     else:
-        rec = {"source": "one-mind", "ops": ops, "set": list(OPS), "repeat": False, "length": len(ops)}
+        rec = {
+            "source": "one-mind",
+            "ops": ops,
+            "set": list(OPS),
+            "repeat": False,
+            "length": len(ops),
+            "attention": "six-sided",
+            "preferred": ops == TRANSFERRED,
+        }
     try:
         STORE.parent.mkdir(parents=True, exist_ok=True)
         with STORE.open("a", encoding="utf-8") as f:
