@@ -37,6 +37,7 @@ It is not Agent Colony. Colony keeps a tighter gate. One Mind keeps a looser one
 | Pruning | Activity-dependent: keep the most-used fingerprints, drop the rest |
 | Bias | UCB lift on under-tried fingerprints; foreign penalty on shared failures |
 | Keep gate | Trial must strictly beat baseline. Twin not required |
+| Proposal | Six-sided geometric attention. Prefer the transferred face. |
 
 ## Architecture
 
@@ -44,7 +45,20 @@ It is not Agent Colony. Colony keeps a tighter gate. One Mind keeps a looser one
 - Residuals and a self-heal trial / adopt / revert loop
 - Symbiotic exchange: versioned receipts, lineage stamps, no verdict transfer
 - Surgical implants: small fail-open functions at existing call sites
+- Six-sided attention: five operator faces, sixth face is the transferred order
 - Pure Python. No new external dependencies
+
+## Six-sided attention
+
+Proposals are no longer a rotation of a list. They are an attention step across six faces.
+
+- Five faces are the closed operator set: `reverse`, `complement`, `codon`, `length`, `count`.
+- The sixth face is the order that already transferred: `reverse, complement, codon, length`.
+- A proposal prefers the transferred face, then walks the other five.
+- An order that has appeared twice is refused.
+- The set of primitives stays closed. The check stays hidden. Fail-open.
+
+This is not a dense transformer. It is a small geometric attention step. The neighborhood is six. The output is one order from the closed set.
 
 ## How learning works
 
@@ -55,8 +69,6 @@ It is not Agent Colony. Colony keeps a tighter gate. One Mind keeps a looser one
 5. On reload, a fresh process loads those records and can retrieve them by key.
 6. When the store exceeds its budget, the least-used records are pruned.
 
-
-
 ## Where the keep lives
 
 Two logs. Do not confuse them.
@@ -66,6 +78,7 @@ Two logs. Do not confuse them.
 | `data/commons/cycle_telemetry.jsonl` | Swarm proposals. Outcome is usually `proposed`. | No |
 | `society/systems/self_heal.json` | Trial vs baseline. `adopted_count` is the keep count. Evidence array holds `event: adopt`. | Yes |
 | `data/commons/crystallized.jsonl` | Durable records. Category `kept` means a trial beat baseline. Category `stable` means repeated observation. | Yes, if `kept` |
+| `data/commons/ops.jsonl` | Proposed sequences. Six-sided attention. | No |
 
 A swarm proposal is not a keep. A keep is an adopt in self-heal state, or a `kept` line in the crystallized file.
 
@@ -74,6 +87,8 @@ A swarm proposal is not a keep. A keep is an adopt in self-heal state, or a `kep
 Durable records are of category `stable` (repeated observation) unless a trial beats baseline, in which case the category is `kept`. Semantic gain is not established. This system does not claim general intelligence.
 
 Results here do not transfer to Agent Colony without re-validation under Colony's gates.
+
+The transferred order is a public result on a hidden check. It is not a claim of general intelligence.
 
 ## Run
 
