@@ -16,7 +16,7 @@ AGI, not a novel theorem, and not a breakthrough claim.
 - Proposed this snapshot: **11**
 - Waiting on a twin judgment: **0**
 - Hive decision deferred **10** times (`set_knob:direction=up:name=park_cycles:value=12`), waiting on a clean 6-cycle window (same Wilson 700‰ gate).
-- Hive shadow picks: resolved 20, correct 0, pending 180, accuracy 0‰
+- Hive shadow picks: resolved 17, correct 0, pending 183, accuracy 0‰
 
 ## Per method card
 
