@@ -1,7 +1,7 @@
 {
  "version": 1,
- "cycle_index": 454,
- "last_refill_index": 436,
+ "cycle_index": 457,
+ "last_refill_index": 457,
  "done_pages": {
   "4453a00f513ccdb5": {
    "cycle_id": "20261116T012311Z_c7865a",
@@ -2210,6 +2210,38 @@
   "ffc8a18f0ee82307": {
    "cycle_id": "20261128T140649Z_8df3a2",
    "n_hits": 10
+  },
+  "c8eca196053d3941": {
+   "cycle_id": "20261129T120050Z_7b5749",
+   "n_hits": 10
+  },
+  "68146ae29ab198d8": {
+   "cycle_id": "20261129T120050Z_7b5749",
+   "n_hits": 10
+  },
+  "3b84f49ef7c43b96": {
+   "cycle_id": "20261129T120050Z_7b5749",
+   "n_hits": 10
+  },
+  "20962ded4b866295": {
+   "cycle_id": "20261129T120050Z_7b5749",
+   "n_hits": 10
+  },
+  "e9f58af2a566e528": {
+   "cycle_id": "20261129T120050Z_7b5749",
+   "n_hits": 10
+  },
+  "78e00a934c2762f7": {
+   "cycle_id": "20261129T120050Z_7b5749",
+   "n_hits": 8
+  },
+  "d62e382c6a2a5c62": {
+   "cycle_id": "20261129T120050Z_7b5749",
+   "n_hits": 8
+  },
+  "155470047d0ec260": {
+   "cycle_id": "20261129T120050Z_7b5749",
+   "n_hits": 10
   }
  },
  "rejected": {
@@ -2417,41 +2449,80 @@
   "A027483": "20261128T052759Z_720c5e",
   "A217539": "20261128T140649Z_8df3a2",
   "A301877": "20261128T140649Z_8df3a2",
-  "A135334": "20261128T140649Z_8df3a2"
+  "A135334": "20261128T140649Z_8df3a2",
+  "A294527": "20261129T120050Z_7b5749",
+  "A118974": "20261129T120050Z_7b5749",
+  "A032191": "20261129T120050Z_7b5749",
+  "A128723": "20261129T120050Z_7b5749"
  },
- "refills": 69,
- "added": 282,
+ "refills": 70,
+ "added": 292,
  "last": {
-  "cycle_id": "20261128T140649Z_8df3a2",
-  "open_before": 6,
+  "cycle_id": "20261129T120050Z_7b5749",
+  "open_before": 7,
   "pages_read": 8,
-  "requests": 14,
+  "requests": 22,
   "new": [
    {
-    "id": "oc_A114590_0",
+    "id": "oc_A119012_0",
     "form": "relation",
     "definition": false
    },
    {
-    "id": "oc_A071684_0",
+    "id": "oc_A127154_0",
     "form": "relation",
     "definition": false
    },
    {
-    "id": "oc_A128750_0",
+    "id": "oc_A128726_0",
     "form": "relation",
+    "definition": false
+   },
+   {
+    "id": "oc_A208598_0",
+    "form": "gf",
+    "definition": false
+   },
+   {
+    "id": "oc_A208599_0",
+    "form": "gf",
+    "definition": false
+   },
+   {
+    "id": "oc_A208600_0",
+    "form": "gf",
+    "definition": false
+   },
+   {
+    "id": "oc_A208601_0",
+    "form": "gf",
+    "definition": false
+   },
+   {
+    "id": "oc_A208827_0",
+    "form": "gf",
+    "definition": false
+   },
+   {
+    "id": "oc_A208826_0",
+    "form": "gf",
+    "definition": false
+   },
+   {
+    "id": "oc_A208971_0",
+    "form": "gf",
     "definition": false
    }
   ],
   "stats": {
-   "entries": 27,
-   "resolved_skipped": 2,
-   "keyword_skipped": 0,
-   "statements": 34,
-   "parsed": 7,
-   "no_bfile": 3,
-   "fails_on_data": 1,
-   "kept": 3,
+   "entries": 64,
+   "resolved_skipped": 6,
+   "keyword_skipped": 15,
+   "statements": 79,
+   "parsed": 24,
+   "no_bfile": 2,
+   "fails_on_data": 2,
+   "kept": 10,
    "def_candidates": 0
   }
  }

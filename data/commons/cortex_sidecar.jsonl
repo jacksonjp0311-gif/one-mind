@@ -1606,3 +1606,6 @@
 {"ts": "2026-11-29T11:30:09Z", "cycle_id": "20261129T112619Z_fdb141", "drift": 0.073659, "memory_reuse": 0.75, "inform_only": true, "durable_accept": false}
 {"ts": "2026-11-29T11:39:02Z", "cycle_id": "20261129T113554Z_700ab5", "drift": 0.073696, "memory_reuse": 0.75, "inform_only": true, "durable_accept": false}
 {"ts": "2026-11-29T11:45:01Z", "cycle_id": "20261129T114157Z_bbb3d1", "drift": 0.073659, "memory_reuse": 0.75, "inform_only": true, "durable_accept": false}
+{"ts": "2026-11-29T11:52:51Z", "cycle_id": "20261129T115011Z_768596", "drift": 0.073659, "memory_reuse": 0.75, "inform_only": true, "durable_accept": false}
+{"ts": "2026-11-29T11:58:13Z", "cycle_id": "20261129T115526Z_2c5193", "drift": 0.07372, "memory_reuse": 0.75, "inform_only": true, "durable_accept": false}
+{"ts": "2026-11-29T12:03:37Z", "cycle_id": "20261129T120050Z_7b5749", "drift": 0.073671, "memory_reuse": 0.75, "inform_only": true, "durable_accept": false}
