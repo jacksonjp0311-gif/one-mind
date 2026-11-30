@@ -33,3 +33,4 @@
 {"id": "oc_A303539_0", "anum": "A303539", "form": "relation", "depth": 10000, "bfile_hi": 10000, "beyond": false, "status": "holds_on_range", "cycle_id": "20261113T000751Z_5db176"}
 {"id": "oc_A234347_0", "anum": "A234347", "form": "relation", "depth": 3000, "bfile_hi": 3000, "beyond": false, "status": "holds_on_range", "cycle_id": "20261113T000751Z_5db176"}
 {"id": "oc_A097192_0", "anum": "A097192", "form": "relation", "depth": 695, "bfile_hi": 695, "beyond": false, "status": "holds_on_range", "cycle_id": "20261113T000751Z_5db176"}
+{"id": "oc_A027028_0", "anum": "A027028", "form": "relation", "depth": 750, "bfile_hi": 750, "beyond": false, "status": "holds_on_range", "cycle_id": "20261113T000751Z_5db176"}
