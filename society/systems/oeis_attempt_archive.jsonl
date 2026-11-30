@@ -29,3 +29,5 @@
 {"id": "oc_A027174_0", "anum": "A027174", "form": "relation", "depth": 1600, "bfile_hi": 1600, "beyond": false, "status": "holds_on_range", "cycle_id": "20261112T235052Z_b5a736"}
 {"id": "oc_A234344_0", "anum": "A234344", "form": "relation", "depth": 7000, "bfile_hi": 7000, "beyond": false, "status": "holds_on_range", "cycle_id": "20261112T235052Z_b5a736"}
 {"id": "oc_A165125_0", "anum": "A165125", "form": "relation", "depth": 70, "bfile_hi": 70, "beyond": false, "status": "holds_on_range", "cycle_id": "20261113T000751Z_5db176"}
+{"id": "oc_A165027_0", "anum": "A165027", "form": "relation", "depth": 200, "bfile_hi": 200, "beyond": false, "status": "holds_on_range", "cycle_id": "20261113T000751Z_5db176"}
+{"id": "oc_A303539_0", "anum": "A303539", "form": "relation", "depth": 10000, "bfile_hi": 10000, "beyond": false, "status": "holds_on_range", "cycle_id": "20261113T000751Z_5db176"}

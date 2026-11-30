@@ -1,5 +1,5 @@
 {
-  "ts": "2026-11-29T20:10:19Z",
+  "ts": "2026-11-30T01:48:58Z",
   "version": 1,
   "mile": "spark3-port",
   "feeds": {
@@ -8,52 +8,52 @@
       "ok": true,
       "note": "ok",
       "count": 64,
-      "latest": -6.475882476355131,
+      "latest": -6.4398494682826835,
       "unit": "log10 W/m^2",
       "source_url": "https://services.swpc.noaa.gov/json/goes/primary/xrays-1-day.json",
       "items": [
         {
-          "t": "2026-11-29T20:04:00Z",
-          "v": -8.49305732954458
+          "t": "2026-11-30T01:42:00Z",
+          "v": -8.623176889651763
         },
         {
-          "t": "2026-11-29T20:04:00Z",
-          "v": -6.4818176549699436
+          "t": "2026-11-30T01:42:00Z",
+          "v": -6.434797768454564
         },
         {
-          "t": "2026-11-29T20:05:00Z",
+          "t": "2026-11-30T01:43:00Z",
           "v": -9.000000012282687
         },
         {
-          "t": "2026-11-29T20:05:00Z",
-          "v": -6.483087733127938
+          "t": "2026-11-30T01:43:00Z",
+          "v": -6.437494874744655
         },
         {
-          "t": "2026-11-29T20:06:00Z",
+          "t": "2026-11-30T01:44:00Z",
+          "v": -8.560651911402351
+        },
+        {
+          "t": "2026-11-30T01:44:00Z",
+          "v": -6.438867197463395
+        },
+        {
+          "t": "2026-11-30T01:45:00Z",
           "v": -9.000000012282687
         },
         {
-          "t": "2026-11-29T20:06:00Z",
-          "v": -6.4807979486266145
-        },
-        {
-          "t": "2026-11-29T20:07:00Z",
-          "v": -9.000000012282687
-        },
-        {
-          "t": "2026-11-29T20:07:00Z",
-          "v": -6.475882476355131
+          "t": "2026-11-30T01:45:00Z",
+          "v": -6.4398494682826835
         }
       ],
       "live": true,
-      "ts": "2026-11-29T20:10:19Z"
+      "ts": "2026-11-30T01:48:58Z"
     },
     "openmeteo_series": {
       "feed": "pulsemesh_openmeteo",
       "ok": true,
-      "note": "mem_ttl:cached_last_good_after:HTTPError: HTTP Error 429: Too Many Requests",
+      "note": "mem_ttl:ok",
       "count": 48,
-      "latest": 8.4,
+      "latest": 5.6,
       "unit": "°C",
       "variable": "temperature_2m",
       "lat": 40.71,
@@ -61,101 +61,101 @@
       "source_url": "https://api.open-meteo.com/v1/forecast?latitude=40.71&longitude=-74.01&hourly=temperature_2m&past_days=1&forecast_days=1&timezone=UTC",
       "items": [
         {
-          "t": "2026-11-28T00:00",
-          "v": 8.0
+          "t": "2026-11-29T00:00",
+          "v": 8.1
         },
         {
-          "t": "2026-11-28T01:00",
-          "v": 7.7
+          "t": "2026-11-29T01:00",
+          "v": 7.5
         },
         {
-          "t": "2026-11-28T02:00",
-          "v": 7.8
+          "t": "2026-11-29T02:00",
+          "v": 7.3
         },
         {
-          "t": "2026-11-28T03:00",
-          "v": 7.0
+          "t": "2026-11-29T03:00",
+          "v": 7.1
         },
         {
-          "t": "2026-11-28T04:00",
+          "t": "2026-11-29T04:00",
+          "v": 6.9
+        },
+        {
+          "t": "2026-11-29T05:00",
+          "v": 6.7
+        },
+        {
+          "t": "2026-11-29T06:00",
           "v": 6.5
         },
         {
-          "t": "2026-11-28T05:00",
-          "v": 6.2
-        },
-        {
-          "t": "2026-11-28T06:00",
-          "v": 6.8
-        },
-        {
-          "t": "2026-11-28T07:00",
-          "v": 6.0
+          "t": "2026-11-29T07:00",
+          "v": 6.3
         }
       ],
       "live": false,
       "cached": true,
-      "ts": "2026-11-29T20:10:19Z"
+      "ts": "2026-11-30T01:48:58Z"
     },
     "usgs_quakes": {
       "feed": "pulsemesh_usgs_quakes",
       "ok": true,
       "note": "ok",
       "count": 100,
-      "latest": 3.5,
+      "latest": 3.25,
       "items": [
         {
+          "mag": 3.25,
+          "place": "81 km W of Petrolia, CA",
+          "time": 1795995466500,
+          "source": "usgs"
+        },
+        {
+          "mag": 3.52,
+          "place": "35 km NE of Miches, Dominican Republic",
+          "time": 1795991773190,
+          "source": "usgs"
+        },
+        {
+          "mag": 4.9,
+          "place": "105 km ENE of Georgetown, Saint Helena",
+          "time": 1795988899654,
+          "source": "usgs"
+        },
+        {
+          "mag": 3.1,
+          "place": "36 km NW of Toyah, Texas",
+          "time": 1795987644702,
+          "source": "usgs"
+        },
+        {
+          "mag": 5.2,
+          "place": "173 km NW of Sola, Vanuatu",
+          "time": 1795984147811,
+          "source": "usgs"
+        },
+        {
+          "mag": 3.2,
+          "place": "14 km NNE of Milford, Utah",
+          "time": 1795983172850,
+          "source": "usgs"
+        },
+        {
+          "mag": 4.6,
+          "place": "5 km SSW of Bayano, Panama",
+          "time": 1795980762642,
+          "source": "usgs"
+        },
+        {
           "mag": 3.5,
-          "place": "6 km WSW of Manhattan Beach, CA",
-          "time": 1795909346410,
-          "source": "usgs"
-        },
-        {
-          "mag": 4.8,
-          "place": "204 km E of Sola, Vanuatu",
-          "time": 1795908696279,
-          "source": "usgs"
-        },
-        {
-          "mag": 2.51,
-          "place": "7 km WSW of Hermosa Beach, CA",
-          "time": 1795908582720,
-          "source": "usgs"
-        },
-        {
-          "mag": 2.6,
-          "place": "7 km WSW of Hermosa Beach, CA",
-          "time": 1795907758190,
-          "source": "usgs"
-        },
-        {
-          "mag": 4.2,
-          "place": "53 km E of Khorugh, Tajikistan",
-          "time": 1795906900538,
-          "source": "usgs"
-        },
-        {
-          "mag": 2.6,
-          "place": "74 km WNW of Petersville, Alaska",
-          "time": 1795906762750,
-          "source": "usgs"
-        },
-        {
-          "mag": 4.4,
-          "place": "19 km ENE of Kuji, Japan",
-          "time": 1795906001214,
-          "source": "usgs"
-        },
-        {
-          "mag": 3.93,
-          "place": "8 km WSW of Manhattan Beach, CA",
-          "time": 1795904876350,
+          "place": "124 km WSW of Adak, Alaska",
+          "time": 1795974790603,
           "source": "usgs"
         }
       ],
       "live": true,
-      "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-11-22&endtime=2026-11-29&minmagnitude=2.5&orderby=time&limit=100",
-      "ts": "2026-11-29T20:10:19Z"
+      "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-11-23&endtime=2026-11-30&minmagnitude=2.5&orderby=time&limit=100",
+      "ts": "2026-11-30T01:48:58Z"
     },
     "system_stat": {
       "feed": "pulsemesh_system_stat",
@@ -164,48 +164,48 @@
       "count": 4,
       "items": [
         {
-          "load1": 0.08447265625,
-          "disk_free_percent": 61.69234020957366,
-          "process_count": 180,
-          "uptime_hours": 0.3069611111111111,
-          "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.43",
-          "node": "ip-10-0-128-54",
+          "load1": 0.82861328125,
+          "disk_free_percent": 59.326309454810186,
+          "process_count": 159,
+          "uptime_hours": 0.3058666666666666,
+          "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+          "node": "runnervm3lb7s",
           "source": "system_stat"
         }
       ],
-      "latest_load1": 0.08447265625,
+      "latest_load1": 0.82861328125,
       "live": true,
-      "ts": "2026-11-29T20:10:19Z"
+      "ts": "2026-11-30T01:48:58Z"
     },
     "tcp_probe": {
       "feed": "pulsemesh_tcp_probe",
       "ok": true,
       "note": "ok=4/4 host=1.1.1.1:443",
       "count": 4,
-      "latest_ms": 1.9528959999206563,
-      "mean_ms": 2.247511250061507,
+      "latest_ms": 8.877843999925972,
+      "mean_ms": 8.827101999997922,
       "items": [
         {
           "probe": 0,
-          "ms": 2.3755540000820474
+          "ms": 8.942570000044725
         },
         {
           "probe": 1,
-          "ms": 2.453292000154761
+          "ms": 8.871815000020433
         },
         {
           "probe": 2,
-          "ms": 2.208303000088563
+          "ms": 8.616179000000557
         },
         {
           "probe": 3,
-          "ms": 1.9528959999206563
+          "ms": 8.877843999925972
         }
       ],
       "live": true,
       "host": "1.1.1.1",
       "port": 443,
-      "ts": "2026-11-29T20:10:19Z"
+      "ts": "2026-11-30T01:48:58Z"
     }
   },
   "feed_health": {
@@ -216,7 +216,7 @@
     },
     "openmeteo_series": {
       "ok": true,
-      "note": "mem_ttl:cached_last_good_after:HTTPError: HTTP Error 429: Too Many Requests",
+      "note": "mem_ttl:ok",
       "count": 48
     },
     "usgs_quakes": {
@@ -238,10 +238,10 @@
   "cross_domain_patterns": [
     {
       "kind": "pulsemesh_local_ops_health",
-      "summary": "Local system_stat load1=0.08447265625 tcp_probe mean_ms=2.247511250061507 ok=True. Ops health for actuation throttle debates — not consciousness.",
+      "summary": "Local system_stat load1=0.82861328125 tcp_probe mean_ms=8.827101999997922 ok=True. Ops health for actuation throttle debates — not consciousness.",
       "signals": {
-        "load1": 0.08447265625,
-        "probe_ms": 2.247511250061507,
+        "load1": 0.82861328125,
+        "probe_ms": 8.827101999997922,
         "probe_ok": true
       },
       "domains": [
