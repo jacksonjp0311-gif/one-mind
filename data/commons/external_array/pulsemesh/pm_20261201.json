@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-01T00:32:19Z",
+  "ts": "2026-12-01T14:47:20Z",
   "version": 1,
   "mile": "spark3-port",
   "feeds": {
@@ -8,52 +8,52 @@
       "ok": true,
       "note": "ok",
       "count": 64,
-      "latest": -6.47429646907462,
+      "latest": -6.348586028730748,
       "unit": "log10 W/m^2",
       "source_url": "https://services.swpc.noaa.gov/json/goes/primary/xrays-1-day.json",
       "items": [
         {
-          "t": "2026-12-01T00:26:00Z",
-          "v": -9.000000012282687
+          "t": "2026-12-01T14:41:00Z",
+          "v": -7.914164822991214
         },
         {
-          "t": "2026-12-01T00:26:00Z",
-          "v": -6.47857040277417
+          "t": "2026-12-01T14:41:00Z",
+          "v": -6.34432875551983
         },
         {
-          "t": "2026-12-01T00:27:00Z",
-          "v": -9.000000012282687
+          "t": "2026-12-01T14:42:00Z",
+          "v": -8.036723908998862
         },
         {
-          "t": "2026-12-01T00:27:00Z",
-          "v": -6.482958231096217
+          "t": "2026-12-01T14:42:00Z",
+          "v": -6.344793413827567
         },
         {
-          "t": "2026-12-01T00:28:00Z",
-          "v": -9.000000012282687
+          "t": "2026-12-01T14:43:00Z",
+          "v": -8.05124601223173
         },
         {
-          "t": "2026-12-01T00:28:00Z",
-          "v": -6.480115818019824
+          "t": "2026-12-01T14:43:00Z",
+          "v": -6.349219580021967
         },
         {
-          "t": "2026-12-01T00:29:00Z",
-          "v": -9.000000012282687
+          "t": "2026-12-01T14:44:00Z",
+          "v": -7.986585724804351
         },
         {
-          "t": "2026-12-01T00:29:00Z",
-          "v": -6.47429646907462
+          "t": "2026-12-01T14:44:00Z",
+          "v": -6.348586028730748
         }
       ],
       "live": true,
-      "ts": "2026-12-01T00:32:19Z"
+      "ts": "2026-12-01T14:47:20Z"
     },
     "openmeteo_series": {
       "feed": "pulsemesh_openmeteo",
       "ok": true,
-      "note": "mem_ttl:cached_last_good_after:HTTPError: HTTP Error 503: Service Unavailable",
+      "note": "mem_ttl:ok",
       "count": 48,
-      "latest": 3.8,
+      "latest": 5.2,
       "unit": "°C",
       "variable": "temperature_2m",
       "lat": 40.71,
@@ -95,31 +95,37 @@
       ],
       "live": false,
       "cached": true,
-      "ts": "2026-12-01T00:32:19Z"
+      "ts": "2026-12-01T14:47:20Z"
     },
     "usgs_quakes": {
       "feed": "pulsemesh_usgs_quakes",
       "ok": true,
       "note": "ok",
       "count": 100,
-      "latest": 4.4,
+      "latest": 4.2,
       "items": [
         {
-          "mag": 4.4,
-          "place": "279 km ESE of Attu Station, Alaska",
-          "time": 1796082939254,
-          "source": "usgs"
-        },
-        {
-          "mag": 4.4,
+          "mag": 4.2,
           "place": "275 km ESE of Attu Station, Alaska",
-          "time": 1796081995625,
+          "time": 1796082940615,
           "source": "usgs"
         },
         {
-          "mag": 4.8,
-          "place": "108 km ESE of Pangai, Tonga",
-          "time": 1796081377147,
+          "mag": 4.4,
+          "place": "268 km ESE of Attu Station, Alaska",
+          "time": 1796081996734,
+          "source": "usgs"
+        },
+        {
+          "mag": 4.9,
+          "place": "121 km ESE of Pangai, Tonga",
+          "time": 1796081377093,
+          "source": "usgs"
+        },
+        {
+          "mag": 2.6,
+          "place": "23 km ESE of Eagle Village, Alaska",
+          "time": 1796077964458,
           "source": "usgs"
         },
         {
@@ -131,13 +137,13 @@
         {
           "mag": 5.0,
           "place": "South Sandwich Islands region",
-          "time": 1796075555625,
+          "time": 1796075557421,
           "source": "usgs"
         },
         {
-          "mag": 3.6,
-          "place": "299 km ESE of Attu Station, Alaska",
-          "time": 1796075189847,
+          "mag": 3.5,
+          "place": "298 km ESE of Attu Station, Alaska",
+          "time": 1796075189370,
           "source": "usgs"
         },
         {
@@ -145,17 +151,11 @@
           "place": "Rat Islands, Aleutian Islands, Alaska",
           "time": 1796070524837,
           "source": "usgs"
-        },
-        {
-          "mag": 5.2,
-          "place": "269 km ESE of Attu Station, Alaska",
-          "time": 1796070258219,
-          "source": "usgs"
         }
       ],
       "live": true,
       "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-11-24&endtime=2026-12-01&minmagnitude=2.5&orderby=time&limit=100",
-      "ts": "2026-12-01T00:32:19Z"
+      "ts": "2026-12-01T14:47:20Z"
     },
     "system_stat": {
       "feed": "pulsemesh_system_stat",
@@ -164,48 +164,48 @@
       "count": 4,
       "items": [
         {
-          "load1": 0.56396484375,
-          "disk_free_percent": 59.32060917564714,
-          "process_count": 162,
-          "uptime_hours": 0.29838611111111113,
+          "load1": 0.77392578125,
+          "disk_free_percent": 59.31945696344729,
+          "process_count": 158,
+          "uptime_hours": 0.3048305555555556,
           "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
           "node": "runnervm3lb7s",
           "source": "system_stat"
         }
       ],
-      "latest_load1": 0.56396484375,
+      "latest_load1": 0.77392578125,
       "live": true,
-      "ts": "2026-12-01T00:32:19Z"
+      "ts": "2026-12-01T14:47:20Z"
     },
     "tcp_probe": {
       "feed": "pulsemesh_tcp_probe",
       "ok": true,
       "note": "ok=4/4 host=1.1.1.1:443",
       "count": 4,
-      "latest_ms": 5.900440000004892,
-      "mean_ms": 6.313310999985333,
+      "latest_ms": 8.63681800001359,
+      "mean_ms": 6.414981499972328,
       "items": [
         {
           "probe": 0,
-          "ms": 5.797705000077258
+          "ms": 5.785335999917152
         },
         {
           "probe": 1,
-          "ms": 6.018848999929105
+          "ms": 5.868071999884705
         },
         {
           "probe": 2,
-          "ms": 7.536249999930078
+          "ms": 5.369700000073863
         },
         {
           "probe": 3,
-          "ms": 5.900440000004892
+          "ms": 8.63681800001359
         }
       ],
       "live": true,
       "host": "1.1.1.1",
       "port": 443,
-      "ts": "2026-12-01T00:32:19Z"
+      "ts": "2026-12-01T14:47:20Z"
     }
   },
   "feed_health": {
@@ -216,7 +216,7 @@
     },
     "openmeteo_series": {
       "ok": true,
-      "note": "mem_ttl:cached_last_good_after:HTTPError: HTTP Error 503: Service Unavailable",
+      "note": "mem_ttl:ok",
       "count": 48
     },
     "usgs_quakes": {
@@ -238,10 +238,10 @@
   "cross_domain_patterns": [
     {
       "kind": "pulsemesh_local_ops_health",
-      "summary": "Local system_stat load1=0.56396484375 tcp_probe mean_ms=6.313310999985333 ok=True. Ops health for actuation throttle debates — not consciousness.",
+      "summary": "Local system_stat load1=0.77392578125 tcp_probe mean_ms=6.414981499972328 ok=True. Ops health for actuation throttle debates — not consciousness.",
       "signals": {
-        "load1": 0.56396484375,
-        "probe_ms": 6.313310999985333,
+        "load1": 0.77392578125,
+        "probe_ms": 6.414981499972328,
         "probe_ok": true
       },
       "domains": [

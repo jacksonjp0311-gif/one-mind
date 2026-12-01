@@ -1,7 +1,7 @@
 {
-  "ts": "2026-12-01T00:35:01Z",
+  "ts": "2026-12-01T14:49:41Z",
   "view_only": true,
-  "n_considered": 181,
+  "n_considered": 182,
   "n_meet_bar": 36,
   "n_groups": 27,
   "n_authored_groups": 23,
@@ -582,8 +582,8 @@
     }
   ],
   "hunt_shadow": {
-    "ts": "2026-12-01T00:35:01Z",
-    "cycle_id": "20261201T002819Z_3fbe70",
+    "ts": "2026-12-01T14:49:41Z",
+    "cycle_id": "20261201T144411Z_d5c768",
     "mode": "report_only",
     "guidance": {
       "mode": "shadow",
@@ -790,10 +790,10 @@
     }
   },
   "excluded_reasons": {
-    "status": 96,
+    "status": 97,
     "target_unresolved": 102,
     "novelty_killed": 26,
-    "no_oracle_pass_in_own_cycle": 26,
+    "no_oracle_pass_in_own_cycle": 27,
     "hearing": 2,
     "oracle_killed_in_own_cycle": 8
   },
@@ -804,5 +804,5 @@
     "building_blocks": "novelty=0 for ranking; listed separately"
   },
   "note": "View only. Does not authorize or change anything. Only James authorizes.",
-  "cycle_id": "20261201T002819Z_3fbe70"
+  "cycle_id": "20261201T144411Z_d5c768"
 }
