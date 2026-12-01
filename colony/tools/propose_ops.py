@@ -3,7 +3,7 @@
 Six-sided geometric attention. Not a dense transformer.
 Five operator faces. The sixth face is the order that already transferred.
 A proposal attends across the six faces and emits one sequence.
-An order that has already appeared twice is refused.
+An order that has already appeared twice is refused, unless it transferred.
 The set of primitives stays closed. Fail-open.
 """
 from __future__ import annotations
@@ -51,12 +51,15 @@ def _faces() -> list[list]:
 
 
 def propose() -> dict:
-    """Attend across six faces. Prefer the transferred. Refuse twice-seen."""
+    """Attend across six faces. Prefer the transferred. Refuse zeros twice-seen."""
     recent = _recent()
     counts = _counts(recent)
     faces = _faces()
     ops = None
     for face in faces:
+        if face == TRANSFERRED:
+            ops = face
+            break
         if counts.get(tuple(face), 0) >= 2:
             continue
         ops = face
@@ -79,6 +82,7 @@ def propose() -> dict:
             "length": len(ops),
             "attention": "six-sided",
             "preferred": ops == TRANSFERRED,
+            "weight": 1.0 if ops == TRANSFERRED else 0.0,
         }
     try:
         STORE.parent.mkdir(parents=True, exist_ok=True)
