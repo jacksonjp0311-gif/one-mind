@@ -16,7 +16,7 @@ AGI, not a novel theorem, and not a breakthrough claim.
 - Proposed this snapshot: **11**
 - Waiting on a twin judgment: **0**
 - Hive decision deferred **5** times (`set_knob:direction=up:name=park_cycles:value=12`), waiting on a clean 6-cycle window (same Wilson 700‰ gate).
-- Hive shadow picks: resolved 11, correct 0, pending 189, accuracy 0‰
+- Hive shadow picks: resolved 8, correct 0, pending 192, accuracy 0‰
 
 ## Per method card
 
@@ -57,7 +57,7 @@ AGI, not a novel theorem, and not a breakthrough claim.
 
 ## Reading breadth (knowledge library)
 
-knowledge: 752 papers across 14/14 fields, 402 concepts, 188 cards formed, 2 tested, 0 kept.
+knowledge: 752 papers across 14/14 fields, 402 concepts, 194 cards formed, 2 tested, 0 kept.
 
 | Field | Papers | Concepts | Cards formed | Cards tested | Cards kept |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -69,7 +69,7 @@ knowledge: 752 papers across 14/14 fields, 402 concepts, 188 cards formed, 2 tes
 | meta_learning | 32 | 24 | 6 | 0 | 0 |
 | multi_agent_systems | 18 | 9 | 2 | 0 | 0 |
 | neural_architecture | 86 | 57 | 13 | 0 | 0 |
-| open_endedness | 80 | 81 | 74 | 0 | 0 |
+| open_endedness | 80 | 81 | 80 | 0 | 0 |
 | optimization_search | 73 | 82 | 42 | 0 | 0 |
 | physics_complex_systems | 45 | 16 | 3 | 0 | 0 |
 | recursive_self_improvement | 61 | 2 | 5 | 0 | 0 |
