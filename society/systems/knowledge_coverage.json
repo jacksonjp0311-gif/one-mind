@@ -15,17 +15,17 @@
       "cards_tested": 1,
       "concepts": 9,
       "distinct_concepts": 3,
-      "papers": 18,
-      "reads": 33
+      "papers": 20,
+      "reads": 34
     },
     "consciousness_self_models": {
-      "cards_formed": 2,
+      "cards_formed": 4,
       "cards_kept": 0,
       "cards_tested": 0,
-      "concepts": 15,
-      "distinct_concepts": 4,
-      "papers": 19,
-      "reads": 33
+      "concepts": 23,
+      "distinct_concepts": 6,
+      "papers": 27,
+      "reads": 34
     },
     "learning_theory": {
       "cards_formed": 2,
@@ -46,13 +46,13 @@
       "reads": 66
     },
     "meta_learning": {
-      "cards_formed": 6,
+      "cards_formed": 8,
       "cards_kept": 0,
       "cards_tested": 0,
-      "concepts": 24,
+      "concepts": 30,
       "distinct_concepts": 4,
-      "papers": 32,
-      "reads": 34
+      "papers": 40,
+      "reads": 35
     },
     "multi_agent_systems": {
       "cards_formed": 2,
@@ -159,7 +159,7 @@
         "recursive_self_improvement"
       ],
       "idea": "novelty_archive",
-      "n_papers": 82
+      "n_papers": 83
     },
     {
       "description": "A gating step that sends each target to a specialist desk (mixture-of-experts style routing).",
@@ -209,6 +209,7 @@
       ],
       "fields": [
         "automated_reasoning",
+        "consciousness_self_models",
         "multi_agent_systems",
         "neural_architecture",
         "optimization_search",
@@ -216,7 +217,7 @@
         "swarm_collective_intelligence"
       ],
       "idea": "swarm_topology",
-      "n_papers": 24
+      "n_papers": 25
     },
     {
       "description": "A challenger role that generates harder variants of solved targets for the solver desks (self-play curriculum).",
@@ -267,15 +268,15 @@
         "self_learning_loops"
       ],
       "idea": "meta_controller",
-      "n_papers": 17
+      "n_papers": 19
     }
   ],
   "totals": {
-    "cards_formed": 197,
+    "cards_formed": 201,
     "cards_kept": 0,
     "cards_tested": 2,
-    "concepts": 402,
-    "papers": 752,
-    "reads": 499
+    "concepts": 416,
+    "papers": 770,
+    "reads": 502
   }
 }
