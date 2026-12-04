@@ -4,10 +4,10 @@
       "cards_formed": 2,
       "cards_kept": 0,
       "cards_tested": 0,
-      "concepts": 15,
+      "concepts": 16,
       "distinct_concepts": 3,
-      "papers": 87,
-      "reads": 33
+      "papers": 95,
+      "reads": 34
     },
     "cognitive_science": {
       "cards_formed": 9,
@@ -73,25 +73,25 @@
       "reads": 34
     },
     "open_endedness": {
-      "cards_formed": 83,
+      "cards_formed": 87,
       "cards_kept": 0,
       "cards_tested": 0,
-      "concepts": 81,
+      "concepts": 90,
       "distinct_concepts": 4,
-      "papers": 80,
-      "reads": 33
+      "papers": 88,
+      "reads": 34
     },
     "optimization_search": {
-      "cards_formed": 42,
+      "cards_formed": 43,
       "cards_kept": 0,
       "cards_tested": 0,
-      "concepts": 82,
+      "concepts": 91,
       "distinct_concepts": 7,
-      "papers": 73,
-      "reads": 33
+      "papers": 81,
+      "reads": 34
     },
     "physics_complex_systems": {
-      "cards_formed": 5,
+      "cards_formed": 6,
       "cards_kept": 0,
       "cards_tested": 0,
       "concepts": 19,
@@ -159,7 +159,7 @@
         "recursive_self_improvement"
       ],
       "idea": "novelty_archive",
-      "n_papers": 83
+      "n_papers": 91
     },
     {
       "description": "A gating step that sends each target to a specialist desk (mixture-of-experts style routing).",
@@ -186,7 +186,7 @@
         "physics_complex_systems"
       ],
       "idea": "specialist_routing",
-      "n_papers": 46
+      "n_papers": 47
     },
     {
       "description": "Several improver agents propose over one shared candidate pool and a vote picks one (swarm/consensus topology).",
@@ -272,11 +272,11 @@
     }
   ],
   "totals": {
-    "cards_formed": 204,
+    "cards_formed": 210,
     "cards_kept": 0,
     "cards_tested": 2,
-    "concepts": 419,
-    "papers": 785,
-    "reads": 505
+    "concepts": 438,
+    "papers": 809,
+    "reads": 508
   }
 }
