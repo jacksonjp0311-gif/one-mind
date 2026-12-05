@@ -1,24 +1,6 @@
 {
  "attempts": [
   {
-   "id": "oc_A239201_0",
-   "anum": "A239201",
-   "form": "relation",
-   "depth": 89088,
-   "bfile_hi": 28,
-   "beyond": true,
-   "status": "holds_on_range",
-   "cycle_id": "20261113T182024Z_1c5c58",
-   "planned": 1200,
-   "verified_depth": 89088,
-   "prior_tested_hi": 0,
-   "extended": 89060,
-   "cap_reason": "term_cap",
-   "cap_value": 1200,
-   "fast_cfinite": false,
-   "deep_terms": 1200
-  },
-  {
    "id": "oc_A240688_0",
    "anum": "A240688",
    "form": "relation",
@@ -6346,12 +6328,24 @@
    "prior_tested_hi": 3000,
    "extended": 0,
    "deep_terms": 0
+  },
+  {
+   "id": "oc_A379464_0",
+   "anum": "A379464",
+   "form": "relation",
+   "depth": 348,
+   "bfile_hi": 2271,
+   "beyond": false,
+   "status": "holds_on_range",
+   "cycle_id": "20261205T084411Z_acfab3",
+   "planned": 2271,
+   "verified_depth": 348,
+   "prior_tested_hi": 348,
+   "extended": 0,
+   "deep_terms": 0
   }
  ],
  "by_cycle": {
-  "20261121T094414Z_954787": [
-   "oc_A073155_0"
-  ],
   "20261121T094902Z_b3eb3c": [
    "oc_A064089_0"
   ],
@@ -6607,17 +6601,20 @@
   ],
   "20261205T010835Z_f1a009": [
    "oc_A303539_0"
+  ],
+  "20261205T084411Z_acfab3": [
+   "oc_A379464_0"
   ]
  },
  "last_forms": [
+  "gf",
+  "gf",
+  "gf",
+  "gf",
+  "gf",
+  "gf",
+  "gf",
   "relation",
-  "gf",
-  "gf",
-  "gf",
-  "gf",
-  "gf",
-  "gf",
-  "gf",
   "relation",
   "relation",
   "relation",
