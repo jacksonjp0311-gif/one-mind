@@ -66,12 +66,12 @@
       "reason": "inbox_gap"
     },
     {
-      "topic": "<https://doi.org/10.1007/s00009-026-03168-2>",
+      "topic": "`meta-learning`",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
     {
-      "topic": "`meta-learning`",
+      "topic": "ai-enabled",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2026-12-04T18:17:13Z",
-  "updated_cycle": "20261204T181445Z_9aabc0",
+  "updated_at": "2026-12-05T00:49:58Z",
+  "updated_cycle": "20261205T004736Z_95642d",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,

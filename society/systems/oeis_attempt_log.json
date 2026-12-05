@@ -1,42 +1,6 @@
 {
  "attempts": [
   {
-   "id": "oc_A166076_0",
-   "anum": "A166076",
-   "form": "relation",
-   "depth": 38912,
-   "bfile_hi": 500,
-   "beyond": true,
-   "status": "holds_on_range",
-   "cycle_id": "20261113T175708Z_7db4f0",
-   "planned": 1200,
-   "verified_depth": 38912,
-   "prior_tested_hi": 0,
-   "extended": 38791,
-   "cap_reason": "term_cap",
-   "cap_value": 1200,
-   "fast_cfinite": false,
-   "deep_terms": 1200
-  },
-  {
-   "id": "oc_A166078_0",
-   "anum": "A166078",
-   "form": "relation",
-   "depth": 56320,
-   "bfile_hi": 500,
-   "beyond": true,
-   "status": "holds_on_range",
-   "cycle_id": "20261113T175708Z_7db4f0",
-   "planned": 1200,
-   "verified_depth": 56320,
-   "prior_tested_hi": 0,
-   "extended": 56173,
-   "cap_reason": "term_cap",
-   "cap_value": 1200,
-   "fast_cfinite": false,
-   "deep_terms": 1200
-  },
-  {
    "id": "oc_A174783_0",
    "anum": "A174783",
    "form": "relation",
@@ -6361,15 +6325,39 @@
    "prior_tested_hi": 320,
    "extended": 0,
    "deep_terms": 0
+  },
+  {
+   "id": "oc_A326367_0",
+   "anum": "A326367",
+   "form": "relation",
+   "depth": 500,
+   "bfile_hi": 1000,
+   "beyond": false,
+   "status": "holds_on_range",
+   "cycle_id": "20261205T003424Z_ce60a4",
+   "planned": 1000,
+   "verified_depth": 500,
+   "prior_tested_hi": 0,
+   "extended": 0,
+   "deep_terms": 0
+  },
+  {
+   "id": "oc_A026743_0",
+   "anum": "A026743",
+   "form": "relation",
+   "depth": 478,
+   "bfile_hi": 1000,
+   "beyond": false,
+   "status": "holds_on_range",
+   "cycle_id": "20261205T004736Z_95642d",
+   "planned": 1000,
+   "verified_depth": 478,
+   "prior_tested_hi": 478,
+   "extended": 0,
+   "deep_terms": 0
   }
  ],
  "by_cycle": {
-  "20261121T035739Z_e90f52": [
-   "oc_A098746_0"
-  ],
-  "20261121T064403Z_e6a802": [
-   "oc_A163029_0"
-  ],
   "20261121T065652Z_0f440b": [
    "oc_A157003_0"
   ],
@@ -6622,6 +6610,12 @@
   ],
   "20261204T180923Z_450c7d": [
    "oc_A027028_0"
+  ],
+  "20261205T003424Z_ce60a4": [
+   "oc_A326367_0"
+  ],
+  "20261205T004736Z_95642d": [
+   "oc_A026743_0"
   ]
  },
  "last_forms": [
@@ -6629,15 +6623,15 @@
   "relation",
   "relation",
   "relation",
+  "gf",
+  "gf",
+  "gf",
+  "gf",
+  "gf",
+  "gf",
+  "gf",
   "relation",
   "relation",
-  "gf",
-  "gf",
-  "gf",
-  "gf",
-  "gf",
-  "gf",
-  "gf",
   "relation",
   "relation",
   "relation",
