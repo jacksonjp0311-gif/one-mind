@@ -34,7 +34,7 @@
       "concepts": 51,
       "distinct_concepts": 5,
       "papers": 48,
-      "reads": 35
+      "reads": 36
     },
     "mathematics": {
       "cards_formed": 1,
@@ -43,7 +43,7 @@
       "concepts": 1,
       "distinct_concepts": 1,
       "papers": 146,
-      "reads": 70
+      "reads": 71
     },
     "meta_learning": {
       "cards_formed": 9,
@@ -97,7 +97,7 @@
       "concepts": 20,
       "distinct_concepts": 6,
       "papers": 55,
-      "reads": 35
+      "reads": 36
     },
     "recursive_self_improvement": {
       "cards_formed": 5,
@@ -277,6 +277,6 @@
     "cards_tested": 2,
     "concepts": 461,
     "papers": 874,
-    "reads": 532
+    "reads": 535
   }
 }
