@@ -1,7 +1,7 @@
 {
  "version": 1,
- "cycle_index": 514,
- "last_refill_index": 513,
+ "cycle_index": 517,
+ "last_refill_index": 516,
  "done_pages": {
   "4453a00f513ccdb5": {
    "cycle_id": "20261116T012311Z_c7865a",
@@ -2306,6 +2306,38 @@
   "741ec0a7ba2ac432": {
    "cycle_id": "20261205T004131Z_6d2621",
    "n_hits": 10
+  },
+  "1b1718d8ff74b41a": {
+   "cycle_id": "20261205T010124Z_487aa8",
+   "n_hits": 10
+  },
+  "2b8beb02e09837dd": {
+   "cycle_id": "20261205T010124Z_487aa8",
+   "n_hits": 10
+  },
+  "bc52f42f80f238d3": {
+   "cycle_id": "20261205T010124Z_487aa8",
+   "n_hits": 10
+  },
+  "416b589feaaecf19": {
+   "cycle_id": "20261205T010124Z_487aa8",
+   "n_hits": 10
+  },
+  "541fc0e96bc62d80": {
+   "cycle_id": "20261205T010124Z_487aa8",
+   "n_hits": 10
+  },
+  "73ab1cd0416407a8": {
+   "cycle_id": "20261205T010124Z_487aa8",
+   "n_hits": 10
+  },
+  "f8c7dcf11c1fd162": {
+   "cycle_id": "20261205T010124Z_487aa8",
+   "n_hits": 10
+  },
+  "8c29049a3fc6e592": {
+   "cycle_id": "20261205T010124Z_487aa8",
+   "n_hits": 10
   }
  },
  "rejected": {
@@ -2549,23 +2581,29 @@
   "A177123": "20261205T004131Z_6d2621",
   "A059958": "20261205T004131Z_6d2621"
  },
- "refills": 72,
- "added": 302,
+ "refills": 73,
+ "added": 303,
  "last": {
-  "cycle_id": "20261205T004131Z_6d2621",
-  "open_before": 7,
+  "cycle_id": "20261205T010124Z_487aa8",
+  "open_before": 6,
   "pages_read": 8,
-  "requests": 38,
-  "new": [],
+  "requests": 11,
+  "new": [
+   {
+    "id": "oc_A400195_0",
+    "form": "relation",
+    "definition": false
+   }
+  ],
   "stats": {
-   "entries": 80,
-   "resolved_skipped": 19,
-   "keyword_skipped": 2,
-   "statements": 68,
-   "parsed": 30,
-   "no_bfile": 30,
+   "entries": 75,
+   "resolved_skipped": 10,
+   "keyword_skipped": 5,
+   "statements": 82,
+   "parsed": 1,
+   "no_bfile": 0,
    "fails_on_data": 0,
-   "kept": 0,
+   "kept": 1,
    "def_candidates": 0
   }
  }
