@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T15:47:11Z",
-  "updated_cycle": "20261206T154249Z_ae6b9f",
+  "updated_at": "2026-12-06T22:46:30Z",
+  "updated_cycle": "20261206T223856Z_f764fd",
   "signal": {
-    "ts": "2026-12-06T15:47:11Z",
+    "ts": "2026-12-06T22:46:30Z",
     "accepted_count": 6,
-    "strong_candidate_count": 1273,
+    "strong_candidate_count": 1282,
     "unknown_caution_count": 127,
     "strength": 0.85,
     "mutation_bias": {
@@ -29,18 +29,18 @@
       "fnd_17a72920e804"
     ],
     "strong_ids": [
-      "fnd_6340d48fb110",
-      "fnd_4a2704929ed2",
-      "fnd_3fc4fef53460",
-      "fnd_a891a401f8d8",
-      "fnd_36e325341918",
-      "fnd_45714b262dbd",
-      "fnd_9cb3b9398801",
-      "fnd_a8147af5351d",
-      "fnd_fb9bcda86890",
       "fnd_4a849329261d",
       "fnd_abedcc3b4857",
-      "fnd_c591d05661b5"
+      "fnd_c591d05661b5",
+      "fnd_809e7d248326",
+      "fnd_307a2f758478",
+      "fnd_e296fc13be62",
+      "fnd_cc51b62337ca",
+      "fnd_e45d0a2d0e7f",
+      "fnd_b5af3acaac88",
+      "fnd_989d594b3575",
+      "fnd_e5f9928f2123",
+      "fnd_b12da87f522d"
     ],
     "lessons": [
       {

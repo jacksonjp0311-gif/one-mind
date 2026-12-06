@@ -1,6 +1,6 @@
 {
  "version": 1,
- "cycle_index": 550,
+ "cycle_index": 553,
  "active": {
   "id": "bp_1a40beac596f0ebe",
   "signature": "1a40beac596f0ebe",
@@ -165,7 +165,7 @@
  },
  "macros": {},
  "last_run": {
-  "cycle_id": "20261206T154249Z_ae6b9f",
+  "cycle_id": "20261206T223856Z_f764fd",
   "blueprint": "bp_1a40beac596f0ebe",
   "ran": [
    {
@@ -174,40 +174,40 @@
     "actions": 1,
     "counts": {
      "expressions": 260,
-     "fitted": 141,
-     "duplicate": 14,
-     "trivial_formal": 4,
-     "trivial_shuffle_null": 6,
-     "trivial_idle_part": 12,
-     "trivial_implied_parts": 58,
-     "trivial_shared_operand": 4,
-     "trivial_growth_dominance": 0,
-     "trivial_case_split": 2,
-     "trivial_parity_rules": 14,
+     "fitted": 116,
+     "duplicate": 13,
+     "trivial_formal": 6,
+     "trivial_shuffle_null": 5,
+     "trivial_idle_part": 11,
+     "trivial_implied_parts": 41,
+     "trivial_shared_operand": 3,
+     "trivial_growth_dominance": 1,
+     "trivial_case_split": 1,
+     "trivial_parity_rules": 11,
      "trivial_running_sum_tail": 0,
-     "trivial_basic_inequality": 2,
+     "trivial_basic_inequality": 1,
      "trivial_rewrite_closure": 0,
      "trivial_digit_rule": 0,
-     "expected_by_closure": 8,
+     "expected_by_closure": 7,
      "loose_inequality": 0,
-     "tested": 12,
-     "survived": 10,
-     "falsified": 2,
+     "tested": 16,
+     "survived": 12,
+     "falsified": 4,
      "machine_checked": 8,
      "surprises": 0,
      "known_result": 0,
      "oeis_known": 0,
-     "oeis_unchecked": 2,
+     "oeis_unchecked": 5,
      "retested": 0,
      "false_surprises": 0
     }
    }
   ],
   "actions": 1,
-  "cpu_s": 2.088
+  "cpu_s": 2.256
  },
  "last_skip": {
-  "cycle_id": "20261206T154249Z_ae6b9f",
+  "cycle_id": "20261206T223856Z_f764fd",
   "reason": "no_candidate_passed_self_test",
   "rejected": [
    {
@@ -277,7 +277,7 @@
  "inconclusive_count": 4,
  "voided_count": 18,
  "heal_turn": null,
- "last_propose_cycle": "20261206T154249Z_ae6b9f",
+ "last_propose_cycle": "20261206T223856Z_f764fd",
  "operator_stats": {
   "add": {
    "tried": 3,
