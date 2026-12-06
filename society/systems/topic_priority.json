@@ -71,7 +71,7 @@
       "reason": "inbox_gap"
     },
     {
-      "topic": "agent-mediated",
+      "topic": "ai-enabled",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2026-12-06T22:42:55Z",
-  "updated_cycle": "20261206T223856Z_f764fd",
+  "updated_at": "2026-12-06T23:07:50Z",
+  "updated_cycle": "20261206T230424Z_0b9c20",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,
