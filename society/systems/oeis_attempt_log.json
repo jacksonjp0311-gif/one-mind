@@ -8,42 +8,6 @@
    "bfile_hi": 200,
    "beyond": false,
    "status": "holds_on_range",
-   "cycle_id": "20261115T141919Z_d699cc",
-   "planned": 2865,
-   "verified_depth": 75,
-   "prior_tested_hi": 2309,
-   "extended": 0,
-   "cap_reason": "time_cap",
-   "cap_value": 8.0,
-   "fast_cfinite": false,
-   "deep_terms": 76
-  },
-  {
-   "id": "oc_A126089_0",
-   "anum": "A126089",
-   "form": "relation",
-   "depth": 2309,
-   "bfile_hi": 200,
-   "beyond": true,
-   "status": "holds_on_range",
-   "cycle_id": "20261115T150158Z_ae4d61",
-   "planned": 2310,
-   "verified_depth": 2309,
-   "prior_tested_hi": 2309,
-   "extended": 0,
-   "cap_reason": "term_cap",
-   "cap_value": 2310,
-   "fast_cfinite": false,
-   "deep_terms": 2310
-  },
-  {
-   "id": "oc_A126089_0",
-   "anum": "A126089",
-   "form": "relation",
-   "depth": 75,
-   "bfile_hi": 200,
-   "beyond": false,
-   "status": "holds_on_range",
    "cycle_id": "20261115T154457Z_1ab8a3",
    "planned": 2588,
    "verified_depth": 75,
@@ -6332,15 +6296,43 @@
    "cap_reason": "ref_limited",
    "cap_value": 1099,
    "deep_terms": 0
+  },
+  {
+   "id": "oc_A165064_0",
+   "anum": "A165064",
+   "form": "gf",
+   "depth": 19999,
+   "bfile_hi": 100,
+   "beyond": true,
+   "status": "holds_on_range",
+   "cycle_id": "20261207T143702Z_f6a963",
+   "planned": 20000,
+   "verified_depth": 19999,
+   "prior_tested_hi": 19999,
+   "extended": 0,
+   "cap_reason": "term_cap",
+   "cap_value": 20000,
+   "fast_cfinite": true,
+   "deep_terms": 20000,
+   "deep_elapsed_s": 0.04
+  },
+  {
+   "id": "oc_A274100_0",
+   "anum": "A274100",
+   "form": "relation",
+   "depth": 168,
+   "bfile_hi": 1000,
+   "beyond": false,
+   "status": "holds_on_range",
+   "cycle_id": "20261207T145121Z_3fc1d3",
+   "planned": 1000,
+   "verified_depth": 168,
+   "prior_tested_hi": 0,
+   "extended": 0,
+   "deep_terms": 0
   }
  ],
  "by_cycle": {
-  "20261123T015506Z_c78a77": [
-   "oc_A125267_0"
-  ],
-  "20261123T021110Z_5f9622": [
-   "oc_A252354_0"
-  ],
   "20261123T022721Z_82f191": [
    "oc_A064092_0"
   ],
@@ -6600,13 +6592,17 @@
   ],
   "20261207T040911Z_5964cf": [
    "oc_A090079_0"
+  ],
+  "20261207T143702Z_f6a963": [
+   "oc_A165064_0"
+  ],
+  "20261207T145121Z_3fc1d3": [
+   "oc_A274100_0"
   ]
  },
  "last_forms": [
   "relation",
   "gf",
-  "relation",
-  "gf",
   "gf",
   "gf",
   "relation",
@@ -6621,6 +6617,8 @@
   "gf",
   "gf",
   "gf",
+  "gf",
+  "relation",
   "gf",
   "relation"
  ]

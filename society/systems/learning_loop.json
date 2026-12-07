@@ -2574,6 +2574,52 @@
           "treatment": 611345.0
         }
       }
+    },
+    {
+      "action": {
+        "direction": "down",
+        "name": "step_size",
+        "op": "set_knob",
+        "value": 0.15
+      },
+      "applied_to_live_oracle": false,
+      "authorized": false,
+      "baseline_score": 4.0,
+      "card_id": "",
+      "concept": "",
+      "cycle_id": "20261207T144534Z_716447",
+      "event": "labeled_example",
+      "family": "set_knob:step_size",
+      "field": "",
+      "id": "5f5094ce8c0b498a",
+      "knob": "step_size",
+      "method": "",
+      "outcome": "reverted",
+      "self_heal_helped": false,
+      "source": "self_heal",
+      "source_id": "5f5094ce8c0b498a",
+      "sources": [
+        "self_heal"
+      ],
+      "strictly_better": false,
+      "trial_score": 4.0,
+      "ts": "2026-12-07T14:48:58Z",
+      "twin": {
+        "compared": true,
+        "fitness": {
+          "control": 0.8574,
+          "treatment": 0.8562
+        },
+        "oracle_passes": {
+          "control": 528.0,
+          "treatment": 590.0
+        },
+        "reason": "oracle_passes",
+        "verified_depth_sum": {
+          "control": 157615.0,
+          "treatment": 611345.0
+        }
+      }
     }
   ],
   "families": {
@@ -2639,8 +2685,8 @@
     "set_knob:step_size": {
       "keep_rate_permille": 0,
       "kept": 0,
-      "n": 4,
-      "reverted": 2,
+      "n": 5,
+      "reverted": 3,
       "voided": 2
     },
     "set_knob:unused_menu_cycles": {
@@ -2651,30 +2697,30 @@
       "voided": 0
     }
   },
-  "last_cycle": "20261207T040911Z_5964cf",
+  "last_cycle": "20261207T145121Z_3fc1d3",
   "last_hive_deferral": {
     "action": {
       "direction": "up",
       "name": "park_cycles",
       "op": "set_knob",
-      "value": 11
+      "value": 14
     },
     "applied_to_live_oracle": false,
     "authorized": false,
     "card_id": "",
-    "cycle_id": "20261207T040911Z_5964cf",
+    "cycle_id": "20261207T145121Z_3fc1d3",
     "deferred_count": 1,
-    "deferred_under": "359d3c7728ac9580d30b692375c9c600b2931ca03cbab9c0f759fb5e782c0187",
+    "deferred_under": "45b4c9aa6898731e2ffe5d3c04d61ad43b2a25803394798e6593d37ac936de4d",
     "event": "hive_deferred",
-    "fingerprint": "set_knob:direction=up:name=park_cycles:value=11",
+    "fingerprint": "set_knob:direction=up:name=park_cycles:value=14",
     "label": "dead_end_streak",
     "method": "",
-    "ts": "2026-12-07T04:12:23Z"
+    "ts": "2026-12-07T14:55:34Z"
   },
   "n_inconclusive": 6,
   "n_kept": 14,
   "n_proposed": 11,
-  "n_reverted": 18,
+  "n_reverted": 19,
   "n_twin_held": 0,
   "n_voided": 19,
   "note": "Method-card trials judged by self-heal windows and the twin control. Kept only if strictly better on both. Not AGI.",
@@ -2893,7 +2939,7 @@
     "pending": 199,
     "resolved": 1,
     "source": "hive_shadows",
-    "ts": "2026-12-07T04:13:37Z",
+    "ts": "2026-12-07T14:57:04Z",
     "unlabeled": 0
   },
   "twin_pending": [],

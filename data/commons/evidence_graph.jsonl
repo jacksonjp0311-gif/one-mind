@@ -10,3 +10,4 @@
 {"ts": "2026-11-30T11:11:35.060582+00:00", "type": "keep_candidate", "payload": {"independent_path_recorded": true, "source": "decide_keep"}, "edges": [], "id": "keep_candidate:cce0877f"}
 {"ts": "2026-12-03T16:08:34.586242+00:00", "type": "keep_candidate", "payload": {"independent_path_recorded": true, "source": "decide_keep"}, "edges": [], "id": "keep_candidate:ba25541b"}
 {"ts": "2026-12-05T18:18:43.974845+00:00", "type": "keep_candidate", "payload": {"independent_path_recorded": true, "source": "decide_keep"}, "edges": [], "id": "keep_candidate:9cce09fd"}
+{"ts": "2026-12-07T14:49:44.803300+00:00", "type": "keep_candidate", "payload": {"independent_path_recorded": true, "source": "decide_keep"}, "edges": [], "id": "keep_candidate:c8a66926"}
