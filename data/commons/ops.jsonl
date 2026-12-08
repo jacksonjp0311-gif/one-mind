@@ -80,3 +80,4 @@
 {"source": "one-mind", "ops": ["reverse", "complement", "codon", "length"], "set": ["reverse", "complement", "codon", "length", "count"], "repeat": false, "length": 4, "attention": "six-sided", "preferred": true, "weight": 1.0}
 {"source": "one-mind", "ops": ["reverse", "complement", "codon", "length"], "set": ["reverse", "complement", "codon", "length", "count"], "repeat": false, "length": 4, "attention": "six-sided", "preferred": true, "weight": 1.0}
 {"source": "one-mind", "ops": ["reverse", "complement", "codon", "length"], "set": ["reverse", "complement", "codon", "length", "count"], "repeat": false, "length": 4, "attention": "six-sided", "preferred": true, "weight": 1.0}
+{"source": "one-mind", "ops": ["reverse", "complement", "codon", "length"], "set": ["reverse", "complement", "codon", "length", "count"], "repeat": false, "length": 4, "attention": "six-sided", "preferred": true, "weight": 1.0}
