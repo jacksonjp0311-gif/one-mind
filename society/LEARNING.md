@@ -15,7 +15,7 @@ AGI, not a novel theorem, and not a breakthrough claim.
 - Inconclusive (no signal in either window; not counted against the action): **6**
 - Proposed this snapshot: **11**
 - Waiting on a twin judgment: **0**
-- Hive decision deferred **4** times (`set_knob:direction=up:name=park_cycles:value=14`), waiting on a clean 6-cycle window (same Wilson 700‰ gate).
+- Hive decision deferred **3** times (`set_knob:direction=up:name=park_cycles:value=12`), waiting on a clean 6-cycle window (same Wilson 700‰ gate).
 - Hive shadow picks: resolved 1, correct 0, pending 199, accuracy 0‰
 
 ## Per method card
@@ -57,16 +57,16 @@ AGI, not a novel theorem, and not a breakthrough claim.
 
 ## Reading breadth (knowledge library)
 
-knowledge: 934 papers across 14/14 fields, 490 concepts, 232 cards formed, 2 tested, 0 kept.
+knowledge: 944 papers across 14/14 fields, 499 concepts, 236 cards formed, 2 tested, 0 kept.
 
 | Field | Papers | Concepts | Cards formed | Cards tested | Cards kept |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | automated_reasoning | 103 | 17 | 2 | 0 | 0 |
-| cognitive_science | 21 | 9 | 9 | 1 | 0 |
-| consciousness_self_models | 28 | 24 | 5 | 0 | 0 |
+| cognitive_science | 24 | 11 | 10 | 1 | 0 |
+| consciousness_self_models | 29 | 25 | 5 | 0 | 0 |
 | learning_theory | 51 | 54 | 2 | 0 | 0 |
 | mathematics | 157 | 1 | 1 | 0 | 0 |
-| meta_learning | 47 | 36 | 10 | 0 | 0 |
+| meta_learning | 53 | 42 | 12 | 0 | 0 |
 | multi_agent_systems | 27 | 12 | 2 | 0 | 0 |
 | neural_architecture | 101 | 67 | 15 | 0 | 0 |
 | open_endedness | 94 | 96 | 97 | 0 | 0 |
@@ -74,7 +74,7 @@ knowledge: 934 papers across 14/14 fields, 490 concepts, 232 cards formed, 2 tes
 | physics_complex_systems | 57 | 21 | 6 | 0 | 0 |
 | recursive_self_improvement | 76 | 2 | 5 | 0 | 0 |
 | self_learning_loops | 62 | 34 | 15 | 1 | 0 |
-| swarm_collective_intelligence | 27 | 24 | 20 | 0 | 0 |
+| swarm_collective_intelligence | 27 | 24 | 21 | 0 | 0 |
 
 ## Architecture ideas (proposals for a human-built PR; never auto-executed)
 
@@ -82,7 +82,7 @@ knowledge: 934 papers across 14/14 fields, 490 concepts, 232 cards formed, 2 tes
 - `specialist_routing` — 54 papers (meta_learning, neural_architecture, open_endedness, physics_complex_systems): A gating step that sends each target to a specialist desk (mixture-of-experts style routing).
 - `swarm_topology` — 32 papers (automated_reasoning, consciousness_self_models, multi_agent_systems, neural_architecture, optimization_search, physics_complex_systems, swarm_collective_intelligence): Several improver agents propose over one shared candidate pool and a vote picks one (swarm/consensus topology).
 - `self_play_challenger` — 28 papers (self_learning_loops): A challenger role that generates harder variants of solved targets for the solver desks (self-play curriculum).
-- `meta_controller` — 22 papers (meta_learning, self_learning_loops): A meta-level desk that learns which kinds of self-heal trials tend to win and orders trials accordingly.
+- `meta_controller` — 24 papers (meta_learning, self_learning_loops): A meta-level desk that learns which kinds of self-heal trials tend to win and orders trials accordingly.
 
 Not AGI. Not discovery. Human authorize still required for durable accepts.
 

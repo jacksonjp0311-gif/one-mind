@@ -1288,3 +1288,15 @@
 {"source": "one-mind", "fingerprint": "add_park_rule:cycles=12:target_kind=dead_end", "base": 102, "foreign": 0, "with_prior": 102, "outcome": "ranked"}
 {"source": "one-mind", "fingerprint": "set_knob:direction=up:name=gf_term_cap:value=4259", "base": 32, "foreign": 0, "with_prior": 32, "outcome": "ranked"}
 {"source": "one-mind", "fingerprint": "set_knob:direction=up:name=park_cycles:value=14", "base": 102, "foreign": 0, "with_prior": 102, "outcome": "ranked"}
+{"source": "one-mind", "fingerprint": "set_knob:direction=up:name=park_cycles:value=12", "base": 102, "foreign": 0, "with_prior": 102, "outcome": "ranked"}
+{"source": "one-mind", "fingerprint": "add_park_rule:cycles=12:target_kind=dead_end", "base": 102, "foreign": 0, "with_prior": 102, "outcome": "ranked"}
+{"source": "one-mind", "fingerprint": "set_knob:direction=up:name=gf_term_cap:value=4259", "base": -69, "foreign": 0, "with_prior": -69, "outcome": "ranked"}
+{"source": "one-mind", "fingerprint": "set_knob:direction=up:name=park_cycles:value=12", "base": 102, "foreign": 0, "with_prior": 102, "outcome": "ranked"}
+{"source": "one-mind", "fingerprint": "set_knob:direction=up:name=park_cycles:value=12", "base": 102, "foreign": 0, "with_prior": 102, "outcome": "ranked"}
+{"source": "one-mind", "fingerprint": "add_park_rule:cycles=12:target_kind=dead_end", "base": 102, "foreign": 0, "with_prior": 102, "outcome": "ranked"}
+{"source": "one-mind", "fingerprint": "set_knob:direction=up:name=gf_term_cap:value=4259", "base": 16, "foreign": 0, "with_prior": 16, "outcome": "ranked"}
+{"source": "one-mind", "fingerprint": "set_knob:direction=up:name=park_cycles:value=12", "base": 102, "foreign": 0, "with_prior": 102, "outcome": "ranked"}
+{"source": "one-mind", "fingerprint": "set_knob:direction=up:name=park_cycles:value=12", "base": 102, "foreign": 0, "with_prior": 102, "outcome": "ranked"}
+{"source": "one-mind", "fingerprint": "add_park_rule:cycles=12:target_kind=dead_end", "base": 102, "foreign": 0, "with_prior": 102, "outcome": "ranked"}
+{"source": "one-mind", "fingerprint": "set_knob:direction=up:name=gf_term_cap:value=4259", "base": 16, "foreign": 0, "with_prior": 16, "outcome": "ranked"}
+{"source": "one-mind", "fingerprint": "set_knob:direction=up:name=park_cycles:value=12", "base": 102, "foreign": 0, "with_prior": 102, "outcome": "ranked"}
