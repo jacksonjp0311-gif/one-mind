@@ -2743,7 +2743,7 @@
       "voided": 0
     }
   },
-  "last_cycle": "20261208T153101Z_c353bd",
+  "last_cycle": "20261208T155244Z_bfb836",
   "last_hive_deferral": {
     "action": {
       "direction": "up",
@@ -2754,18 +2754,18 @@
     "applied_to_live_oracle": false,
     "authorized": false,
     "card_id": "",
-    "cycle_id": "20261208T153101Z_c353bd",
-    "deferred_count": 2,
+    "cycle_id": "20261208T155244Z_bfb836",
+    "deferred_count": 5,
     "deferred_under": "565101b4fc7519133f27d0e5157d791d31eb9259f7adefc65def85ab95b63e58",
     "event": "hive_deferred",
     "fingerprint": "set_knob:direction=up:name=park_cycles:value=12",
     "label": "dead_end_streak",
     "method": "",
-    "ts": "2026-12-08T15:35:21Z"
+    "ts": "2026-12-08T15:57:23Z"
   },
   "n_inconclusive": 6,
   "n_kept": 14,
-  "n_proposed": 11,
+  "n_proposed": 12,
   "n_reverted": 20,
   "n_twin_held": 0,
   "n_voided": 19,
@@ -2976,6 +2976,25 @@
       "method": "Reorder desks so research and improvement run before spent catalogs.",
       "source": "hive_vote",
       "ts": "2026-11-26T13:49:06Z"
+    },
+    {
+      "action": {
+        "direction": "up",
+        "name": "routing_explore_weight",
+        "op": "set_knob",
+        "value": 0.4125
+      },
+      "card_id": "mc_407ba78c887c",
+      "concept": "",
+      "cycle_id": "20261208T154621Z_6ee8e5",
+      "deferred_count": 4,
+      "event": "proposed",
+      "field": "",
+      "fingerprint": "set_knob:direction=up:name=routing_explore_weight:value=0.4125",
+      "knob": "routing_explore_weight",
+      "method": "Spend a bounded share of attention on less-used desks and targets.",
+      "source": "hive_vote",
+      "ts": "2026-12-08T15:50:59Z"
     }
   ],
   "shadow": {
@@ -2985,7 +3004,7 @@
     "pending": 199,
     "resolved": 1,
     "source": "hive_shadows",
-    "ts": "2026-12-08T15:36:53Z",
+    "ts": "2026-12-08T15:59:05Z",
     "unlabeled": 0
   },
   "twin_pending": [],
