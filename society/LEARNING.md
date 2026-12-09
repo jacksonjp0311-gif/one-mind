@@ -8,14 +8,14 @@ lead on Oracle passes or verified depth. Fitness alone never
 decides a keep. Reverts and voids are recorded too. This is not
 AGI, not a novel theorem, and not a breakthrough claim.
 
-- Method cards tried: **2**
+- Method cards tried: **3**
 - Kept: **14**
-- Reverted (including twin-not-better): **20**
+- Reverted (including twin-not-better): **21**
 - Voided (environment changed mid-trial): **19**
 - Inconclusive (no signal in either window; not counted against the action): **6**
 - Proposed this snapshot: **12**
 - Waiting on a twin judgment: **0**
-- Hive decision deferred **5** times (`set_knob:direction=up:name=park_cycles:value=12`), waiting on a clean 6-cycle window (same Wilson 700‰ gate).
+- Hive decision deferred **2** times (`set_knob:direction=up:name=park_cycles:value=12`), waiting on a clean 6-cycle window (same Wilson 700‰ gate).
 - Hive shadow picks: resolved 1, correct 0, pending 199, accuracy 0‰
 
 ## Per method card
@@ -23,6 +23,7 @@ AGI, not a novel theorem, and not a breakthrough claim.
 | Card | Method | Tried | Kept | Reverted | Keep rate |
 | --- | --- | ---: | ---: | ---: | ---: |
 | `mc_bacbbd75d04b` | Perturb candidate claims a little more widely (annealing-style search). | 2 | 0 | 1 | 0‰ |
+| `mc_ce948e178945` | Stop a perturbation run sooner when it stops paying (early stopping). | 1 | 0 | 1 | 0‰ |
 | `mc_e170e02332fe` | Remember already-tried targets for longer before retrying them (longer working memory). | 1 | 0 | 1 | 0‰ |
 
 ## Per op family
@@ -37,12 +38,12 @@ AGI, not a novel theorem, and not a breakthrough claim.
 | `set_knob:park_cycles` | 18 | 2 | 10 | 111‰ |
 | `set_knob:perturb_cooldown_cycles` | 2 | 0 | 1 | 0‰ |
 | `set_knob:perturb_epsilon` | 3 | 0 | 1 | 0‰ |
+| `set_knob:perturb_max_cycles` | 1 | 0 | 1 | 0‰ |
 | `set_knob:step_size` | 5 | 0 | 3 | 0‰ |
 | `set_knob:unused_menu_cycles` | 1 | 0 | 1 | 0‰ |
 
 ## Recent outcomes
 
-- `voided` · card `mc_bacbbd75d04b` · family `set_knob:perturb_epsilon` · cycle `20261119T195729Z_48a2bb` (baseline 1.0, trial None)
 - `reverted` · card `mc_bacbbd75d04b` · family `set_knob:perturb_epsilon` · cycle `20261120T171815Z_5274f1` (baseline 1.0, trial 0.0)
 - `reverted` · card `mc_e170e02332fe` · family `set_knob:unused_menu_cycles` · cycle `20261122T073802Z_5f3e3a` (baseline 1.0, trial 0.0)
 - `voided` · card `—` · family `set_knob:step_size` · cycle `20261126T035512Z_d5daec` (baseline 4.0, trial None)
@@ -54,10 +55,11 @@ AGI, not a novel theorem, and not a breakthrough claim.
 - `reverted` · card `—` · family `set_knob:evaluation_window` · cycle `20261205T181407Z_518fdb` (baseline 4.0, trial 1.0)
 - `reverted` · card `—` · family `set_knob:step_size` · cycle `20261207T144534Z_716447` (baseline 4.0, trial 4.0)
 - `reverted` · card `—` · family `set_knob:park_cycles` · cycle `20261208T040702Z_563a5f` (baseline 3.0, trial 0.0)
+- `reverted` · card `mc_ce948e178945` · family `set_knob:perturb_max_cycles` · cycle `20261209T013039Z_099339` (baseline 1.0, trial 0.0)
 
 ## Reading breadth (knowledge library)
 
-knowledge: 988 papers across 14/14 fields, 521 concepts, 242 cards formed, 2 tested, 0 kept.
+knowledge: 1005 papers across 14/14 fields, 522 concepts, 248 cards formed, 3 tested, 0 kept.
 
 | Field | Papers | Concepts | Cards formed | Cards tested | Cards kept |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -65,15 +67,15 @@ knowledge: 988 papers across 14/14 fields, 521 concepts, 242 cards formed, 2 tes
 | cognitive_science | 24 | 11 | 10 | 1 | 0 |
 | consciousness_self_models | 29 | 25 | 5 | 0 | 0 |
 | learning_theory | 58 | 61 | 2 | 0 | 0 |
-| mathematics | 165 | 1 | 1 | 0 | 0 |
+| mathematics | 172 | 1 | 1 | 0 | 0 |
 | meta_learning | 53 | 42 | 12 | 0 | 0 |
-| multi_agent_systems | 27 | 12 | 2 | 0 | 0 |
+| multi_agent_systems | 29 | 13 | 2 | 0 | 0 |
 | neural_architecture | 101 | 67 | 15 | 0 | 0 |
-| open_endedness | 102 | 104 | 99 | 0 | 0 |
+| open_endedness | 102 | 104 | 105 | 0 | 0 |
 | optimization_search | 89 | 100 | 47 | 0 | 0 |
 | physics_complex_systems | 64 | 21 | 6 | 0 | 0 |
-| recursive_self_improvement | 76 | 2 | 5 | 0 | 0 |
-| self_learning_loops | 62 | 34 | 15 | 1 | 0 |
+| recursive_self_improvement | 84 | 2 | 5 | 0 | 0 |
+| self_learning_loops | 62 | 34 | 15 | 2 | 0 |
 | swarm_collective_intelligence | 27 | 24 | 21 | 0 | 0 |
 
 ## Architecture ideas (proposals for a human-built PR; never auto-executed)
