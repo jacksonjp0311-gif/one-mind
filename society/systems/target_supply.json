@@ -1,7 +1,7 @@
 {
  "version": 1,
- "cycle_index": 580,
- "last_refill_index": 571,
+ "cycle_index": 583,
+ "last_refill_index": 581,
  "done_pages": {
   "4453a00f513ccdb5": {
    "cycle_id": "20261116T012311Z_c7865a",
@@ -2434,6 +2434,38 @@
   "1a00e579cbf3cd10": {
    "cycle_id": "20261208T043623Z_a2f02d",
    "n_hits": 10
+  },
+  "68da92eda1792f5e": {
+   "cycle_id": "20261209T014346Z_c401ac",
+   "n_hits": 10
+  },
+  "7159868afa318423": {
+   "cycle_id": "20261209T014346Z_c401ac",
+   "n_hits": 10
+  },
+  "d43b01570874653f": {
+   "cycle_id": "20261209T014346Z_c401ac",
+   "n_hits": 10
+  },
+  "da6ab03d0d29afce": {
+   "cycle_id": "20261209T014346Z_c401ac",
+   "n_hits": 10
+  },
+  "e21cef56e5d7dff1": {
+   "cycle_id": "20261209T014346Z_c401ac",
+   "n_hits": 10
+  },
+  "5cfa1ac780ea128a": {
+   "cycle_id": "20261209T014346Z_c401ac",
+   "n_hits": 10
+  },
+  "a368ae5da48d45a6": {
+   "cycle_id": "20261209T014346Z_c401ac",
+   "n_hits": 10
+  },
+  "773637e339757648": {
+   "cycle_id": "20261209T014346Z_c401ac",
+   "n_hits": 10
   }
  },
  "rejected": {
@@ -2687,46 +2719,32 @@
   "A126397": "20261208T043623Z_a2f02d",
   "A126475": "20261208T043623Z_a2f02d",
   "A202303": "20261208T043623Z_a2f02d",
-  "A124999": "20261208T043623Z_a2f02d"
+  "A124999": "20261208T043623Z_a2f02d",
+  "A071900": "20261209T014346Z_c401ac"
  },
- "refills": 76,
- "added": 327,
+ "refills": 77,
+ "added": 328,
  "last": {
-  "cycle_id": "20261208T043623Z_a2f02d",
+  "cycle_id": "20261209T014346Z_c401ac",
   "open_before": 7,
   "pages_read": 8,
-  "requests": 24,
+  "requests": 10,
   "new": [
    {
-    "id": "oc_A164735_0",
+    "id": "oc_A085614_0",
     "form": "relation",
-    "definition": false
-   },
-   {
-    "id": "oc_A164736_0",
-    "form": "relation",
-    "definition": false
-   },
-   {
-    "id": "oc_A082647_0",
-    "form": "relation",
-    "definition": false
-   },
-   {
-    "id": "oc_A136859_0",
-    "form": "gf",
     "definition": false
    }
   ],
   "stats": {
-   "entries": 75,
-   "resolved_skipped": 14,
-   "keyword_skipped": 2,
-   "statements": 84,
-   "parsed": 19,
-   "no_bfile": 13,
-   "fails_on_data": 1,
-   "kept": 4,
+   "entries": 77,
+   "resolved_skipped": 15,
+   "keyword_skipped": 0,
+   "statements": 85,
+   "parsed": 2,
+   "no_bfile": 1,
+   "fails_on_data": 0,
+   "kept": 1,
    "def_candidates": 0
   }
  }

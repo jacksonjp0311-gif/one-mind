@@ -70,10 +70,10 @@
       "concepts": 67,
       "distinct_concepts": 10,
       "papers": 101,
-      "reads": 39
+      "reads": 40
     },
     "open_endedness": {
-      "cards_formed": 105,
+      "cards_formed": 106,
       "cards_kept": 0,
       "cards_tested": 0,
       "concepts": 104,
@@ -112,19 +112,19 @@
       "cards_formed": 15,
       "cards_kept": 0,
       "cards_tested": 2,
-      "concepts": 34,
+      "concepts": 37,
       "distinct_concepts": 6,
-      "papers": 62,
-      "reads": 39
+      "papers": 65,
+      "reads": 40
     },
     "swarm_collective_intelligence": {
-      "cards_formed": 21,
+      "cards_formed": 23,
       "cards_kept": 0,
       "cards_tested": 0,
-      "concepts": 24,
+      "concepts": 26,
       "distinct_concepts": 3,
-      "papers": 27,
-      "reads": 39
+      "papers": 29,
+      "reads": 40
     }
   },
   "fields_with_papers": 14,
@@ -219,7 +219,7 @@
         "swarm_collective_intelligence"
       ],
       "idea": "swarm_topology",
-      "n_papers": 32
+      "n_papers": 34
     },
     {
       "description": "A challenger role that generates harder variants of solved targets for the solver desks (self-play curriculum).",
@@ -244,7 +244,7 @@
         "self_learning_loops"
       ],
       "idea": "self_play_challenger",
-      "n_papers": 28
+      "n_papers": 31
     },
     {
       "description": "A meta-level desk that learns which kinds of self-heal trials tend to win and orders trials accordingly.",
@@ -274,11 +274,11 @@
     }
   ],
   "totals": {
-    "cards_formed": 248,
+    "cards_formed": 251,
     "cards_kept": 0,
     "cards_tested": 3,
-    "concepts": 522,
-    "papers": 1005,
-    "reads": 586
+    "concepts": 527,
+    "papers": 1010,
+    "reads": 589
   }
 }
