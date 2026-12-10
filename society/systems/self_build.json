@@ -1,6 +1,6 @@
 {
  "version": 1,
- "cycle_index": 592,
+ "cycle_index": 595,
  "active": {
   "id": "bp_1a40beac596f0ebe",
   "signature": "1a40beac596f0ebe",
@@ -165,7 +165,7 @@
  },
  "macros": {},
  "last_run": {
-  "cycle_id": "20261209T135013Z_5764a7",
+  "cycle_id": "20261210T044022Z_d78c45",
   "blueprint": "bp_1a40beac596f0ebe",
   "ran": [
    {
@@ -174,41 +174,40 @@
     "actions": 1,
     "counts": {
      "expressions": 260,
-     "fitted": 143,
-     "duplicate": 14,
-     "trivial_formal": 2,
-     "trivial_shuffle_null": 0,
-     "trivial_idle_part": 19,
-     "trivial_implied_parts": 58,
-     "trivial_shared_operand": 3,
+     "fitted": 137,
+     "duplicate": 10,
+     "trivial_formal": 3,
+     "trivial_shuffle_null": 3,
+     "trivial_idle_part": 15,
+     "trivial_implied_parts": 61,
+     "trivial_shared_operand": 1,
      "trivial_growth_dominance": 0,
-     "trivial_case_split": 1,
-     "trivial_parity_rules": 13,
+     "trivial_case_split": 0,
+     "trivial_parity_rules": 12,
      "trivial_running_sum_tail": 0,
      "trivial_basic_inequality": 1,
      "trivial_rewrite_closure": 1,
      "trivial_digit_rule": 0,
      "expected_by_closure": 8,
      "loose_inequality": 0,
-     "tested": 15,
-     "survived": 11,
-     "falsified": 4,
-     "machine_checked": 9,
+     "tested": 21,
+     "survived": 15,
+     "falsified": 6,
+     "machine_checked": 8,
      "surprises": 0,
      "known_result": 0,
      "oeis_known": 0,
-     "oeis_unchecked": 3,
+     "oeis_unchecked": 7,
      "retested": 0,
-     "false_surprises": 0,
-     "trivial_outer_self": 1
+     "false_surprises": 0
     }
    }
   ],
   "actions": 1,
-  "cpu_s": 2.229
+  "cpu_s": 2.789
  },
  "last_skip": {
-  "cycle_id": "20261209T135013Z_5764a7",
+  "cycle_id": "20261210T044022Z_d78c45",
   "reason": "no_candidate_passed_self_test",
   "rejected": [
    {
@@ -278,7 +277,7 @@
  "inconclusive_count": 4,
  "voided_count": 18,
  "heal_turn": null,
- "last_propose_cycle": "20261209T135013Z_5764a7",
+ "last_propose_cycle": "20261210T044022Z_d78c45",
  "operator_stats": {
   "add": {
    "tried": 3,
