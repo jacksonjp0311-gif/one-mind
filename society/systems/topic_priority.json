@@ -71,17 +71,17 @@
       "reason": "inbox_gap"
     },
     {
-      "topic": "agent-mediated",
-      "priority": 1.0,
-      "reason": "inbox_gap"
-    },
-    {
       "topic": "artifact-first",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
     {
       "topic": "ceiling-aware]",
+      "priority": 1.0,
+      "reason": "inbox_gap"
+    },
+    {
+      "topic": "compute-useful",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2026-12-14T14:02:06Z",
-  "updated_cycle": "20261214T135829Z_5cb281",
+  "updated_at": "2026-12-15T11:13:59Z",
+  "updated_cycle": "20261215T110947Z_77d18d",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,

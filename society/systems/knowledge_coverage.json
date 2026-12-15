@@ -42,8 +42,8 @@
       "cards_tested": 0,
       "concepts": 1,
       "distinct_concepts": 1,
-      "papers": 207,
-      "reads": 85
+      "papers": 215,
+      "reads": 86
     },
     "meta_learning": {
       "cards_formed": 14,
@@ -55,13 +55,13 @@
       "reads": 44
     },
     "multi_agent_systems": {
-      "cards_formed": 3,
+      "cards_formed": 4,
       "cards_kept": 0,
       "cards_tested": 0,
-      "concepts": 16,
+      "concepts": 17,
       "distinct_concepts": 5,
-      "papers": 37,
-      "reads": 42
+      "papers": 40,
+      "reads": 43
     },
     "neural_architecture": {
       "cards_formed": 17,
@@ -73,7 +73,7 @@
       "reads": 43
     },
     "open_endedness": {
-      "cards_formed": 124,
+      "cards_formed": 127,
       "cards_kept": 0,
       "cards_tested": 0,
       "concepts": 126,
@@ -100,13 +100,13 @@
       "reads": 43
     },
     "recursive_self_improvement": {
-      "cards_formed": 6,
+      "cards_formed": 8,
       "cards_kept": 0,
       "cards_tested": 0,
-      "concepts": 4,
+      "concepts": 5,
       "distinct_concepts": 4,
-      "papers": 97,
-      "reads": 42
+      "papers": 105,
+      "reads": 43
     },
     "self_learning_loops": {
       "cards_formed": 16,
@@ -160,7 +160,7 @@
         "swarm_collective_intelligence"
       ],
       "idea": "novelty_archive",
-      "n_papers": 129
+      "n_papers": 130
     },
     {
       "description": "A gating step that sends each target to a specialist desk (mixture-of-experts style routing).",
@@ -189,32 +189,6 @@
       ],
       "idea": "specialist_routing",
       "n_papers": 61
-    },
-    {
-      "description": "A challenger role that generates harder variants of solved targets for the solver desks (self-play curriculum).",
-      "examples": [
-        {
-          "arxiv_id": "2611.15426",
-          "field": "self_learning_loops",
-          "title": "SimRec: Learning to Search, Ask, and Recommend from Simulated Interaction"
-        },
-        {
-          "arxiv_id": "2611.10841",
-          "field": "self_learning_loops",
-          "title": "A Gamified Framework for Conflict-Driven Design: Discovering Strategies for Collaborative Resilience with Multi-Agent Learning"
-        },
-        {
-          "arxiv_id": "2611.08908",
-          "field": "self_learning_loops",
-          "title": "Toward LLM Self-Play Under Data Scarcity: Effectiveness, Generalizability, and Trustworthiness"
-        }
-      ],
-      "fields": [
-        "recursive_self_improvement",
-        "self_learning_loops"
-      ],
-      "idea": "self_play_challenger",
-      "n_papers": 37
     },
     {
       "description": "Several improver agents propose over one shared candidate pool and a vote picks one (swarm/consensus topology).",
@@ -246,7 +220,33 @@
         "swarm_collective_intelligence"
       ],
       "idea": "swarm_topology",
-      "n_papers": 36
+      "n_papers": 37
+    },
+    {
+      "description": "A challenger role that generates harder variants of solved targets for the solver desks (self-play curriculum).",
+      "examples": [
+        {
+          "arxiv_id": "2611.15426",
+          "field": "self_learning_loops",
+          "title": "SimRec: Learning to Search, Ask, and Recommend from Simulated Interaction"
+        },
+        {
+          "arxiv_id": "2611.10841",
+          "field": "self_learning_loops",
+          "title": "A Gamified Framework for Conflict-Driven Design: Discovering Strategies for Collaborative Resilience with Multi-Agent Learning"
+        },
+        {
+          "arxiv_id": "2611.08908",
+          "field": "self_learning_loops",
+          "title": "Toward LLM Self-Play Under Data Scarcity: Effectiveness, Generalizability, and Trustworthiness"
+        }
+      ],
+      "fields": [
+        "recursive_self_improvement",
+        "self_learning_loops"
+      ],
+      "idea": "self_play_challenger",
+      "n_papers": 37
     },
     {
       "description": "A meta-level desk that learns which kinds of self-heal trials tend to win and orders trials accordingly.",
@@ -276,11 +276,11 @@
     }
   ],
   "totals": {
-    "cards_formed": 288,
+    "cards_formed": 294,
     "cards_kept": 0,
     "cards_tested": 3,
-    "concepts": 610,
-    "papers": 1171,
-    "reads": 643
+    "concepts": 612,
+    "papers": 1190,
+    "reads": 646
   }
 }
