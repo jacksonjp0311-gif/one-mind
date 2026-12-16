@@ -4,10 +4,10 @@
       "cards_formed": 3,
       "cards_kept": 0,
       "cards_tested": 0,
-      "concepts": 20,
-      "distinct_concepts": 4,
-      "papers": 127,
-      "reads": 43
+      "concepts": 21,
+      "distinct_concepts": 5,
+      "papers": 135,
+      "reads": 44
     },
     "cognitive_science": {
       "cards_formed": 11,
@@ -79,16 +79,16 @@
       "concepts": 126,
       "distinct_concepts": 4,
       "papers": 126,
-      "reads": 43
+      "reads": 44
     },
     "optimization_search": {
-      "cards_formed": 57,
+      "cards_formed": 60,
       "cards_kept": 0,
       "cards_tested": 0,
-      "concepts": 117,
+      "concepts": 126,
       "distinct_concepts": 8,
-      "papers": 106,
-      "reads": 43
+      "papers": 114,
+      "reads": 44
     },
     "physics_complex_systems": {
       "cards_formed": 7,
@@ -182,13 +182,14 @@
         }
       ],
       "fields": [
+        "automated_reasoning",
         "meta_learning",
         "neural_architecture",
         "open_endedness",
         "physics_complex_systems"
       ],
       "idea": "specialist_routing",
-      "n_papers": 64
+      "n_papers": 65
     },
     {
       "description": "Several improver agents propose over one shared candidate pool and a vote picks one (swarm/consensus topology).",
@@ -276,11 +277,11 @@
     }
   ],
   "totals": {
-    "cards_formed": 308,
+    "cards_formed": 311,
     "cards_kept": 0,
     "cards_tested": 3,
-    "concepts": 637,
-    "papers": 1246,
-    "reads": 655
+    "concepts": 647,
+    "papers": 1262,
+    "reads": 658
   }
 }
