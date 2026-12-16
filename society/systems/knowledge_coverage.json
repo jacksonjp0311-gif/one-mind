@@ -70,7 +70,7 @@
       "concepts": 83,
       "distinct_concepts": 12,
       "papers": 123,
-      "reads": 44
+      "reads": 45
     },
     "open_endedness": {
       "cards_formed": 129,
@@ -109,13 +109,13 @@
       "reads": 44
     },
     "self_learning_loops": {
-      "cards_formed": 18,
+      "cards_formed": 19,
       "cards_kept": 0,
       "cards_tested": 2,
-      "concepts": 45,
+      "concepts": 47,
       "distinct_concepts": 8,
-      "papers": 78,
-      "reads": 44
+      "papers": 81,
+      "reads": 45
     },
     "swarm_collective_intelligence": {
       "cards_formed": 27,
@@ -124,7 +124,7 @@
       "concepts": 30,
       "distinct_concepts": 3,
       "papers": 34,
-      "reads": 44
+      "reads": 45
     }
   },
   "fields_with_papers": 14,
@@ -247,7 +247,7 @@
         "self_learning_loops"
       ],
       "idea": "self_play_challenger",
-      "n_papers": 39
+      "n_papers": 41
     },
     {
       "description": "A meta-level desk that learns which kinds of self-heal trials tend to win and orders trials accordingly.",
@@ -277,11 +277,11 @@
     }
   ],
   "totals": {
-    "cards_formed": 312,
+    "cards_formed": 313,
     "cards_kept": 0,
     "cards_tested": 3,
-    "concepts": 649,
-    "papers": 1275,
-    "reads": 661
+    "concepts": 651,
+    "papers": 1278,
+    "reads": 664
   }
 }
