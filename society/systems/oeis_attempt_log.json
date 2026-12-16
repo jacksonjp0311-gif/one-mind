@@ -1,36 +1,6 @@
 {
  "attempts": [
   {
-   "id": "oc_A346074_0",
-   "anum": "A346074",
-   "form": "relation",
-   "depth": 499,
-   "bfile_hi": 1000,
-   "beyond": false,
-   "status": "holds_on_range",
-   "cycle_id": "20261116T020429Z_2f1af3",
-   "planned": 1000,
-   "verified_depth": 499,
-   "prior_tested_hi": 0,
-   "extended": 0,
-   "deep_terms": 0
-  },
-  {
-   "id": "oc_A392211_0",
-   "anum": "A392211",
-   "form": "relation",
-   "depth": 198,
-   "bfile_hi": 1030,
-   "beyond": false,
-   "status": "holds_on_range",
-   "cycle_id": "20261116T020429Z_2f1af3",
-   "planned": 1030,
-   "verified_depth": 198,
-   "prior_tested_hi": 0,
-   "extended": 0,
-   "deep_terms": 0
-  },
-  {
    "id": "oc_A071715_0",
    "anum": "A071715",
    "form": "relation",
@@ -6312,16 +6282,39 @@
    "prior_tested_hi": 0,
    "extended": 0,
    "deep_terms": 0
+  },
+  {
+   "id": "oc_A027059_0",
+   "anum": "A027059",
+   "form": "relation",
+   "depth": 320,
+   "bfile_hi": 750,
+   "beyond": false,
+   "status": "holds_on_range",
+   "cycle_id": "20261216T050132Z_7cfafa",
+   "planned": 750,
+   "verified_depth": 320,
+   "prior_tested_hi": 320,
+   "extended": 0,
+   "deep_terms": 0
+  },
+  {
+   "id": "oc_A230219_0",
+   "anum": "A230219",
+   "form": "relation",
+   "depth": 3000,
+   "bfile_hi": 10000,
+   "beyond": false,
+   "status": "holds_on_range",
+   "cycle_id": "20261216T050626Z_40547c",
+   "planned": 10000,
+   "verified_depth": 3000,
+   "prior_tested_hi": 3000,
+   "extended": 0,
+   "deep_terms": 0
   }
  ],
  "by_cycle": {
-  "20261125T222325Z_c7afeb": [
-   "oc_A187166_0",
-   "oc_A358587_0"
-  ],
-  "20261126T040328Z_e51f50": [
-   "oc_A303639_0"
-  ],
   "20261126T133000Z_afee7b": [
    "oc_A321777_0"
   ],
@@ -6581,11 +6574,15 @@
   ],
   "20261213T081749Z_744220": [
    "oc_A370410_0"
+  ],
+  "20261216T050132Z_7cfafa": [
+   "oc_A027059_0"
+  ],
+  "20261216T050626Z_40547c": [
+   "oc_A230219_0"
   ]
  },
  "last_forms": [
-  "relation",
-  "relation",
   "gf",
   "relation",
   "relation",
@@ -6600,6 +6597,8 @@
   "gf",
   "relation",
   "gf",
+  "relation",
+  "relation",
   "relation",
   "relation",
   "relation",

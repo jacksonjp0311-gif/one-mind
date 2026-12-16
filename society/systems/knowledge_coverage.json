@@ -10,22 +10,22 @@
       "reads": 43
     },
     "cognitive_science": {
-      "cards_formed": 10,
+      "cards_formed": 11,
       "cards_kept": 0,
       "cards_tested": 1,
-      "concepts": 11,
+      "concepts": 12,
       "distinct_concepts": 4,
-      "papers": 24,
-      "reads": 43
+      "papers": 27,
+      "reads": 44
     },
     "consciousness_self_models": {
       "cards_formed": 5,
       "cards_kept": 0,
       "cards_tested": 0,
-      "concepts": 29,
+      "concepts": 32,
       "distinct_concepts": 7,
-      "papers": 34,
-      "reads": 43
+      "papers": 41,
+      "reads": 44
     },
     "learning_theory": {
       "cards_formed": 2,
@@ -46,13 +46,13 @@
       "reads": 86
     },
     "meta_learning": {
-      "cards_formed": 14,
+      "cards_formed": 16,
       "cards_kept": 0,
       "cards_tested": 0,
-      "concepts": 50,
-      "distinct_concepts": 6,
-      "papers": 64,
-      "reads": 44
+      "concepts": 56,
+      "distinct_concepts": 7,
+      "papers": 72,
+      "reads": 45
     },
     "multi_agent_systems": {
       "cards_formed": 4,
@@ -73,7 +73,7 @@
       "reads": 44
     },
     "open_endedness": {
-      "cards_formed": 127,
+      "cards_formed": 129,
       "cards_kept": 0,
       "cards_tested": 0,
       "concepts": 126,
@@ -118,7 +118,7 @@
       "reads": 44
     },
     "swarm_collective_intelligence": {
-      "cards_formed": 25,
+      "cards_formed": 26,
       "cards_kept": 0,
       "cards_tested": 0,
       "concepts": 30,
@@ -272,15 +272,15 @@
         "self_learning_loops"
       ],
       "idea": "meta_controller",
-      "n_papers": 28
+      "n_papers": 30
     }
   ],
   "totals": {
-    "cards_formed": 300,
+    "cards_formed": 306,
     "cards_kept": 0,
     "cards_tested": 3,
-    "concepts": 622,
-    "papers": 1208,
-    "reads": 649
+    "concepts": 632,
+    "papers": 1226,
+    "reads": 652
   }
 }
