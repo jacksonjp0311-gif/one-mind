@@ -2,11 +2,11 @@
 
 > Measured feed from accepted/strong RSI ledger findings into improver, skill_router, and genome mutation biases. **Not AGI. Not consciousness.**
 
-**Updated:** 2026-12-17T16:15:23Z  
-**Cycle:** `20261217T160856Z_ed1280`  
+**Updated:** 2026-12-17T16:35:08Z  
+**Cycle:** `20261217T163059Z_00266b`  
 **Strength:** 0.85  
 **Accepted RSI findings:** 6  
-**Strong candidates:** 1660  
+**Strong candidates:** 1669  
 
 See society/systems/rsi_coupling.json for biases.
 
