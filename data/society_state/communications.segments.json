@@ -1,0 +1,26 @@
+{
+  "kind": "communications",
+  "note": "Append-only segment list. Segment 1 is the original file, left untouched after rotation. New appends go to the active segment. Earlier bytes are never rewritten.",
+  "primary": "communications.jsonl",
+  "segments": [
+    {
+      "bytes": 41943569,
+      "id": 1,
+      "kind": "file",
+      "last_line_sha256": "88803be6c097dd909349cc460fe4c6fa4f8348a7d5fe84d66c60098b45b18536",
+      "path": "communications.jsonl",
+      "prev_sha256": "",
+      "status": "closed"
+    },
+    {
+      "bytes": 35833,
+      "id": 2,
+      "kind": "file",
+      "path": "communications/communications-0002.jsonl",
+      "prev_sha256": "88803be6c097dd909349cc460fe4c6fa4f8348a7d5fe84d66c60098b45b18536",
+      "status": "active"
+    }
+  ],
+  "threshold_bytes": 41943040,
+  "version": 1
+}
