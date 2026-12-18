@@ -6,8 +6,8 @@
       "cards_tested": 0,
       "concepts": 25,
       "distinct_concepts": 5,
-      "papers": 154,
-      "reads": 47
+      "papers": 155,
+      "reads": 48
     },
     "cognitive_science": {
       "cards_formed": 11,
@@ -73,22 +73,22 @@
       "reads": 48
     },
     "open_endedness": {
-      "cards_formed": 140,
+      "cards_formed": 144,
       "cards_kept": 0,
       "cards_tested": 0,
-      "concepts": 137,
+      "concepts": 142,
       "distinct_concepts": 4,
-      "papers": 138,
-      "reads": 47
+      "papers": 143,
+      "reads": 48
     },
     "optimization_search": {
-      "cards_formed": 62,
+      "cards_formed": 64,
       "cards_kept": 0,
       "cards_tested": 0,
-      "concepts": 132,
+      "concepts": 135,
       "distinct_concepts": 8,
-      "papers": 120,
-      "reads": 47
+      "papers": 122,
+      "reads": 48
     },
     "physics_complex_systems": {
       "cards_formed": 7,
@@ -160,7 +160,7 @@
         "swarm_collective_intelligence"
       ],
       "idea": "novelty_archive",
-      "n_papers": 141
+      "n_papers": 146
     },
     {
       "description": "A gating step that sends each target to a specialist desk (mixture-of-experts style routing).",
@@ -248,7 +248,7 @@
         "swarm_collective_intelligence"
       ],
       "idea": "swarm_topology",
-      "n_papers": 43
+      "n_papers": 44
     },
     {
       "description": "A meta-level desk that learns which kinds of self-heal trials tend to win and orders trials accordingly.",
@@ -278,11 +278,11 @@
     }
   ],
   "totals": {
-    "cards_formed": 331,
+    "cards_formed": 337,
     "cards_kept": 0,
     "cards_tested": 3,
-    "concepts": 706,
-    "papers": 1414,
-    "reads": 715
+    "concepts": 714,
+    "papers": 1422,
+    "reads": 718
   }
 }

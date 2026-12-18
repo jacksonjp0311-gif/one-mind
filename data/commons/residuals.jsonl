@@ -1882,3 +1882,6 @@
 {"ts": "2026-12-18T16:55:48Z", "n_agents": 14, "n_conflicts": 20, "high": [["spark", 0.5858], ["improver", 0.36519999999999997], ["pathfinder", 0.3507]], "stats": {"updates": 26017, "conflicts": 88840, "redebatess": 3710}}
 {"ts": "2026-12-18T17:03:43Z", "n_agents": 14, "n_conflicts": 20, "high": [["spark", 0.585989], ["improver", 0.36564700000000006], ["pathfinder", 0.351042]], "stats": {"updates": 26031, "conflicts": 88888, "redebatess": 3712}}
 {"ts": "2026-12-18T17:11:30Z", "n_agents": 14, "n_conflicts": 20, "high": [["spark", 0.5858945], ["improver", 0.36542349999999996], ["pathfinder", 0.350871]], "stats": {"updates": 26045, "conflicts": 88936, "redebatess": 3714}}
+{"ts": "2026-12-18T20:47:01Z", "n_agents": 14, "n_conflicts": 20, "high": [["spark", 0.5858315], ["improver", 0.3652745], ["pathfinder", 0.35075700000000004]], "stats": {"updates": 26059, "conflicts": 88984, "redebatess": 3716}}
+{"ts": "2026-12-18T20:53:55Z", "n_agents": 14, "n_conflicts": 20, "high": [["spark", 0.5859575], ["improver", 0.3655725000000001], ["pathfinder", 0.350985]], "stats": {"updates": 26073, "conflicts": 89032, "redebatess": 3718}}
+{"ts": "2026-12-18T21:01:53Z", "n_agents": 14, "n_conflicts": 20, "high": [["spark", 0.5858315], ["improver", 0.3652745], ["pathfinder", 0.35075700000000004]], "stats": {"updates": 26087, "conflicts": 89080, "redebatess": 3720}}
