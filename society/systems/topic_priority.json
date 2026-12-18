@@ -71,12 +71,12 @@
       "reason": "inbox_gap"
     },
     {
-      "topic": "artifact-first",
+      "topic": "agent-mediated",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
     {
-      "topic": "brain-to-text",
+      "topic": "artifact-first",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2026-12-18T10:30:26Z",
-  "updated_cycle": "20261218T102705Z_c0b376",
+  "updated_at": "2026-12-18T10:50:48Z",
+  "updated_cycle": "20261218T104813Z_39d783",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,
