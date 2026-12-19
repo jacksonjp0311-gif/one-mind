@@ -4,20 +4,6 @@
    "id": "oc_A322600_0",
    "anum": "A322600",
    "form": "gf",
-   "depth": 1000,
-   "bfile_hi": 1000,
-   "beyond": false,
-   "status": "proof_rejected",
-   "cycle_id": "20261116T033914Z_856c19",
-   "planned": 20000,
-   "verified_depth": 1000,
-   "prior_tested_hi": 0,
-   "extended": 1000
-  },
-  {
-   "id": "oc_A322600_0",
-   "anum": "A322600",
-   "form": "gf",
    "depth": 19999,
    "bfile_hi": 1000,
    "beyond": true,
@@ -6324,12 +6310,24 @@
    "fast_cfinite": true,
    "deep_terms": 20000,
    "deep_elapsed_s": 0.05
+  },
+  {
+   "id": "oc_A278472_0",
+   "anum": "A278472",
+   "form": "relation",
+   "depth": 249,
+   "bfile_hi": 1000,
+   "beyond": false,
+   "status": "holds_on_range",
+   "cycle_id": "20261219T055022Z_f78817",
+   "planned": 1000,
+   "verified_depth": 249,
+   "prior_tested_hi": 249,
+   "extended": 0,
+   "deep_terms": 0
   }
  ],
  "by_cycle": {
-  "20261128T052156Z_c74807": [
-   "oc_A277624_0"
-  ],
   "20261128T052759Z_720c5e": [
    "oc_A126568_0"
   ],
@@ -6592,6 +6590,9 @@
   "20261219T004644Z_3dd7c8": [
    "oc_A198474_0",
    "oc_A140829_0"
+  ],
+  "20261219T055022Z_f78817": [
+   "oc_A278472_0"
   ]
  },
  "last_forms": [
@@ -6607,13 +6608,13 @@
   "relation",
   "relation",
   "relation",
-  "relation",
   "gf",
   "relation",
   "gf",
   "gf",
   "gf",
   "gf",
-  "gf"
+  "gf",
+  "relation"
  ]
 }
