@@ -1,39 +1,6 @@
 {
  "attempts": [
   {
-   "id": "oc_A322600_0",
-   "anum": "A322600",
-   "form": "gf",
-   "depth": 19999,
-   "bfile_hi": 1000,
-   "beyond": true,
-   "status": "holds_on_range",
-   "cycle_id": "20261116T033914Z_856c19",
-   "planned": 20000,
-   "verified_depth": 19999,
-   "prior_tested_hi": 0,
-   "extended": 19499,
-   "cap_reason": "term_cap",
-   "cap_value": 20000,
-   "fast_cfinite": true,
-   "deep_terms": 20000,
-   "deep_elapsed_s": 0.03
-  },
-  {
-   "id": "oc_A322599_0",
-   "anum": "A322599",
-   "form": "gf",
-   "depth": 1000,
-   "bfile_hi": 1000,
-   "beyond": false,
-   "status": "proof_rejected",
-   "cycle_id": "20261116T033914Z_856c19",
-   "planned": 20000,
-   "verified_depth": 1000,
-   "prior_tested_hi": 0,
-   "extended": 1000
-  },
-  {
    "id": "oc_A322599_0",
    "anum": "A322599",
    "form": "gf",
@@ -6325,15 +6292,43 @@
    "prior_tested_hi": 249,
    "extended": 0,
    "deep_terms": 0
+  },
+  {
+   "id": "oc_A243816_0",
+   "anum": "A243816",
+   "form": "relation",
+   "depth": 269,
+   "bfile_hi": 1000,
+   "beyond": false,
+   "status": "holds_on_range",
+   "cycle_id": "20261219T112556Z_70e34b",
+   "planned": 1000,
+   "verified_depth": 269,
+   "prior_tested_hi": 269,
+   "extended": 0,
+   "deep_terms": 0
+  },
+  {
+   "id": "oc_A322600_0",
+   "anum": "A322600",
+   "form": "gf",
+   "depth": 19999,
+   "bfile_hi": 1000,
+   "beyond": true,
+   "status": "holds_on_range",
+   "cycle_id": "20261219T113322Z_de080e",
+   "planned": 20000,
+   "verified_depth": 19999,
+   "prior_tested_hi": 19999,
+   "extended": 0,
+   "cap_reason": "term_cap",
+   "cap_value": 20000,
+   "fast_cfinite": true,
+   "deep_terms": 20000,
+   "deep_elapsed_s": 0.04
   }
  ],
  "by_cycle": {
-  "20261128T052759Z_720c5e": [
-   "oc_A126568_0"
-  ],
-  "20261128T140027Z_3b5128": [
-   "oc_A001712_0"
-  ],
   "20261128T142141Z_8098cb": [
    "oc_A164734_0"
   ],
@@ -6593,6 +6588,12 @@
   ],
   "20261219T055022Z_f78817": [
    "oc_A278472_0"
+  ],
+  "20261219T112556Z_70e34b": [
+   "oc_A243816_0"
+  ],
+  "20261219T113322Z_de080e": [
+   "oc_A322600_0"
   ]
  },
  "last_forms": [
@@ -6606,8 +6607,6 @@
   "relation",
   "relation",
   "relation",
-  "relation",
-  "relation",
   "gf",
   "relation",
   "gf",
@@ -6615,6 +6614,8 @@
   "gf",
   "gf",
   "gf",
-  "relation"
+  "relation",
+  "relation",
+  "gf"
  ]
 }
