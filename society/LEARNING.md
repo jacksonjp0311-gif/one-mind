@@ -10,12 +10,12 @@ AGI, not a novel theorem, and not a breakthrough claim.
 
 - Method cards tried: **3**
 - Kept: **14**
-- Reverted (including twin-not-better): **23**
+- Reverted (including twin-not-better): **24**
 - Voided (environment changed mid-trial): **19**
 - Inconclusive (no signal in either window; not counted against the action): **6**
 - Proposed this snapshot: **12**
 - Waiting on a twin judgment: **0**
-- Hive decision deferred **1** times (`set_knob:direction=up:name=park_cycles:value=11`), waiting on a clean 6-cycle window (same Wilson 700‰ gate).
+- Hive decision deferred **1** times (`set_knob:direction=up:name=park_cycles:value=14`), waiting on a clean 6-cycle window (same Wilson 700‰ gate).
 - Hive shadow picks: resolved 1, correct 0, pending 199, accuracy 0‰
 
 ## Per method card
@@ -39,12 +39,11 @@ AGI, not a novel theorem, and not a breakthrough claim.
 | `set_knob:perturb_cooldown_cycles` | 2 | 0 | 1 | 0‰ |
 | `set_knob:perturb_epsilon` | 3 | 0 | 1 | 0‰ |
 | `set_knob:perturb_max_cycles` | 1 | 0 | 1 | 0‰ |
-| `set_knob:step_size` | 5 | 0 | 3 | 0‰ |
+| `set_knob:step_size` | 6 | 0 | 4 | 0‰ |
 | `set_knob:unused_menu_cycles` | 1 | 0 | 1 | 0‰ |
 
 ## Recent outcomes
 
-- `voided` · card `—` · family `set_knob:step_size` · cycle `20261126T035512Z_d5daec` (baseline 4.0, trial None)
 - `reverted` · card `—` · family `set_knob:step_size` · cycle `20261126T224135Z_da9397` (baseline 4.0, trial 3.0)
 - `reverted` · card `—` · family `set_knob:park_cycles` · cycle `20261127T045155Z_f9fa13` (baseline 2.0, trial 0.0)
 - `reverted` · card `—` · family `set_knob:evaluation_window` · cycle `20261130T014036Z_23536e` (baseline 4.0, trial 4.0)
@@ -56,6 +55,7 @@ AGI, not a novel theorem, and not a breakthrough claim.
 - `reverted` · card `mc_ce948e178945` · family `set_knob:perturb_max_cycles` · cycle `20261209T013039Z_099339` (baseline 1.0, trial 0.0)
 - `reverted` · card `—` · family `set_knob:evaluation_window` · cycle `20261211T103525Z_f44db8` (baseline 5.0, trial 4.0)
 - `reverted` · card `—` · family `set_knob:park_cycles` · cycle `20261212T040902Z_ba3641` (baseline 2.0, trial 0.0)
+- `reverted` · card `—` · family `set_knob:step_size` · cycle `20261219T060817Z_9ce1fc` (baseline 4.0, trial 3.0)
 
 ## Reading breadth (knowledge library)
 
