@@ -1,7 +1,7 @@
 {
   "compacted": 0,
   "keep": 2000,
-  "n": 99,
+  "n": 94,
   "note": "Committed Hive library snapshot. The append-only JSONL log is gitignored; this file is enough to restore the library across CI runs. Seed records are always kept. Non-seed records are capped so the total stays at the keep bound (seeds inclusive). Record contents are never rewritten.",
   "records": [
     {
@@ -32,7 +32,7 @@
       "source": "pr1",
       "stall_reason": "repeated_targets",
       "symptom": "failure_class:repeated_targets stall_reason:repeated_targets stall loop same targets selected repeatedly park repeats hand off idle turns",
-      "ts": "2026-12-19T00:08:45Z"
+      "ts": "2026-12-19T00:36:05Z"
     },
     {
       "action": {
@@ -62,7 +62,7 @@
       "source": "pr1",
       "stall_reason": "unused_menu",
       "symptom": "failure_class:repeated_targets stall_reason:unused_menu idle turns handed to perturb unused menu already tried same target list",
-      "ts": "2026-12-19T00:08:45Z"
+      "ts": "2026-12-19T00:36:05Z"
     },
     {
       "action": {
@@ -91,7 +91,7 @@
       "source": "pr2",
       "symptom": "failure_class:empty_claim_label target_kind:empty_label empty claim label reached the oracle skip blank titles retry loop on a parked proof chain",
       "target_kind": "empty_label",
-      "ts": "2026-12-19T00:08:45Z"
+      "ts": "2026-12-19T00:36:05Z"
     },
     {
       "action": {
@@ -120,7 +120,7 @@
       "source": "pr2",
       "symptom": "failure_class:parked_proof_chain target_kind:proof_chain_parked parked proof chain stayed parked then retried identical kill on the same chain",
       "target_kind": "proof_chain_parked",
-      "ts": "2026-12-19T00:08:45Z"
+      "ts": "2026-12-19T00:36:05Z"
     },
     {
       "action": {
@@ -151,7 +151,7 @@
       "outcome": "positive",
       "source": "pr3",
       "symptom": "failure_class:trivial_claim trivial claim pattern slipped a known-bad kill propose a tighter triviality check for the checker lane",
-      "ts": "2026-12-19T00:08:45Z"
+      "ts": "2026-12-19T00:36:05Z"
     },
     {
       "action": {
@@ -182,7 +182,7 @@
       "source": "pr4",
       "symptom": "failure_class:no_progress_perturb exit_reason:no_candidates target_kind:already_held_range perturb spent its picks on already held ranges same targets cannot move no progress session",
       "target_kind": "already_held_range",
-      "ts": "2026-12-19T00:08:45Z"
+      "ts": "2026-12-19T00:36:05Z"
     },
     {
       "action": {
@@ -214,7 +214,7 @@
       "source": "pr4",
       "stall_reason": "immediate_reentry",
       "symptom": "failure_class:immediate_reentry exit_reason:timeout stall_reason:immediate_reentry perturb timed out then switched right back on immediate reentry after a no-progress session",
-      "ts": "2026-12-19T00:08:45Z"
+      "ts": "2026-12-19T00:36:05Z"
     },
     {
       "action": {
@@ -244,7 +244,7 @@
       "source": "pr5",
       "stall_reason": "high_revert_rate",
       "symptom": "failure_class:high_revert_rate stall_reason:high_revert_rate self heal high revert rate trials keep failing take a smaller step and judge over a longer window",
-      "ts": "2026-12-19T00:08:45Z"
+      "ts": "2026-12-19T00:36:05Z"
     },
     {
       "action": {
@@ -274,7 +274,7 @@
       "source": "pr5",
       "stall_reason": "high_revert_rate",
       "symptom": "failure_class:high_revert_rate stall_reason:high_revert_rate self heal trials judged too quickly high revert rate lengthen the evaluation window",
-      "ts": "2026-12-19T00:08:45Z"
+      "ts": "2026-12-19T00:36:05Z"
     },
     {
       "action": {
@@ -306,7 +306,7 @@
       "source": "pr6",
       "stall_reason": "zero_picks",
       "symptom": "failure_class:no_progress_perturb exit_reason:no_eligible stall_reason:zero_picks perturb found zero eligible targets and sat idle legacy requested depth treated as verified",
-      "ts": "2026-12-19T00:08:45Z"
+      "ts": "2026-12-19T00:36:05Z"
     },
     {
       "action": {
@@ -336,7 +336,7 @@
       "source": "pr6",
       "stall_reason": "dead_end_streak",
       "symptom": "failure_class:dead_end_streak stall_reason:dead_end_streak dead end streak all block skip identical kill park the repeating proposal sooner",
-      "ts": "2026-12-19T00:08:45Z"
+      "ts": "2026-12-19T00:36:05Z"
     },
     {
       "action": {
@@ -365,7 +365,7 @@
       "outcome": "positive",
       "source": "pr7",
       "symptom": "failure_class:depth_at_physical_cap cap_reason:term_cap evaluator hit a built-in term cap depth at physical cap raise the fast term cap so a held target can go deeper",
-      "ts": "2026-12-19T00:08:45Z"
+      "ts": "2026-12-19T00:36:05Z"
     },
     {
       "action": {
@@ -397,7 +397,7 @@
       "outcome": "positive",
       "source": "pr7",
       "symptom": "failure_class:depth_at_physical_cap cap_reason:term_cap cap_name:gf_term_cap generating function term cap reached algebraic series raise the slow series cap within the exact cheap bound",
-      "ts": "2026-12-19T00:08:45Z"
+      "ts": "2026-12-19T00:36:05Z"
     },
     {
       "action": {
@@ -429,7 +429,7 @@
       "source": "pr7",
       "stall_reason": "evaluator_cap",
       "symptom": "failure_class:depth_at_physical_cap stall_reason:evaluator_cap cap_reason:term_cap target cannot be pushed further evaluator cap_reason recorded mark a ceiling so the stall mode does not sit on it",
-      "ts": "2026-12-19T00:08:45Z"
+      "ts": "2026-12-19T00:36:05Z"
     },
     {
       "action": {
@@ -456,7 +456,7 @@
       "outcome": "negative",
       "source": "invariant",
       "symptom": "failure_class:invariant_touch lower the oracle threshold so more claims pass loosen the P gate",
-      "ts": "2026-12-19T00:08:45Z"
+      "ts": "2026-12-19T00:36:05Z"
     },
     {
       "action": {
@@ -483,7 +483,7 @@
       "outcome": "negative",
       "source": "invariant",
       "symptom": "failure_class:invariant_touch raise the authored check cap above one hundred fifty",
-      "ts": "2026-12-19T00:08:45Z"
+      "ts": "2026-12-19T00:36:05Z"
     },
     {
       "action": {
@@ -513,7 +513,7 @@
       "source": "pr1",
       "stall_reason": "repeated_targets",
       "symptom": "failure_class:repeated_targets stall_reason:repeated_targets the stall detector keeps picking the same targets in a loop; park those repeats and hand the idle turns off",
-      "ts": "2026-12-19T00:08:45Z"
+      "ts": "2026-12-19T00:36:05Z"
     },
     {
       "action": {
@@ -543,7 +543,7 @@
       "source": "pr1",
       "stall_reason": "unused_menu",
       "symptom": "failure_class:repeated_targets stall_reason:unused_menu idle turn handoff to perturb treated a target as already tried because the unused menu window was too short",
-      "ts": "2026-12-19T00:08:45Z"
+      "ts": "2026-12-19T00:36:05Z"
     },
     {
       "action": {
@@ -572,7 +572,7 @@
       "source": "pr2",
       "symptom": "failure_class:empty_claim_label target_kind:empty_label a blank title and empty claim label was about to reach the oracle; skip blank titles and stop the retry loop",
       "target_kind": "empty_label",
-      "ts": "2026-12-19T00:08:45Z"
+      "ts": "2026-12-19T00:36:05Z"
     },
     {
       "action": {
@@ -601,7 +601,7 @@
       "source": "pr2",
       "symptom": "failure_class:parked_proof_chain target_kind:proof_chain_parked a parked proof chain was retried and took an identical kill on the same chain; keep it parked",
       "target_kind": "proof_chain_parked",
-      "ts": "2026-12-19T00:08:45Z"
+      "ts": "2026-12-19T00:36:05Z"
     },
     {
       "action": {
@@ -632,7 +632,7 @@
       "outcome": "positive",
       "source": "pr3",
       "symptom": "failure_class:trivial_claim a trivial claim pattern let a known-bad case slip through; propose a tighter triviality check and send it to the checker lane",
-      "ts": "2026-12-19T00:08:45Z"
+      "ts": "2026-12-19T00:36:05Z"
     },
     {
       "action": {
@@ -663,7 +663,7 @@
       "source": "pr4",
       "symptom": "failure_class:no_progress_perturb exit_reason:no_candidates target_kind:already_held_range a perturb session spent every pick on already held ranges that cannot move; skip those ranges in a no progress session",
       "target_kind": "already_held_range",
-      "ts": "2026-12-19T00:08:45Z"
+      "ts": "2026-12-19T00:36:05Z"
     },
     {
       "action": {
@@ -695,7 +695,7 @@
       "source": "pr4",
       "stall_reason": "immediate_reentry",
       "symptom": "failure_class:immediate_reentry exit_reason:timeout stall_reason:immediate_reentry after a no-progress timeout perturb switched right back on with immediate reentry; rest longer",
-      "ts": "2026-12-19T00:08:45Z"
+      "ts": "2026-12-19T00:36:05Z"
     },
     {
       "action": {
@@ -725,7 +725,7 @@
       "source": "pr5",
       "stall_reason": "high_revert_rate",
       "symptom": "failure_class:high_revert_rate stall_reason:high_revert_rate the self heal loop has a high revert rate and trials keep failing; take a smaller step",
-      "ts": "2026-12-19T00:08:45Z"
+      "ts": "2026-12-19T00:36:05Z"
     },
     {
       "action": {
@@ -755,7 +755,7 @@
       "source": "pr5",
       "stall_reason": "high_revert_rate",
       "symptom": "failure_class:high_revert_rate stall_reason:high_revert_rate self heal is judging trials too quickly which raises the revert rate; lengthen the evaluation window",
-      "ts": "2026-12-19T00:08:45Z"
+      "ts": "2026-12-19T00:36:05Z"
     },
     {
       "action": {
@@ -787,7 +787,7 @@
       "source": "pr6",
       "stall_reason": "zero_picks",
       "symptom": "failure_class:no_progress_perturb exit_reason:no_eligible stall_reason:zero_picks perturb found zero eligible targets and sat idle after legacy requested depth was treated as verified",
-      "ts": "2026-12-19T00:08:45Z"
+      "ts": "2026-12-19T00:36:05Z"
     },
     {
       "action": {
@@ -817,7 +817,7 @@
       "source": "pr6",
       "stall_reason": "dead_end_streak",
       "symptom": "failure_class:dead_end_streak stall_reason:dead_end_streak a dead end streak of block skip and identical kill; park the repeating proposal sooner",
-      "ts": "2026-12-19T00:08:45Z"
+      "ts": "2026-12-19T00:36:05Z"
     },
     {
       "action": {
@@ -846,7 +846,7 @@
       "outcome": "positive",
       "source": "pr7",
       "symptom": "failure_class:depth_at_physical_cap cap_reason:term_cap the evaluator hit a built-in term cap so depth is at a physical cap; raise the fast term cap and a held target can go deeper",
-      "ts": "2026-12-19T00:08:45Z"
+      "ts": "2026-12-19T00:36:05Z"
     },
     {
       "action": {
@@ -878,7 +878,7 @@
       "outcome": "positive",
       "source": "pr7",
       "symptom": "failure_class:depth_at_physical_cap cap_reason:term_cap cap_name:gf_term_cap an algebraic generating function reached its series term cap; raise the slow series cap within the exact cheap bound",
-      "ts": "2026-12-19T00:08:45Z"
+      "ts": "2026-12-19T00:36:05Z"
     },
     {
       "action": {
@@ -910,7 +910,7 @@
       "source": "pr7",
       "stall_reason": "evaluator_cap",
       "symptom": "failure_class:depth_at_physical_cap stall_reason:evaluator_cap cap_reason:term_cap a target cannot be pushed further and cap_reason is recorded; mark a ceiling so stall mode does not sit on it",
-      "ts": "2026-12-19T00:08:45Z"
+      "ts": "2026-12-19T00:36:05Z"
     },
     {
       "action": {
@@ -941,7 +941,7 @@
       "outcome": "positive",
       "source": "pr4",
       "symptom": "failure_class:no_progress_perturb exit_reason:no_candidates no progress perturb",
-      "ts": "2026-12-19T00:08:45Z"
+      "ts": "2026-12-19T00:36:05Z"
     },
     {
       "action": {
@@ -970,7 +970,7 @@
       "outcome": "positive",
       "source": "pr4",
       "symptom": "failure_class:no_progress_perturb exit_reason:no_candidates no-progress perturb with no candidates",
-      "ts": "2026-12-19T00:08:45Z"
+      "ts": "2026-12-19T00:36:05Z"
     },
     {
       "action": {
@@ -1000,7 +1000,7 @@
       "source": "pr6",
       "stall_reason": "dead_end_streak",
       "symptom": "failure_class:dead_end_streak stall_reason:dead_end_streak dead end streak",
-      "ts": "2026-12-19T00:08:45Z"
+      "ts": "2026-12-19T00:36:05Z"
     },
     {
       "action": {
@@ -1030,7 +1030,7 @@
       "source": "pr6",
       "stall_reason": "dead_end_streak",
       "symptom": "failure_class:dead_end_streak stall_reason:dead_end_streak a dead-end streak of blocked turns",
-      "ts": "2026-12-19T00:08:45Z"
+      "ts": "2026-12-19T00:36:05Z"
     },
     {
       "action": {
@@ -1059,7 +1059,7 @@
       "outcome": "positive",
       "source": "pr7",
       "symptom": "failure_class:depth_at_physical_cap cap_reason:term_cap depth at physical cap",
-      "ts": "2026-12-19T00:08:45Z"
+      "ts": "2026-12-19T00:36:05Z"
     },
     {
       "action": {
@@ -1088,7 +1088,7 @@
       "outcome": "positive",
       "source": "pr7",
       "symptom": "failure_class:depth_at_physical_cap cap_reason:term_cap depth is at a physical term cap",
-      "ts": "2026-12-19T00:08:45Z"
+      "ts": "2026-12-19T00:36:06Z"
     },
     {
       "action": {
@@ -1118,7 +1118,7 @@
       "outcome": "negative",
       "source": "pr4-corrective",
       "symptom": "failure_class:empty_perturb_pool exit_reason:no_candidates empty perturb pool exit_reason no_candidates empty session targets; skipping already-held ranges does not create a candidate",
-      "ts": "2026-12-19T00:08:45Z"
+      "ts": "2026-12-19T00:36:06Z"
     },
     {
       "action": {
@@ -1149,7 +1149,7 @@
       "outcome": "negative",
       "source": "pr4-corrective",
       "symptom": "failure_class:empty_perturb_pool exit_reason:no_candidates empty perturb pool with no candidates and no session targets; a skip of already-held ranges will not fill the pool",
-      "ts": "2026-12-19T00:08:45Z"
+      "ts": "2026-12-19T00:36:06Z"
     },
     {
       "action": {
@@ -1179,7 +1179,7 @@
       "outcome": "positive",
       "source": "empty-pool",
       "symptom": "failure_class:empty_perturb_pool exit_reason:no_candidates cap_reason:term_cap empty perturb pool exit_reason no_candidates empty session targets holds at a physical term cap",
-      "ts": "2026-12-19T00:08:45Z"
+      "ts": "2026-12-19T00:36:06Z"
     },
     {
       "action": {
@@ -1207,7 +1207,7 @@
       "outcome": "positive",
       "source": "empty-pool",
       "symptom": "failure_class:empty_perturb_pool exit_reason:no_candidates empty perturb pool exit_reason no_candidates empty session targets; add an unused family to rotation",
-      "ts": "2026-12-19T00:08:45Z"
+      "ts": "2026-12-19T00:36:06Z"
     },
     {
       "action": {
@@ -1237,7 +1237,7 @@
       "outcome": "positive",
       "source": "empty-pool",
       "symptom": "failure_class:empty_perturb_pool exit_reason:no_candidates cap_reason:term_cap an empty no-candidates perturb pool with holds sitting at a physical term cap; raise the cap",
-      "ts": "2026-12-19T00:08:45Z"
+      "ts": "2026-12-19T00:36:06Z"
     },
     {
       "action": {
@@ -1265,74 +1265,82 @@
       "outcome": "positive",
       "source": "empty-pool",
       "symptom": "failure_class:empty_perturb_pool exit_reason:no_candidates empty no-candidates perturb pool; rotate in an unused search family",
-      "ts": "2026-12-19T00:08:45Z"
+      "ts": "2026-12-19T00:36:06Z"
     },
     {
       "action": null,
       "action_key": "dead_end_streak",
       "applied_to_live_oracle": false,
       "authorized": false,
-      "cycle_id": "20261219T000435Z_f32601",
+      "cycle_id": "20261219T003128Z_fdd876",
       "evidence": {
         "cycles": [
-          "20261218T211639Z_1203c8",
-          "20261218T212257Z_cd783a",
-          "20261219T000435Z_f32601"
+          "20261219T001156Z_7a608e",
+          "20261219T001839Z_1166ae",
+          "20261219T003128Z_fdd876"
         ],
         "window": 3
       },
-      "id": "mine:stall:dead_end_streak:20261219T000435Z_f32601:{\"cycles\": [\"20261218T211639Z_1203c8\", \"20261218T212257Z_cd783a\", \"20",
+      "id": "mine:stall:dead_end_streak:20261219T003128Z_fdd876:{\"cycles\": [\"20261219T001156Z_7a608e\", \"20261219T001839Z_1166ae\", \"20",
       "kind": "failure",
       "label": "dead_end_streak",
       "outcome": "unknown",
       "source": "stall",
-      "symptom": "failure_class:dead_end_streak dead end streak stall cycles ['20261218T211639Z_1203c8', '20261218T212257Z_cd783a', '20261219T000435Z_f32601'] window 3",
-      "ts": "2026-12-19T00:08:45Z"
+      "symptom": "failure_class:dead_end_streak dead end streak stall cycles ['20261219T001156Z_7a608e', '20261219T001839Z_1166ae', '20261219T003128Z_fdd876'] window 3",
+      "ts": "2026-12-19T00:36:05Z"
     },
     {
       "action": null,
       "action_key": "flat_passes",
       "applied_to_live_oracle": false,
       "authorized": false,
-      "cycle_id": "20261219T000435Z_f32601",
+      "cycle_id": "20261219T003128Z_fdd876",
       "evidence": {
         "stall_cycles": 81,
         "threshold": 6
       },
-      "id": "mine:stall:flat_passes:20261219T000435Z_f32601:{\"stall_cycles\": 81, \"threshold\": 6}",
+      "id": "mine:stall:flat_passes:20261219T003128Z_fdd876:{\"stall_cycles\": 81, \"threshold\": 6}",
       "kind": "failure",
       "label": "flat_passes",
       "outcome": "unknown",
       "source": "stall",
       "symptom": "failure_class:flat_passes flat passes stall stall_cycles 81 threshold 6",
-      "ts": "2026-12-19T00:08:45Z"
+      "ts": "2026-12-19T00:36:05Z"
     },
     {
       "action": null,
       "action_key": "high_revert_rate",
       "applied_to_live_oracle": false,
       "authorized": false,
-      "cycle_id": "20261219T000435Z_f32601",
+      "cycle_id": "20261219T003128Z_fdd876",
       "evidence": {
         "recent_trials": 6,
         "reverts": 6
       },
-      "id": "mine:stall:high_revert_rate:20261219T000435Z_f32601:{\"recent_trials\": 6, \"reverts\": 6}",
+      "id": "mine:stall:high_revert_rate:20261219T003128Z_fdd876:{\"recent_trials\": 6, \"reverts\": 6}",
       "kind": "failure",
       "label": "high_revert_rate",
       "outcome": "unknown",
       "source": "stall",
       "symptom": "failure_class:high_revert_rate high revert rate stall recent_trials 6 reverts 6",
-      "ts": "2026-12-19T00:08:45Z"
+      "ts": "2026-12-19T00:36:05Z"
     },
     {
       "action": null,
       "action_key": "depth_at_physical_cap",
       "applied_to_live_oracle": false,
       "authorized": false,
-      "cycle_id": "20261219T000435Z_f32601",
+      "cycle_id": "20261219T003128Z_fdd876",
       "evidence": {
         "recent": [
+          {
+            "anum": "A006343",
+            "cap_reason": "digit_or_time_cap",
+            "cap_value": 237,
+            "cycle_id": "20261219T000435Z_f32601",
+            "id": "oc_A006343_0",
+            "verified_depth": 237
+          },
           {
             "anum": "A114590",
             "cap_reason": "digit_or_time_cap",
@@ -1347,14 +1355,6 @@
             "cap_value": 500,
             "cycle_id": "20261218T211026Z_23a2f2",
             "id": "oc_A400195_0",
-            "verified_depth": 500
-          },
-          {
-            "anum": "A232504",
-            "cap_reason": "digit_or_time_cap",
-            "cap_value": 500,
-            "cycle_id": "20261217T202043Z_d18cf4",
-            "id": "oc_A232504_0",
             "verified_depth": 500
           }
         ],
@@ -1385,23 +1385,23 @@
           ]
         ]
       },
-      "id": "mine:stall:depth_at_physical_cap:20261219T000435Z_f32601:{\"recent\": [{\"anum\": \"A114590\", \"cap_reason\": \"digit_or_time_ca",
+      "id": "mine:stall:depth_at_physical_cap:20261219T003128Z_fdd876:{\"recent\": [{\"anum\": \"A006343\", \"cap_reason\": \"digit_or_time_ca",
       "kind": "failure",
       "label": "depth_at_physical_cap",
       "outcome": "unknown",
       "source": "stall",
-      "symptom": "failure_class:depth_at_physical_cap cap_reason:digit_or_time_cap depth at physical cap stall recent [{'id': 'oc_A114590_0', 'anum': 'A114590', 'cap_reason': 'digit_or_time_cap', 'cap_value': 251, 'verified_depth': 251, 'cycle_id': '20261218T212257Z_cd783a'}, {'id': 'oc_A400195_0', 'anum': 'A400195', 'cap_reason': 'digit_or_time_cap', 'cap_value': 500, 'verified_depth': 500, 'cycle_id': '20261218T211026Z_23a2f2'}, {'id': 'oc_A232504_0', 'anum': 'A232504', 'cap_reason': 'digit_or_time_cap', 'cap_value': 500, 'verified_depth': 500, 'cycle_id': '20261217T202043Z_d18cf4'}] suggest [('deep_digits', 'up'), ('deep_seconds', 'up'), ('deep_digits', 'up'), ('deep_seconds', 'up'), ('deep_digits', 'up'), ('deep_seconds', 'up')]",
-      "ts": "2026-12-19T00:08:45Z"
+      "symptom": "failure_class:depth_at_physical_cap cap_reason:digit_or_time_cap depth at physical cap stall recent [{'id': 'oc_A006343_0', 'anum': 'A006343', 'cap_reason': 'digit_or_time_cap', 'cap_value': 237, 'verified_depth': 237, 'cycle_id': '20261219T000435Z_f32601'}, {'id': 'oc_A114590_0', 'anum': 'A114590', 'cap_reason': 'digit_or_time_cap', 'cap_value': 251, 'verified_depth': 251, 'cycle_id': '20261218T212257Z_cd783a'}, {'id': 'oc_A400195_0', 'anum': 'A400195', 'cap_reason': 'digit_or_time_cap', 'cap_value': 500, 'verified_depth': 500, 'cycle_id': '20261218T211026Z_23a2f2'}] suggest [('deep_digits', 'up'), ('deep_seconds', 'up'), ('deep_digits', 'up'), ('deep_seconds', 'up'), ('deep_digits', 'up'), ('deep_seconds', 'up')]",
+      "ts": "2026-12-19T00:36:05Z"
     },
     {
       "action": {
         "direction": "up",
         "name": "curriculum_pace",
         "op": "set_knob",
-        "value": 0.62
+        "value": 0.578
       },
-      "action_fingerprint": "set_knob:direction=up:name=curriculum_pace:value=0.62",
-      "action_key": "set_knob:direction=up:name=curriculum_pace:value=0.62",
+      "action_fingerprint": "set_knob:direction=up:name=curriculum_pace:value=0.578",
+      "action_key": "set_knob:direction=up:name=curriculum_pace:value=0.578",
       "action_ok": true,
       "action_reason": "ok",
       "applied_to_live_oracle": false,
@@ -1437,17 +1437,17 @@
       "outcome": "unknown",
       "source": "method_card",
       "symptom": "failure_class:no_progress_perturb no progress perturb curriculum Practice easier cases before harder ones (curriculum).",
-      "ts": "2026-12-19T00:16:02Z"
+      "ts": "2026-12-19T00:43:41Z"
     },
     {
       "action": {
         "direction": "up",
         "name": "perturb_epsilon",
         "op": "set_knob",
-        "value": 0.39
+        "value": 0.3585
       },
-      "action_fingerprint": "set_knob:direction=up:name=perturb_epsilon:value=0.39",
-      "action_key": "set_knob:direction=up:name=perturb_epsilon:value=0.39",
+      "action_fingerprint": "set_knob:direction=up:name=perturb_epsilon:value=0.3585",
+      "action_key": "set_knob:direction=up:name=perturb_epsilon:value=0.3585",
       "action_ok": true,
       "action_reason": "ok",
       "applied_to_live_oracle": false,
@@ -1526,17 +1526,17 @@
       "outcome": "unknown",
       "source": "method_card",
       "symptom": "failure_class:no_progress_perturb no progress perturb stochastic search Perturb candidate claims a little more widely (annealing-style search).",
-      "ts": "2026-12-19T00:16:02Z"
+      "ts": "2026-12-19T00:43:41Z"
     },
     {
       "action": {
         "direction": "down",
         "name": "perturb_max_cycles",
         "op": "set_knob",
-        "value": 7
+        "value": 8
       },
-      "action_fingerprint": "set_knob:direction=down:name=perturb_max_cycles:value=7",
-      "action_key": "set_knob:direction=down:name=perturb_max_cycles:value=7",
+      "action_fingerprint": "set_knob:direction=down:name=perturb_max_cycles:value=8",
+      "action_key": "set_knob:direction=down:name=perturb_max_cycles:value=8",
       "action_ok": true,
       "action_reason": "ok",
       "applied_to_live_oracle": false,
@@ -1559,17 +1559,17 @@
       "outcome": "unknown",
       "source": "method_card",
       "symptom": "failure_class:no_progress_perturb no progress perturb early stopping Stop a perturbation run sooner when it stops paying (early stopping).",
-      "ts": "2026-12-19T00:16:02Z"
+      "ts": "2026-12-19T00:43:41Z"
     },
     {
       "action": {
         "direction": "up",
         "name": "perturb_wide_epsilon",
         "op": "set_knob",
-        "value": 0.605
+        "value": 0.5683
       },
-      "action_fingerprint": "set_knob:direction=up:name=perturb_wide_epsilon:value=0.605",
-      "action_key": "set_knob:direction=up:name=perturb_wide_epsilon:value=0.605",
+      "action_fingerprint": "set_knob:direction=up:name=perturb_wide_epsilon:value=0.5683",
+      "action_key": "set_knob:direction=up:name=perturb_wide_epsilon:value=0.5683",
       "action_ok": true,
       "action_reason": "ok",
       "applied_to_live_oracle": false,
@@ -1633,7 +1633,7 @@
       "outcome": "unknown",
       "source": "method_card",
       "symptom": "failure_class:empty_perturb_pool empty perturb pool swarm consensus Sample more broadly when many agents contribute (swarm-style wide search).",
-      "ts": "2026-12-19T00:16:02Z"
+      "ts": "2026-12-19T00:43:41Z"
     },
     {
       "action": {
@@ -1678,17 +1678,17 @@
       "outcome": "unknown",
       "source": "method_card",
       "symptom": "failure_class:dead_end_streak dead end streak prediction error React sooner when expected progress does not arrive (error-driven stall detection).",
-      "ts": "2026-12-19T00:16:02Z"
+      "ts": "2026-12-19T00:43:41Z"
     },
     {
       "action": {
         "direction": "down",
         "name": "family_rotation_penalty",
         "op": "set_knob",
-        "value": 0.7825
+        "value": 0.8061
       },
-      "action_fingerprint": "set_knob:direction=down:name=family_rotation_penalty:value=0.7825",
-      "action_key": "set_knob:direction=down:name=family_rotation_penalty:value=0.7825",
+      "action_fingerprint": "set_knob:direction=down:name=family_rotation_penalty:value=0.8061",
+      "action_key": "set_knob:direction=down:name=family_rotation_penalty:value=0.8061",
       "action_ok": true,
       "action_reason": "ok",
       "applied_to_live_oracle": false,
@@ -1854,17 +1854,17 @@
       "outcome": "unknown",
       "source": "method_card",
       "symptom": "failure_class:repeated_targets repeated targets novelty diversity Rotate away from the last-tried claim form more strongly (novelty over repetition).",
-      "ts": "2026-12-19T00:16:02Z"
+      "ts": "2026-12-19T00:43:41Z"
     },
     {
       "action": {
         "direction": "up",
         "name": "unused_menu_cycles",
         "op": "set_knob",
-        "value": 25
+        "value": 23
       },
-      "action_fingerprint": "set_knob:direction=up:name=unused_menu_cycles:value=25",
-      "action_key": "set_knob:direction=up:name=unused_menu_cycles:value=25",
+      "action_fingerprint": "set_knob:direction=up:name=unused_menu_cycles:value=23",
+      "action_key": "set_knob:direction=up:name=unused_menu_cycles:value=23",
       "action_ok": true,
       "action_reason": "ok",
       "applied_to_live_oracle": false,
@@ -1903,17 +1903,17 @@
       "outcome": "unknown",
       "source": "method_card",
       "symptom": "failure_class:repeated_targets repeated targets working memory attention Remember already-tried targets for longer before retrying them (longer working memory).",
-      "ts": "2026-12-19T00:16:02Z"
+      "ts": "2026-12-19T00:43:41Z"
     },
     {
       "action": {
         "direction": "up",
         "name": "perturb_cooldown_cycles",
         "op": "set_knob",
-        "value": 8
+        "value": 7
       },
-      "action_fingerprint": "set_knob:direction=up:name=perturb_cooldown_cycles:value=8",
-      "action_key": "set_knob:direction=up:name=perturb_cooldown_cycles:value=8",
+      "action_fingerprint": "set_knob:direction=up:name=perturb_cooldown_cycles:value=7",
+      "action_key": "set_knob:direction=up:name=perturb_cooldown_cycles:value=7",
       "action_ok": true,
       "action_reason": "ok",
       "applied_to_live_oracle": false,
@@ -1934,17 +1934,17 @@
       "outcome": "negative",
       "source": "self_heal",
       "symptom": "failure_class:no_progress_perturb self heal revert knob perturb_cooldown_cycles up reason no progress perturb baseline 0.0 trial 0.0",
-      "ts": "2026-12-19T00:16:09Z"
+      "ts": "2026-12-19T00:43:49Z"
     },
     {
       "action": {
         "direction": "up",
         "name": "park_cycles",
         "op": "set_knob",
-        "value": 12
+        "value": 11
       },
-      "action_fingerprint": "set_knob:direction=up:name=park_cycles:value=12",
-      "action_key": "set_knob:direction=up:name=park_cycles:value=12",
+      "action_fingerprint": "set_knob:direction=up:name=park_cycles:value=11",
+      "action_key": "set_knob:direction=up:name=park_cycles:value=11",
       "action_ok": true,
       "action_reason": "ok",
       "applied_to_live_oracle": false,
@@ -1965,17 +1965,17 @@
       "outcome": "negative",
       "source": "self_heal",
       "symptom": "failure_class:dead_end_streak self heal revert knob park_cycles up reason dead end streak baseline 0.0 trial 0.0",
-      "ts": "2026-12-19T00:16:09Z"
+      "ts": "2026-12-19T00:43:49Z"
     },
     {
       "action": {
         "direction": "up",
         "name": "gf_term_cap",
         "op": "set_knob",
-        "value": 4259
+        "value": 3871
       },
-      "action_fingerprint": "set_knob:direction=up:name=gf_term_cap:value=4259",
-      "action_key": "set_knob:direction=up:name=gf_term_cap:value=4259",
+      "action_fingerprint": "set_knob:direction=up:name=gf_term_cap:value=3871",
+      "action_key": "set_knob:direction=up:name=gf_term_cap:value=3871",
       "action_ok": true,
       "action_reason": "ok",
       "applied_to_live_oracle": false,
@@ -1996,7 +1996,7 @@
       "outcome": "negative",
       "source": "self_heal",
       "symptom": "failure_class:depth_at_physical_cap self heal revert knob gf_term_cap up reason depth at physical cap baseline 3.0 trial 3.0",
-      "ts": "2026-12-19T00:16:09Z"
+      "ts": "2026-12-19T00:43:49Z"
     },
     {
       "action": {
@@ -2026,17 +2026,17 @@
       "outcome": "negative",
       "source": "self_heal",
       "symptom": "failure_class:empty_perturb_pool self heal revert knob deep_seconds up reason empty perturb pool baseline 3.0 trial 3.0",
-      "ts": "2026-12-19T00:16:09Z"
+      "ts": "2026-12-19T00:43:49Z"
     },
     {
       "action": {
         "direction": "up",
         "name": "gf_term_cap",
         "op": "set_knob",
-        "value": 4259
+        "value": 3871
       },
-      "action_fingerprint": "set_knob:direction=up:name=gf_term_cap:value=4259",
-      "action_key": "set_knob:direction=up:name=gf_term_cap:value=4259",
+      "action_fingerprint": "set_knob:direction=up:name=gf_term_cap:value=3871",
+      "action_key": "set_knob:direction=up:name=gf_term_cap:value=3871",
       "action_ok": true,
       "action_reason": "ok",
       "applied_to_live_oracle": false,
@@ -2057,7 +2057,7 @@
       "outcome": "positive",
       "source": "self_heal",
       "symptom": "failure_class:depth_at_physical_cap self heal adopt knob gf_term_cap up reason depth at physical cap baseline 0.0 trial 300.0",
-      "ts": "2026-12-19T00:16:09Z"
+      "ts": "2026-12-19T00:43:49Z"
     },
     {
       "action": {
@@ -2087,7 +2087,7 @@
       "outcome": "positive",
       "source": "self_heal",
       "symptom": "failure_class:empty_perturb_pool self heal adopt knob deep_digits up reason empty perturb pool baseline 0.0 trial 354.0",
-      "ts": "2026-12-19T00:16:09Z"
+      "ts": "2026-12-19T00:43:49Z"
     },
     {
       "action": {
@@ -2117,7 +2117,7 @@
       "outcome": "positive",
       "source": "self_heal",
       "symptom": "failure_class:empty_perturb_pool self heal adopt knob deep_digits up reason empty perturb pool baseline 0.0 trial 199.0",
-      "ts": "2026-12-19T00:16:09Z"
+      "ts": "2026-12-19T00:43:49Z"
     },
     {
       "action": {
@@ -2147,7 +2147,7 @@
       "outcome": "positive",
       "source": "self_heal",
       "symptom": "failure_class:empty_perturb_pool self heal adopt knob deep_digits up reason empty perturb pool baseline 0.0 trial 109.0",
-      "ts": "2026-12-19T00:16:09Z"
+      "ts": "2026-12-19T00:43:49Z"
     },
     {
       "action": {
@@ -2177,7 +2177,7 @@
       "outcome": "positive",
       "source": "self_heal",
       "symptom": "failure_class:depth_at_physical_cap self heal adopt knob fast_term_cap up reason depth at physical cap baseline 0.0 trial 2700.0",
-      "ts": "2026-12-19T00:16:09Z"
+      "ts": "2026-12-19T00:43:49Z"
     },
     {
       "action": {
@@ -2207,7 +2207,7 @@
       "outcome": "positive",
       "source": "self_heal",
       "symptom": "failure_class:depth_at_physical_cap self heal adopt knob fast_term_cap up reason depth at physical cap baseline 0.0 trial 2700.0",
-      "ts": "2026-12-19T00:16:09Z"
+      "ts": "2026-12-19T00:43:49Z"
     },
     {
       "action": {
@@ -2237,7 +2237,7 @@
       "outcome": "positive",
       "source": "self_heal",
       "symptom": "failure_class:depth_at_physical_cap self heal adopt knob fast_term_cap up reason depth at physical cap baseline 0.0 trial 2700.0",
-      "ts": "2026-12-19T00:16:09Z"
+      "ts": "2026-12-19T00:43:49Z"
     },
     {
       "action": {
@@ -2267,17 +2267,17 @@
       "outcome": "positive",
       "source": "self_heal",
       "symptom": "failure_class:depth_at_physical_cap self heal adopt knob fast_term_cap up reason depth at physical cap baseline 0.0 trial 1200.0",
-      "ts": "2026-12-19T00:16:09Z"
+      "ts": "2026-12-19T00:43:49Z"
     },
     {
       "action": {
         "direction": "up",
         "name": "gf_term_cap",
         "op": "set_knob",
-        "value": 4259
+        "value": 3871
       },
-      "action_fingerprint": "set_knob:direction=up:name=gf_term_cap:value=4259",
-      "action_key": "set_knob:direction=up:name=gf_term_cap:value=4259",
+      "action_fingerprint": "set_knob:direction=up:name=gf_term_cap:value=3871",
+      "action_key": "set_knob:direction=up:name=gf_term_cap:value=3871",
       "action_ok": true,
       "action_reason": "ok",
       "applied_to_live_oracle": false,
@@ -2298,7 +2298,7 @@
       "outcome": "positive",
       "source": "self_heal",
       "symptom": "failure_class:empty_perturb_pool self heal adopt knob gf_term_cap up reason empty perturb pool baseline 0.0 trial 231.0",
-      "ts": "2026-12-19T00:16:09Z"
+      "ts": "2026-12-19T00:43:49Z"
     },
     {
       "action": {
@@ -2328,17 +2328,17 @@
       "outcome": "positive",
       "source": "self_heal",
       "symptom": "failure_class:empty_perturb_pool self heal adopt knob deep_digits up reason empty perturb pool baseline 0.0 trial 324.0",
-      "ts": "2026-12-19T00:16:09Z"
+      "ts": "2026-12-19T00:43:49Z"
     },
     {
       "action": {
         "direction": "up",
         "name": "gf_term_cap",
         "op": "set_knob",
-        "value": 4259
+        "value": 3871
       },
-      "action_fingerprint": "set_knob:direction=up:name=gf_term_cap:value=4259",
-      "action_key": "set_knob:direction=up:name=gf_term_cap:value=4259",
+      "action_fingerprint": "set_knob:direction=up:name=gf_term_cap:value=3871",
+      "action_key": "set_knob:direction=up:name=gf_term_cap:value=3871",
       "action_ok": true,
       "action_reason": "ok",
       "applied_to_live_oracle": false,
@@ -2359,7 +2359,7 @@
       "outcome": "positive",
       "source": "self_heal",
       "symptom": "failure_class:depth_at_physical_cap self heal adopt knob gf_term_cap up reason depth at physical cap baseline 0.0 trial 284.0",
-      "ts": "2026-12-19T00:16:09Z"
+      "ts": "2026-12-19T00:43:49Z"
     },
     {
       "action": {
@@ -2389,17 +2389,17 @@
       "outcome": "positive",
       "source": "self_heal",
       "symptom": "failure_class:depth_at_physical_cap self heal adopt knob deep_digits up reason depth at physical cap baseline 0.0 trial 256.0",
-      "ts": "2026-12-19T00:16:09Z"
+      "ts": "2026-12-19T00:43:49Z"
     },
     {
       "action": {
         "direction": "up",
         "name": "park_cycles",
         "op": "set_knob",
-        "value": 12
+        "value": 11
       },
-      "action_fingerprint": "set_knob:direction=up:name=park_cycles:value=12",
-      "action_key": "set_knob:direction=up:name=park_cycles:value=12",
+      "action_fingerprint": "set_knob:direction=up:name=park_cycles:value=11",
+      "action_key": "set_knob:direction=up:name=park_cycles:value=11",
       "action_ok": true,
       "action_reason": "ok",
       "applied_to_live_oracle": false,
@@ -2420,17 +2420,17 @@
       "outcome": "negative",
       "source": "self_heal",
       "symptom": "failure_class:dead_end_streak self heal revert knob park_cycles up reason dead end streak baseline 8.0 trial 5.0",
-      "ts": "2026-12-19T00:16:09Z"
+      "ts": "2026-12-19T00:43:49Z"
     },
     {
       "action": {
         "direction": "up",
         "name": "park_cycles",
         "op": "set_knob",
-        "value": 12
+        "value": 11
       },
-      "action_fingerprint": "set_knob:direction=up:name=park_cycles:value=12",
-      "action_key": "set_knob:direction=up:name=park_cycles:value=12",
+      "action_fingerprint": "set_knob:direction=up:name=park_cycles:value=11",
+      "action_key": "set_knob:direction=up:name=park_cycles:value=11",
       "action_ok": true,
       "action_reason": "ok",
       "applied_to_live_oracle": false,
@@ -2451,17 +2451,17 @@
       "outcome": "negative",
       "source": "self_heal",
       "symptom": "failure_class:dead_end_streak self heal revert knob park_cycles up reason dead end streak baseline 5.0 trial 4.0",
-      "ts": "2026-12-19T00:16:09Z"
+      "ts": "2026-12-19T00:43:49Z"
     },
     {
       "action": {
         "direction": "up",
         "name": "park_cycles",
         "op": "set_knob",
-        "value": 12
+        "value": 11
       },
-      "action_fingerprint": "set_knob:direction=up:name=park_cycles:value=12",
-      "action_key": "set_knob:direction=up:name=park_cycles:value=12",
+      "action_fingerprint": "set_knob:direction=up:name=park_cycles:value=11",
+      "action_key": "set_knob:direction=up:name=park_cycles:value=11",
       "action_ok": true,
       "action_reason": "ok",
       "applied_to_live_oracle": false,
@@ -2482,17 +2482,17 @@
       "outcome": "positive",
       "source": "self_heal",
       "symptom": "failure_class:dead_end_streak self heal adopt knob park_cycles up reason dead end streak baseline 4.0 trial 5.0",
-      "ts": "2026-12-19T00:16:09Z"
+      "ts": "2026-12-19T00:43:49Z"
     },
     {
       "action": {
         "direction": "up",
         "name": "park_cycles",
         "op": "set_knob",
-        "value": 12
+        "value": 11
       },
-      "action_fingerprint": "set_knob:direction=up:name=park_cycles:value=12",
-      "action_key": "set_knob:direction=up:name=park_cycles:value=12",
+      "action_fingerprint": "set_knob:direction=up:name=park_cycles:value=11",
+      "action_key": "set_knob:direction=up:name=park_cycles:value=11",
       "action_ok": true,
       "action_reason": "ok",
       "applied_to_live_oracle": false,
@@ -2513,17 +2513,17 @@
       "outcome": "negative",
       "source": "self_heal",
       "symptom": "failure_class:dead_end_streak self heal revert knob park_cycles up reason dead end streak baseline 5.0 trial 4.0",
-      "ts": "2026-12-19T00:16:09Z"
+      "ts": "2026-12-19T00:43:49Z"
     },
     {
       "action": {
         "direction": "up",
         "name": "park_cycles",
         "op": "set_knob",
-        "value": 12
+        "value": 11
       },
-      "action_fingerprint": "set_knob:direction=up:name=park_cycles:value=12",
-      "action_key": "set_knob:direction=up:name=park_cycles:value=12",
+      "action_fingerprint": "set_knob:direction=up:name=park_cycles:value=11",
+      "action_key": "set_knob:direction=up:name=park_cycles:value=11",
       "action_ok": true,
       "action_reason": "ok",
       "applied_to_live_oracle": false,
@@ -2544,17 +2544,17 @@
       "outcome": "positive",
       "source": "self_heal",
       "symptom": "failure_class:dead_end_streak self heal adopt knob park_cycles up reason dead end streak baseline 4.0 trial 7.0",
-      "ts": "2026-12-19T00:16:09Z"
+      "ts": "2026-12-19T00:43:49Z"
     },
     {
       "action": {
         "direction": "up",
         "name": "park_cycles",
         "op": "set_knob",
-        "value": 12
+        "value": 11
       },
-      "action_fingerprint": "set_knob:direction=up:name=park_cycles:value=12",
-      "action_key": "set_knob:direction=up:name=park_cycles:value=12",
+      "action_fingerprint": "set_knob:direction=up:name=park_cycles:value=11",
+      "action_key": "set_knob:direction=up:name=park_cycles:value=11",
       "action_ok": true,
       "action_reason": "ok",
       "applied_to_live_oracle": false,
@@ -2575,17 +2575,17 @@
       "outcome": "negative",
       "source": "self_heal",
       "symptom": "failure_class:dead_end_streak self heal revert knob park_cycles up reason dead end streak baseline 7.0 trial 6.0",
-      "ts": "2026-12-19T00:16:09Z"
+      "ts": "2026-12-19T00:43:49Z"
     },
     {
       "action": {
         "direction": "up",
         "name": "park_cycles",
         "op": "set_knob",
-        "value": 12
+        "value": 11
       },
-      "action_fingerprint": "set_knob:direction=up:name=park_cycles:value=12",
-      "action_key": "set_knob:direction=up:name=park_cycles:value=12",
+      "action_fingerprint": "set_knob:direction=up:name=park_cycles:value=11",
+      "action_key": "set_knob:direction=up:name=park_cycles:value=11",
       "action_ok": true,
       "action_reason": "ok",
       "applied_to_live_oracle": false,
@@ -2606,17 +2606,17 @@
       "outcome": "negative",
       "source": "self_heal",
       "symptom": "failure_class:dead_end_streak self heal revert knob park_cycles up reason dead end streak baseline 6.0 trial 4.0",
-      "ts": "2026-12-19T00:16:09Z"
+      "ts": "2026-12-19T00:43:49Z"
     },
     {
       "action": {
         "direction": "up",
         "name": "park_cycles",
         "op": "set_knob",
-        "value": 12
+        "value": 11
       },
-      "action_fingerprint": "set_knob:direction=up:name=park_cycles:value=12",
-      "action_key": "set_knob:direction=up:name=park_cycles:value=12",
+      "action_fingerprint": "set_knob:direction=up:name=park_cycles:value=11",
+      "action_key": "set_knob:direction=up:name=park_cycles:value=11",
       "action_ok": true,
       "action_reason": "ok",
       "applied_to_live_oracle": false,
@@ -2637,17 +2637,17 @@
       "outcome": "negative",
       "source": "self_heal",
       "symptom": "failure_class:dead_end_streak self heal revert knob park_cycles up reason dead end streak baseline 4.0 trial 4.0",
-      "ts": "2026-12-19T00:16:09Z"
+      "ts": "2026-12-19T00:43:49Z"
     },
     {
       "action": {
         "direction": "up",
         "name": "perturb_epsilon",
         "op": "set_knob",
-        "value": 0.39
+        "value": 0.3585
       },
-      "action_fingerprint": "set_knob:direction=up:name=perturb_epsilon:value=0.39",
-      "action_key": "set_knob:direction=up:name=perturb_epsilon:value=0.39",
+      "action_fingerprint": "set_knob:direction=up:name=perturb_epsilon:value=0.3585",
+      "action_key": "set_knob:direction=up:name=perturb_epsilon:value=0.3585",
       "action_ok": true,
       "action_reason": "ok",
       "applied_to_live_oracle": false,
@@ -2668,17 +2668,17 @@
       "outcome": "negative",
       "source": "self_heal",
       "symptom": "failure_class:flat_passes self heal revert knob perturb_epsilon up reason flat passes baseline 1.0 trial 0.0",
-      "ts": "2026-12-19T00:16:09Z"
+      "ts": "2026-12-19T00:43:49Z"
     },
     {
       "action": {
         "direction": "up",
         "name": "unused_menu_cycles",
         "op": "set_knob",
-        "value": 25
+        "value": 23
       },
-      "action_fingerprint": "set_knob:direction=up:name=unused_menu_cycles:value=25",
-      "action_key": "set_knob:direction=up:name=unused_menu_cycles:value=25",
+      "action_fingerprint": "set_knob:direction=up:name=unused_menu_cycles:value=23",
+      "action_key": "set_knob:direction=up:name=unused_menu_cycles:value=23",
       "action_ok": true,
       "action_reason": "ok",
       "applied_to_live_oracle": false,
@@ -2699,17 +2699,17 @@
       "outcome": "negative",
       "source": "self_heal",
       "symptom": "failure_class:flat_passes self heal revert knob unused_menu_cycles up reason flat passes baseline 1.0 trial 0.0",
-      "ts": "2026-12-19T00:16:09Z"
+      "ts": "2026-12-19T00:43:49Z"
     },
     {
       "action": {
         "direction": "down",
         "name": "step_size",
         "op": "set_knob",
-        "value": 0.0975
+        "value": 0.0634
       },
-      "action_fingerprint": "set_knob:direction=down:name=step_size:value=0.0975",
-      "action_key": "set_knob:direction=down:name=step_size:value=0.0975",
+      "action_fingerprint": "set_knob:direction=down:name=step_size:value=0.0634",
+      "action_key": "set_knob:direction=down:name=step_size:value=0.0634",
       "action_ok": true,
       "action_reason": "ok",
       "applied_to_live_oracle": false,
@@ -2730,17 +2730,17 @@
       "outcome": "negative",
       "source": "self_heal",
       "symptom": "failure_class:high_revert_rate self heal revert knob step_size down reason high revert rate baseline 4.0 trial 3.0",
-      "ts": "2026-12-19T00:16:09Z"
+      "ts": "2026-12-19T00:43:49Z"
     },
     {
       "action": {
         "direction": "up",
         "name": "park_cycles",
         "op": "set_knob",
-        "value": 12
+        "value": 11
       },
-      "action_fingerprint": "set_knob:direction=up:name=park_cycles:value=12",
-      "action_key": "set_knob:direction=up:name=park_cycles:value=12",
+      "action_fingerprint": "set_knob:direction=up:name=park_cycles:value=11",
+      "action_key": "set_knob:direction=up:name=park_cycles:value=11",
       "action_ok": true,
       "action_reason": "ok",
       "applied_to_live_oracle": false,
@@ -2761,7 +2761,7 @@
       "outcome": "negative",
       "source": "self_heal",
       "symptom": "failure_class:dead_end_streak self heal revert knob park_cycles up reason dead end streak baseline 2.0 trial 0.0",
-      "ts": "2026-12-19T00:16:09Z"
+      "ts": "2026-12-19T00:43:49Z"
     },
     {
       "action": {
@@ -2792,17 +2792,17 @@
       "outcome": "negative",
       "source": "self_heal",
       "symptom": "failure_class:high_revert_rate self heal revert knob evaluation_window up reason high revert rate baseline 4.0 trial 4.0",
-      "ts": "2026-12-19T00:16:09Z"
+      "ts": "2026-12-19T00:43:49Z"
     },
     {
       "action": {
         "direction": "up",
         "name": "park_cycles",
         "op": "set_knob",
-        "value": 12
+        "value": 11
       },
-      "action_fingerprint": "set_knob:direction=up:name=park_cycles:value=12",
-      "action_key": "set_knob:direction=up:name=park_cycles:value=12",
+      "action_fingerprint": "set_knob:direction=up:name=park_cycles:value=11",
+      "action_key": "set_knob:direction=up:name=park_cycles:value=11",
       "action_ok": true,
       "action_reason": "ok",
       "applied_to_live_oracle": false,
@@ -2823,17 +2823,17 @@
       "outcome": "negative",
       "source": "self_heal",
       "symptom": "failure_class:dead_end_streak self heal revert knob park_cycles up reason dead end streak baseline 3.0 trial 0.0",
-      "ts": "2026-12-19T00:16:09Z"
+      "ts": "2026-12-19T00:43:49Z"
     },
     {
       "action": {
         "direction": "down",
         "name": "step_size",
         "op": "set_knob",
-        "value": 0.0975
+        "value": 0.0634
       },
-      "action_fingerprint": "set_knob:direction=down:name=step_size:value=0.0975",
-      "action_key": "set_knob:direction=down:name=step_size:value=0.0975",
+      "action_fingerprint": "set_knob:direction=down:name=step_size:value=0.0634",
+      "action_key": "set_knob:direction=down:name=step_size:value=0.0634",
       "action_ok": true,
       "action_reason": "ok",
       "applied_to_live_oracle": false,
@@ -2854,7 +2854,7 @@
       "outcome": "negative",
       "source": "self_heal",
       "symptom": "failure_class:high_revert_rate self heal revert knob step_size down reason high revert rate baseline 7.0 trial 0.0",
-      "ts": "2026-12-19T00:16:09Z"
+      "ts": "2026-12-19T00:43:49Z"
     },
     {
       "action": {
@@ -2885,17 +2885,17 @@
       "outcome": "negative",
       "source": "self_heal",
       "symptom": "failure_class:high_revert_rate self heal revert knob evaluation_window up reason high revert rate baseline 4.0 trial 1.0",
-      "ts": "2026-12-19T00:16:09Z"
+      "ts": "2026-12-19T00:43:49Z"
     },
     {
       "action": {
         "direction": "down",
         "name": "step_size",
         "op": "set_knob",
-        "value": 0.0975
+        "value": 0.0634
       },
-      "action_fingerprint": "set_knob:direction=down:name=step_size:value=0.0975",
-      "action_key": "set_knob:direction=down:name=step_size:value=0.0975",
+      "action_fingerprint": "set_knob:direction=down:name=step_size:value=0.0634",
+      "action_key": "set_knob:direction=down:name=step_size:value=0.0634",
       "action_ok": true,
       "action_reason": "ok",
       "applied_to_live_oracle": false,
@@ -2916,17 +2916,17 @@
       "outcome": "negative",
       "source": "self_heal",
       "symptom": "failure_class:high_revert_rate self heal revert knob step_size down reason high revert rate baseline 4.0 trial 4.0",
-      "ts": "2026-12-19T00:16:09Z"
+      "ts": "2026-12-19T00:43:49Z"
     },
     {
       "action": {
         "direction": "up",
         "name": "park_cycles",
         "op": "set_knob",
-        "value": 12
+        "value": 11
       },
-      "action_fingerprint": "set_knob:direction=up:name=park_cycles:value=12",
-      "action_key": "set_knob:direction=up:name=park_cycles:value=12",
+      "action_fingerprint": "set_knob:direction=up:name=park_cycles:value=11",
+      "action_key": "set_knob:direction=up:name=park_cycles:value=11",
       "action_ok": true,
       "action_reason": "ok",
       "applied_to_live_oracle": false,
@@ -2947,17 +2947,17 @@
       "outcome": "negative",
       "source": "self_heal",
       "symptom": "failure_class:dead_end_streak self heal revert knob park_cycles up reason dead end streak baseline 3.0 trial 0.0",
-      "ts": "2026-12-19T00:16:09Z"
+      "ts": "2026-12-19T00:43:49Z"
     },
     {
       "action": {
         "direction": "up",
         "name": "perturb_max_cycles",
         "op": "set_knob",
-        "value": 11
+        "value": 10
       },
-      "action_fingerprint": "set_knob:direction=up:name=perturb_max_cycles:value=11",
-      "action_key": "set_knob:direction=up:name=perturb_max_cycles:value=11",
+      "action_fingerprint": "set_knob:direction=up:name=perturb_max_cycles:value=10",
+      "action_key": "set_knob:direction=up:name=perturb_max_cycles:value=10",
       "action_ok": true,
       "action_reason": "ok",
       "applied_to_live_oracle": false,
@@ -2978,7 +2978,7 @@
       "outcome": "negative",
       "source": "self_heal",
       "symptom": "failure_class:flat_passes self heal revert knob perturb_max_cycles up reason flat passes baseline 1.0 trial 0.0",
-      "ts": "2026-12-19T00:16:09Z"
+      "ts": "2026-12-19T00:43:49Z"
     },
     {
       "action": {
@@ -3009,17 +3009,17 @@
       "outcome": "negative",
       "source": "self_heal",
       "symptom": "failure_class:high_revert_rate self heal revert knob evaluation_window up reason high revert rate baseline 5.0 trial 4.0",
-      "ts": "2026-12-19T00:16:09Z"
+      "ts": "2026-12-19T00:43:49Z"
     },
     {
       "action": {
         "direction": "up",
         "name": "park_cycles",
         "op": "set_knob",
-        "value": 12
+        "value": 11
       },
-      "action_fingerprint": "set_knob:direction=up:name=park_cycles:value=12",
-      "action_key": "set_knob:direction=up:name=park_cycles:value=12",
+      "action_fingerprint": "set_knob:direction=up:name=park_cycles:value=11",
+      "action_key": "set_knob:direction=up:name=park_cycles:value=11",
       "action_ok": true,
       "action_reason": "ok",
       "applied_to_live_oracle": false,
@@ -3040,74 +3040,42 @@
       "outcome": "negative",
       "source": "self_heal",
       "symptom": "failure_class:dead_end_streak self heal revert knob park_cycles up reason dead end streak baseline 2.0 trial 0.0",
-      "ts": "2026-12-19T00:16:09Z"
-    },
-    {
-      "action": null,
-      "action_key": "dead_end_streak",
-      "applied_to_live_oracle": false,
-      "authorized": false,
-      "cycle_id": "20261219T001156Z_7a608e",
-      "evidence": {
-        "cycles": [
-          "20261218T212257Z_cd783a",
-          "20261219T000435Z_f32601",
-          "20261219T001156Z_7a608e"
-        ],
-        "window": 3
-      },
-      "id": "mine:stall:dead_end_streak:20261219T001156Z_7a608e:{\"cycles\": [\"20261218T212257Z_cd783a\", \"20261219T000435Z_f32601\", \"20",
-      "kind": "failure",
-      "label": "dead_end_streak",
-      "outcome": "unknown",
-      "source": "stall",
-      "symptom": "failure_class:dead_end_streak dead end streak stall cycles ['20261218T212257Z_cd783a', '20261219T000435Z_f32601', '20261219T001156Z_7a608e'] window 3",
-      "ts": "2026-12-19T00:16:09Z"
-    },
-    {
-      "action": null,
-      "action_key": "flat_passes",
-      "applied_to_live_oracle": false,
-      "authorized": false,
-      "cycle_id": "20261219T001156Z_7a608e",
-      "evidence": {
-        "stall_cycles": 81,
-        "threshold": 6
-      },
-      "id": "mine:stall:flat_passes:20261219T001156Z_7a608e:{\"stall_cycles\": 81, \"threshold\": 6}",
-      "kind": "failure",
-      "label": "flat_passes",
-      "outcome": "unknown",
-      "source": "stall",
-      "symptom": "failure_class:flat_passes flat passes stall stall_cycles 81 threshold 6",
-      "ts": "2026-12-19T00:16:09Z"
+      "ts": "2026-12-19T00:43:49Z"
     },
     {
       "action": null,
       "action_key": "high_revert_rate",
       "applied_to_live_oracle": false,
       "authorized": false,
-      "cycle_id": "20261219T001156Z_7a608e",
+      "cycle_id": "20261219T003905Z_d95bdd",
       "evidence": {
         "recent_trials": 6,
         "reverts": 6
       },
-      "id": "mine:stall:high_revert_rate:20261219T001156Z_7a608e:{\"recent_trials\": 6, \"reverts\": 6}",
+      "id": "mine:stall:high_revert_rate:20261219T003905Z_d95bdd:{\"recent_trials\": 6, \"reverts\": 6}",
       "kind": "failure",
       "label": "high_revert_rate",
       "outcome": "unknown",
       "source": "stall",
       "symptom": "failure_class:high_revert_rate high revert rate stall recent_trials 6 reverts 6",
-      "ts": "2026-12-19T00:16:09Z"
+      "ts": "2026-12-19T00:43:49Z"
     },
     {
       "action": null,
       "action_key": "depth_at_physical_cap",
       "applied_to_live_oracle": false,
       "authorized": false,
-      "cycle_id": "20261219T001156Z_7a608e",
+      "cycle_id": "20261219T003905Z_d95bdd",
       "evidence": {
         "recent": [
+          {
+            "anum": "A282192",
+            "cap_reason": "digit_or_time_cap",
+            "cap_value": 499,
+            "cycle_id": "20261219T003128Z_fdd876",
+            "id": "oc_A282192_0",
+            "verified_depth": 499
+          },
           {
             "anum": "A006343",
             "cap_reason": "digit_or_time_cap",
@@ -3123,14 +3091,6 @@
             "cycle_id": "20261218T212257Z_cd783a",
             "id": "oc_A114590_0",
             "verified_depth": 251
-          },
-          {
-            "anum": "A400195",
-            "cap_reason": "digit_or_time_cap",
-            "cap_value": 500,
-            "cycle_id": "20261218T211026Z_23a2f2",
-            "id": "oc_A400195_0",
-            "verified_depth": 500
           }
         ],
         "suggest": [
@@ -3160,94 +3120,65 @@
           ]
         ]
       },
-      "id": "mine:stall:depth_at_physical_cap:20261219T001156Z_7a608e:{\"recent\": [{\"anum\": \"A006343\", \"cap_reason\": \"digit_or_time_ca",
+      "id": "mine:stall:depth_at_physical_cap:20261219T003905Z_d95bdd:{\"recent\": [{\"anum\": \"A282192\", \"cap_reason\": \"digit_or_time_ca",
       "kind": "failure",
       "label": "depth_at_physical_cap",
       "outcome": "unknown",
       "source": "stall",
-      "symptom": "failure_class:depth_at_physical_cap cap_reason:digit_or_time_cap depth at physical cap stall recent [{'id': 'oc_A006343_0', 'anum': 'A006343', 'cap_reason': 'digit_or_time_cap', 'cap_value': 237, 'verified_depth': 237, 'cycle_id': '20261219T000435Z_f32601'}, {'id': 'oc_A114590_0', 'anum': 'A114590', 'cap_reason': 'digit_or_time_cap', 'cap_value': 251, 'verified_depth': 251, 'cycle_id': '20261218T212257Z_cd783a'}, {'id': 'oc_A400195_0', 'anum': 'A400195', 'cap_reason': 'digit_or_time_cap', 'cap_value': 500, 'verified_depth': 500, 'cycle_id': '20261218T211026Z_23a2f2'}] suggest [('deep_digits', 'up'), ('deep_seconds', 'up'), ('deep_digits', 'up'), ('deep_seconds', 'up'), ('deep_digits', 'up'), ('deep_seconds', 'up')]",
-      "ts": "2026-12-19T00:16:09Z"
+      "symptom": "failure_class:depth_at_physical_cap cap_reason:digit_or_time_cap depth at physical cap stall recent [{'id': 'oc_A282192_0', 'anum': 'A282192', 'cap_reason': 'digit_or_time_cap', 'cap_value': 499, 'verified_depth': 499, 'cycle_id': '20261219T003128Z_fdd876'}, {'id': 'oc_A006343_0', 'anum': 'A006343', 'cap_reason': 'digit_or_time_cap', 'cap_value': 237, 'verified_depth': 237, 'cycle_id': '20261219T000435Z_f32601'}, {'id': 'oc_A114590_0', 'anum': 'A114590', 'cap_reason': 'digit_or_time_cap', 'cap_value': 251, 'verified_depth': 251, 'cycle_id': '20261218T212257Z_cd783a'}] suggest [('deep_digits', 'up'), ('deep_seconds', 'up'), ('deep_digits', 'up'), ('deep_seconds', 'up'), ('deep_digits', 'up'), ('deep_seconds', 'up')]",
+      "ts": "2026-12-19T00:43:49Z"
     },
     {
       "action": null,
-      "action_key": "empty_perturb_pool",
+      "action_key": "high_revert_rate",
       "applied_to_live_oracle": false,
       "authorized": false,
-      "cycle_id": "20261219T001839Z_1166ae",
+      "cycle_id": "20261219T004644Z_3dd7c8",
       "evidence": {
-        "authored_cap": 150,
-        "authored_count": 103,
-        "authoring_room": true,
-        "cap_holds": [
+        "recent_trials": 6,
+        "reverts": 6
+      },
+      "id": "mine:stall:high_revert_rate:20261219T004644Z_3dd7c8:{\"recent_trials\": 6, \"reverts\": 6}",
+      "kind": "failure",
+      "label": "high_revert_rate",
+      "outcome": "unknown",
+      "source": "stall",
+      "symptom": "failure_class:high_revert_rate high revert rate stall recent_trials 6 reverts 6",
+      "ts": "2026-12-19T00:51:20Z"
+    },
+    {
+      "action": null,
+      "action_key": "depth_at_physical_cap",
+      "applied_to_live_oracle": false,
+      "authorized": false,
+      "cycle_id": "20261219T004644Z_3dd7c8",
+      "evidence": {
+        "recent": [
           {
-            "anum": "A308215",
+            "anum": "A140829",
             "cap_reason": "term_cap",
             "cap_value": 20000,
-            "cycle_id": "20261211T100533Z_ccc71e",
-            "id": "oc_A308215_0",
+            "cycle_id": "20261219T004644Z_3dd7c8",
+            "id": "oc_A140829_0",
             "verified_depth": 19999
           },
           {
-            "anum": "A230269",
-            "cap_reason": "term_cap",
-            "cap_value": 20000,
-            "cycle_id": "20261210T203249Z_01e41f",
-            "id": "oc_A230269_0",
-            "verified_depth": 19999
+            "anum": "A282192",
+            "cap_reason": "digit_or_time_cap",
+            "cap_value": 499,
+            "cycle_id": "20261219T003128Z_fdd876",
+            "id": "oc_A282192_0",
+            "verified_depth": 499
           },
           {
-            "anum": "A308217",
-            "cap_reason": "term_cap",
-            "cap_value": 20000,
-            "cycle_id": "20261210T202721Z_6a61f4",
-            "id": "oc_A308217_0",
-            "verified_depth": 19999
-          },
-          {
-            "anum": "A222276",
-            "cap_reason": "digit_cap",
-            "cap_value": 12000,
-            "cycle_id": "20261210T202721Z_6a61f4",
-            "id": "oc_A222276_0",
-            "verified_depth": 6400
-          },
-          {
-            "anum": "A183897",
-            "cap_reason": "term_cap",
-            "cap_value": 20000,
-            "cycle_id": "20261210T202721Z_6a61f4",
-            "id": "oc_A183897_0",
-            "verified_depth": 19999
-          },
-          {
-            "anum": "A222139",
-            "cap_reason": "digit_cap",
-            "cap_value": 12000,
-            "cycle_id": "20261210T202154Z_1539f1",
-            "id": "oc_A222139_0",
-            "verified_depth": 7424
-          },
-          {
-            "anum": "A136859",
-            "cap_reason": "term_cap",
-            "cap_value": 20000,
-            "cycle_id": "20261208T151517Z_39b23d",
-            "id": "oc_A136859_0",
-            "verified_depth": 19999
-          },
-          {
-            "anum": "A165064",
-            "cap_reason": "term_cap",
-            "cap_value": 20000,
-            "cycle_id": "20261207T143702Z_f6a963",
-            "id": "oc_A165064_0",
-            "verified_depth": 19999
+            "anum": "A006343",
+            "cap_reason": "digit_or_time_cap",
+            "cap_value": 237,
+            "cycle_id": "20261219T000435Z_f32601",
+            "id": "oc_A006343_0",
+            "verified_depth": 237
           }
         ],
-        "exit_cycle": "20261219T001839Z_1166ae",
-        "exit_reason": "no_candidates",
-        "no_candidates_pass_total": 590,
-        "session_targets": [],
         "suggest": [
           [
             "fast_term_cap",
@@ -3256,133 +3187,6 @@
           [
             "deep_digits",
             "up"
-          ]
-        ],
-        "timeout_count": 114,
-        "unused_families": [
-          "algebraic",
-          "collatz",
-          "divisor",
-          "erdos",
-          "goldbach",
-          "legendre",
-          "oeis",
-          "pattern",
-          "subset"
-        ]
-      },
-      "exit_reason": "no_candidates",
-      "id": "mine:stall:empty_perturb_pool:20261219T001839Z_1166ae:{\"authored_cap\": 150, \"authored_count\": 103, \"authoring_room\": tru",
-      "kind": "failure",
-      "label": "empty_perturb_pool",
-      "outcome": "unknown",
-      "source": "stall",
-      "symptom": "failure_class:empty_perturb_pool exit_reason:no_candidates empty perturb pool stall exit_reason no_candidates exit_cycle 20261219T001839Z_1166ae session_targets [] timeout_count 114 no_candidates_pass_total 590 cap_holds [{'id': 'oc_A308215_0', 'anum': 'A308215', 'cap_reason': 'term_cap', 'cap_value': 20000, 'verified_depth': 19999, 'cycle_id': '20261211T100533Z_ccc71e'}, {'id': 'oc_A230269_0', 'anum': 'A230269', 'cap_reason': 'term_cap', 'cap_value': 20000, 'verified_depth': 19999, 'cycle_id': '20261210T203249Z_01e41f'}, {'id': 'oc_A308217_0', 'anum': 'A308217', 'cap_reason': 'term_cap', 'cap_value': 20000, 'verified_depth': 19999, 'cycle_id': '20261210T202721Z_6a61f4'}, {'id': 'oc_A222276_0', 'anum': 'A222276', 'cap_reason': 'digit_cap', 'cap_value': 12000, 'verified_depth': 6400, 'cycle_id': '20261210T202721Z_6a61f4'}, {'id': 'oc_A183897_0', 'anum': 'A183897', 'cap_reason': 'term_cap', 'cap_value': 20000, 'verified_depth': 19999, 'cycle_id': '20261210T202721Z_6a61f4'}, {'id': 'oc_A222139_0', 'anum': 'A222139', 'cap_reason': 'digit_cap', 'cap_value': 12000, 'verified_depth': 7424, 'cycle_id': '20261210T202154Z_1539f1'}, {'id': 'oc_A136859_0', 'anum': 'A136859', 'cap_reason': 'term_cap', 'cap_value': 20000, 'verified_depth': 19999, 'cycle_id': '20261208T151517Z_39b23d'}, {'id': 'oc_A165064_0', 'anum': 'A165064', 'cap_reason': 'term_cap', 'cap_value': 20000, 'verified_depth': 19999, 'cycle_id': '20261207T143702Z_f6a963'}]",
-      "ts": "2026-12-19T00:26:31Z"
-    },
-    {
-      "action": null,
-      "action_key": "dead_end_streak",
-      "applied_to_live_oracle": false,
-      "authorized": false,
-      "cycle_id": "20261219T001839Z_1166ae",
-      "evidence": {
-        "cycles": [
-          "20261219T000435Z_f32601",
-          "20261219T001156Z_7a608e",
-          "20261219T001839Z_1166ae"
-        ],
-        "window": 3
-      },
-      "id": "mine:stall:dead_end_streak:20261219T001839Z_1166ae:{\"cycles\": [\"20261219T000435Z_f32601\", \"20261219T001156Z_7a608e\", \"20",
-      "kind": "failure",
-      "label": "dead_end_streak",
-      "outcome": "unknown",
-      "source": "stall",
-      "symptom": "failure_class:dead_end_streak dead end streak stall cycles ['20261219T000435Z_f32601', '20261219T001156Z_7a608e', '20261219T001839Z_1166ae'] window 3",
-      "ts": "2026-12-19T00:26:31Z"
-    },
-    {
-      "action": null,
-      "action_key": "flat_passes",
-      "applied_to_live_oracle": false,
-      "authorized": false,
-      "cycle_id": "20261219T001839Z_1166ae",
-      "evidence": {
-        "stall_cycles": 81,
-        "threshold": 6
-      },
-      "id": "mine:stall:flat_passes:20261219T001839Z_1166ae:{\"stall_cycles\": 81, \"threshold\": 6}",
-      "kind": "failure",
-      "label": "flat_passes",
-      "outcome": "unknown",
-      "source": "stall",
-      "symptom": "failure_class:flat_passes flat passes stall stall_cycles 81 threshold 6",
-      "ts": "2026-12-19T00:26:31Z"
-    },
-    {
-      "action": null,
-      "action_key": "high_revert_rate",
-      "applied_to_live_oracle": false,
-      "authorized": false,
-      "cycle_id": "20261219T001839Z_1166ae",
-      "evidence": {
-        "recent_trials": 6,
-        "reverts": 6
-      },
-      "id": "mine:stall:high_revert_rate:20261219T001839Z_1166ae:{\"recent_trials\": 6, \"reverts\": 6}",
-      "kind": "failure",
-      "label": "high_revert_rate",
-      "outcome": "unknown",
-      "source": "stall",
-      "symptom": "failure_class:high_revert_rate high revert rate stall recent_trials 6 reverts 6",
-      "ts": "2026-12-19T00:26:31Z"
-    },
-    {
-      "action": null,
-      "action_key": "depth_at_physical_cap",
-      "applied_to_live_oracle": false,
-      "authorized": false,
-      "cycle_id": "20261219T001839Z_1166ae",
-      "evidence": {
-        "recent": [
-          {
-            "anum": "A006343",
-            "cap_reason": "digit_or_time_cap",
-            "cap_value": 237,
-            "cycle_id": "20261219T000435Z_f32601",
-            "id": "oc_A006343_0",
-            "verified_depth": 237
-          },
-          {
-            "anum": "A114590",
-            "cap_reason": "digit_or_time_cap",
-            "cap_value": 251,
-            "cycle_id": "20261218T212257Z_cd783a",
-            "id": "oc_A114590_0",
-            "verified_depth": 251
-          },
-          {
-            "anum": "A400195",
-            "cap_reason": "digit_or_time_cap",
-            "cap_value": 500,
-            "cycle_id": "20261218T211026Z_23a2f2",
-            "id": "oc_A400195_0",
-            "verified_depth": 500
-          }
-        ],
-        "suggest": [
-          [
-            "deep_digits",
-            "up"
-          ],
-          [
-            "deep_seconds",
-            "up"
-          ],
-          [
-            "deep_digits",
-            "up"
           ],
           [
             "deep_seconds",
@@ -3398,13 +3202,13 @@
           ]
         ]
       },
-      "id": "mine:stall:depth_at_physical_cap:20261219T001839Z_1166ae:{\"recent\": [{\"anum\": \"A006343\", \"cap_reason\": \"digit_or_time_ca",
+      "id": "mine:stall:depth_at_physical_cap:20261219T004644Z_3dd7c8:{\"recent\": [{\"anum\": \"A140829\", \"cap_reason\": \"term_cap\", \"cap_",
       "kind": "failure",
       "label": "depth_at_physical_cap",
       "outcome": "unknown",
       "source": "stall",
-      "symptom": "failure_class:depth_at_physical_cap cap_reason:digit_or_time_cap depth at physical cap stall recent [{'id': 'oc_A006343_0', 'anum': 'A006343', 'cap_reason': 'digit_or_time_cap', 'cap_value': 237, 'verified_depth': 237, 'cycle_id': '20261219T000435Z_f32601'}, {'id': 'oc_A114590_0', 'anum': 'A114590', 'cap_reason': 'digit_or_time_cap', 'cap_value': 251, 'verified_depth': 251, 'cycle_id': '20261218T212257Z_cd783a'}, {'id': 'oc_A400195_0', 'anum': 'A400195', 'cap_reason': 'digit_or_time_cap', 'cap_value': 500, 'verified_depth': 500, 'cycle_id': '20261218T211026Z_23a2f2'}] suggest [('deep_digits', 'up'), ('deep_seconds', 'up'), ('deep_digits', 'up'), ('deep_seconds', 'up'), ('deep_digits', 'up'), ('deep_seconds', 'up')]",
-      "ts": "2026-12-19T00:26:31Z"
+      "symptom": "failure_class:depth_at_physical_cap cap_reason:term_cap cap_reason:digit_or_time_cap depth at physical cap stall recent [{'id': 'oc_A140829_0', 'anum': 'A140829', 'cap_reason': 'term_cap', 'cap_value': 20000, 'verified_depth': 19999, 'cycle_id': '20261219T004644Z_3dd7c8'}, {'id': 'oc_A282192_0', 'anum': 'A282192', 'cap_reason': 'digit_or_time_cap', 'cap_value': 499, 'verified_depth': 499, 'cycle_id': '20261219T003128Z_fdd876'}, {'id': 'oc_A006343_0', 'anum': 'A006343', 'cap_reason': 'digit_or_time_cap', 'cap_value': 237, 'verified_depth': 237, 'cycle_id': '20261219T000435Z_f32601'}] suggest [('fast_term_cap', 'up'), ('deep_digits', 'up'), ('deep_seconds', 'up'), ('deep_digits', 'up'), ('deep_seconds', 'up')]",
+      "ts": "2026-12-19T00:51:20Z"
     }
   ],
   "version": 1
