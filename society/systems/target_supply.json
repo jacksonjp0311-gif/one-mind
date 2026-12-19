@@ -1,7 +1,7 @@
 {
  "version": 1,
- "cycle_index": 715,
- "last_refill_index": 658,
+ "cycle_index": 718,
+ "last_refill_index": 716,
  "done_pages": {
   "4453a00f513ccdb5": {
    "cycle_id": "20261116T012311Z_c7865a",
@@ -2530,6 +2530,38 @@
   "09cbe498f9f13364": {
    "cycle_id": "20261216T230712Z_e06fcd",
    "n_hits": 10
+  },
+  "61e479162d4d566a": {
+   "cycle_id": "20261219T000435Z_f32601",
+   "n_hits": 10
+  },
+  "0f9a172fe4a12cce": {
+   "cycle_id": "20261219T000435Z_f32601",
+   "n_hits": 10
+  },
+  "ad08d41da6e3b41c": {
+   "cycle_id": "20261219T000435Z_f32601",
+   "n_hits": 10
+  },
+  "7c43c4d3e124a881": {
+   "cycle_id": "20261219T000435Z_f32601",
+   "n_hits": 10
+  },
+  "b037f13a13d15567": {
+   "cycle_id": "20261219T000435Z_f32601",
+   "n_hits": 10
+  },
+  "c4fc66d7cc928670": {
+   "cycle_id": "20261219T000435Z_f32601",
+   "n_hits": 10
+  },
+  "783da6cdd1e4011f": {
+   "cycle_id": "20261219T000435Z_f32601",
+   "n_hits": 10
+  },
+  "4e6986714fbae9ef": {
+   "cycle_id": "20261219T000435Z_f32601",
+   "n_hits": 10
   }
  },
  "rejected": {
@@ -2785,46 +2817,72 @@
   "A202303": "20261208T043623Z_a2f02d",
   "A124999": "20261208T043623Z_a2f02d",
   "A071900": "20261209T014346Z_c401ac",
-  "A046961": "20261216T230712Z_e06fcd"
+  "A046961": "20261216T230712Z_e06fcd",
+  "A352542": "20261219T000435Z_f32601"
  },
- "refills": 79,
- "added": 341,
+ "refills": 80,
+ "added": 350,
  "last": {
-  "cycle_id": "20261216T230712Z_e06fcd",
+  "cycle_id": "20261219T000435Z_f32601",
   "open_before": 7,
   "pages_read": 8,
-  "requests": 13,
+  "requests": 18,
   "new": [
    {
-    "id": "oc_A321266_0",
+    "id": "oc_A282192_0",
     "form": "relation",
     "definition": false
    },
    {
-    "id": "oc_A304034_0",
+    "id": "oc_A282318_0",
     "form": "relation",
     "definition": false
    },
    {
-    "id": "oc_A321291_0",
+    "id": "oc_A304720_0",
     "form": "relation",
     "definition": false
    },
    {
-    "id": "oc_A060649_0",
+    "id": "oc_A257388_0",
     "form": "relation",
+    "definition": false
+   },
+   {
+    "id": "oc_A309516_0",
+    "form": "gf",
+    "definition": false
+   },
+   {
+    "id": "oc_A198474_0",
+    "form": "gf",
+    "definition": false
+   },
+   {
+    "id": "oc_A309879_0",
+    "form": "gf",
+    "definition": false
+   },
+   {
+    "id": "oc_A295292_0",
+    "form": "gf",
+    "definition": false
+   },
+   {
+    "id": "oc_A324036_0",
+    "form": "gf",
     "definition": false
    }
   ],
   "stats": {
-   "entries": 60,
-   "resolved_skipped": 15,
-   "keyword_skipped": 5,
-   "statements": 55,
-   "parsed": 5,
+   "entries": 72,
+   "resolved_skipped": 8,
+   "keyword_skipped": 4,
+   "statements": 80,
+   "parsed": 14,
    "no_bfile": 1,
    "fails_on_data": 0,
-   "kept": 4,
+   "kept": 9,
    "def_candidates": 0
   }
  }
