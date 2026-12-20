@@ -70,7 +70,7 @@
       "concepts": 95,
       "distinct_concepts": 12,
       "papers": 139,
-      "reads": 52
+      "reads": 53
     },
     "open_endedness": {
       "cards_formed": 145,
@@ -115,7 +115,7 @@
       "concepts": 54,
       "distinct_concepts": 9,
       "papers": 87,
-      "reads": 52
+      "reads": 53
     },
     "swarm_collective_intelligence": {
       "cards_formed": 28,
@@ -124,7 +124,7 @@
       "concepts": 31,
       "distinct_concepts": 3,
       "papers": 35,
-      "reads": 52
+      "reads": 53
     }
   },
   "fields_with_papers": 14,
@@ -283,6 +283,6 @@
     "cards_tested": 3,
     "concepts": 714,
     "papers": 1422,
-    "reads": 781
+    "reads": 784
   }
 }
