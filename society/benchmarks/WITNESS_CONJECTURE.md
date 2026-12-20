@@ -1,4 +1,4 @@
-# Conjecture desk witness — 2026-12-20T18:59:54Z
+# Conjecture desk witness — 2026-12-20T19:27:39Z
 
 Hard-tier mutations; keep only if lemma score/hard_pass rises AND Oracle passes. Easy pads die on Oracle. Not discovery. Not AGI. Not Millennium.
 
