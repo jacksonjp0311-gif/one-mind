@@ -66,7 +66,7 @@
       "reason": "inbox_gap"
     },
     {
-      "topic": "-0.5)",
+      "topic": "<https://doi.org/10.1007/s00026-025-00792-9>",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -76,12 +76,12 @@
       "reason": "inbox_gap"
     },
     {
-      "topic": "ai-enabled",
+      "topic": "artifact-first",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
     {
-      "topic": "artifact-first",
+      "topic": "ceiling-aware]",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2026-12-20T14:21:38Z",
-  "updated_cycle": "20261220T141755Z_26741e",
+  "updated_at": "2026-12-20T14:51:07Z",
+  "updated_cycle": "20261220T144716Z_e4e2d1",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,
