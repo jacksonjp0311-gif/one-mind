@@ -1,6 +1,6 @@
 {
-  "ts": "2026-12-21T07:56:46Z",
-  "cycle_id": "20261221T075605Z_77b261",
+  "ts": "2026-12-21T08:24:13Z",
+  "cycle_id": "20261221T082344Z_34a1c7",
   "lemma_streaks": {
     "revert_streaks": [],
     "oracle_kills_by_theme": {},
@@ -9,9 +9,9 @@
   "trends": {
     "n": 12,
     "aggregate": {
-      "last": 0.838,
-      "slope": -1e-06,
-      "min": 0.8336,
+      "last": 0.8388,
+      "slope": -0.000114,
+      "min": 0.8379,
       "max": 0.8407
     },
     "novelty": {
@@ -41,7 +41,7 @@
   },
   "stall": {
     "stalled": false,
-    "aggregate_range": 0.0021,
+    "aggregate_range": 0.0011,
     "novelty_max": 0.6786,
     "window": 6,
     "reason": "moving"
@@ -175,23 +175,23 @@
   },
   "bench_timing": {
     "fft_microbench": {
-      "ratio": 1.273,
+      "ratio": 1.098,
       "drift": false
     },
     "fft_stress_microbench": {
-      "ratio": 1.272,
+      "ratio": 1.119,
       "drift": false
     },
     "autodiff_microbench": {
-      "ratio": 1.183,
+      "ratio": 1.081,
       "drift": false
     },
     "lemma_microbench": {
-      "ratio": 1.308,
+      "ratio": 1.117,
       "drift": false
     },
     "kinematics_microbench": {
-      "ratio": 1.145,
+      "ratio": 1.038,
       "drift": false
     }
   },
@@ -199,11 +199,11 @@
     "n_targets": 31,
     "verified": {
       "goldbach_even": 759349955,
-      "collatz_descent": 918200000,
+      "collatz_descent": 921400000,
       "legendre_square_gap": 4652607,
       "lehmer_totient": 443800001,
-      "erdos_straus": 2021283,
-      "twin_primes_hl": 1146200000,
+      "erdos_straus": 2026283,
+      "twin_primes_hl": 1150200000,
       "oeis_A104062_next": 518690000001
     },
     "reviews": [],

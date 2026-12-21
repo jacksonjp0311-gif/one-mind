@@ -1,6 +1,6 @@
 {
  "version": 1,
- "cycle_index": 793,
+ "cycle_index": 796,
  "active": {
   "id": "bp_1a40beac596f0ebe",
   "signature": "1a40beac596f0ebe",
@@ -165,7 +165,7 @@
  },
  "macros": {},
  "last_run": {
-  "cycle_id": "20261221T075605Z_77b261",
+  "cycle_id": "20261221T082344Z_34a1c7",
   "blueprint": "bp_1a40beac596f0ebe",
   "ran": [
    {
@@ -174,41 +174,40 @@
     "actions": 1,
     "counts": {
      "expressions": 260,
-     "fitted": 145,
-     "duplicate": 14,
+     "fitted": 133,
+     "duplicate": 10,
      "trivial_formal": 5,
      "trivial_shuffle_null": 6,
-     "trivial_idle_part": 17,
-     "trivial_implied_parts": 55,
+     "trivial_idle_part": 9,
+     "trivial_implied_parts": 52,
      "trivial_shared_operand": 2,
      "trivial_growth_dominance": 0,
-     "trivial_case_split": 0,
-     "trivial_parity_rules": 14,
+     "trivial_case_split": 1,
+     "trivial_parity_rules": 11,
      "trivial_running_sum_tail": 0,
-     "trivial_basic_inequality": 1,
-     "trivial_rewrite_closure": 0,
+     "trivial_basic_inequality": 3,
+     "trivial_rewrite_closure": 1,
      "trivial_digit_rule": 0,
      "expected_by_closure": 8,
      "loose_inequality": 0,
-     "tested": 16,
-     "survived": 12,
-     "falsified": 4,
-     "machine_checked": 9,
+     "tested": 23,
+     "survived": 15,
+     "falsified": 8,
+     "machine_checked": 8,
      "surprises": 0,
      "known_result": 0,
-     "oeis_known": 0,
+     "oeis_known": 3,
      "oeis_unchecked": 4,
      "retested": 0,
-     "false_surprises": 0,
-     "trivial_outer_self": 4
+     "false_surprises": 0
     }
    }
   ],
   "actions": 1,
-  "cpu_s": 3.443
+  "cpu_s": 2.398
  },
  "last_skip": {
-  "cycle_id": "20261221T075605Z_77b261",
+  "cycle_id": "20261221T082344Z_34a1c7",
   "reason": "no_candidate_passed_self_test",
   "rejected": [
    {
@@ -278,7 +277,7 @@
  "inconclusive_count": 4,
  "voided_count": 18,
  "heal_turn": null,
- "last_propose_cycle": "20261221T075605Z_77b261",
+ "last_propose_cycle": "20261221T082344Z_34a1c7",
  "operator_stats": {
   "add": {
    "tried": 3,
