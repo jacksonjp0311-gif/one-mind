@@ -3080,7 +3080,7 @@
       "voided": 0
     }
   },
-  "last_cycle": "20261221T174536Z_0f377f",
+  "last_cycle": "20261221T181321Z_25ac2a",
   "last_hive_deferral": {
     "action": {
       "direction": "up",
@@ -3091,14 +3091,14 @@
     "applied_to_live_oracle": false,
     "authorized": false,
     "card_id": "",
-    "cycle_id": "20261221T174536Z_0f377f",
-    "deferred_count": 5,
+    "cycle_id": "20261221T181321Z_25ac2a",
+    "deferred_count": 2,
     "deferred_under": "551e326bdfe27794f4d629b558ffe66bf4cc5b3ab3109bc9634a3f0cdb76498b",
     "event": "hive_deferred",
     "fingerprint": "set_knob:direction=up:name=park_cycles:value=12",
     "label": "dead_end_streak",
     "method": "",
-    "ts": "2026-12-21T17:51:03Z"
+    "ts": "2026-12-21T18:18:37Z"
   },
   "n_inconclusive": 6,
   "n_kept": 14,
@@ -3341,7 +3341,7 @@
     "pending": 199,
     "resolved": 1,
     "source": "hive_shadows",
-    "ts": "2026-12-21T17:52:50Z",
+    "ts": "2026-12-21T18:20:16Z",
     "unlabeled": 0
   },
   "twin_pending": [],
