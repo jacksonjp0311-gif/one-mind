@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T01:41:59Z",
-  "updated_cycle": "20261221T013844Z_14d1de",
+  "updated_at": "2026-12-21T02:12:49Z",
+  "updated_cycle": "20261221T020828Z_bdbc19",
   "n_active": 80,
   "n_keeps": 0,
   "n_reverts": 0,
@@ -19,16 +19,16 @@
   },
   "recent": [
     {
-      "id": "les_Z_20bdf7_vandermonde",
-      "ts": "2026-12-20T22:48:05Z",
-      "cycle_id": "20261220T224404Z_20bdf7",
+      "id": "les_Z_eaf36a_stall",
+      "ts": "2026-12-21T01:48:45Z",
+      "cycle_id": "20261221T014753Z_eaf36a",
       "type": "skip",
       "decision": "skip",
-      "check": "theme_probe_cooldown",
-      "mutation": "vandermonde",
-      "what": "skip saturated claim_theme vandermonde: no harder unused window",
-      "source": "claim_pipeline",
-      "family": "claim_theme",
+      "check": "stall",
+      "mutation": "",
+      "what": "STALL detected at cycle 20261221T014753Z_eaf36a, entering perturb (seed 14758338948420892759)",
+      "source": "stall",
+      "family": "stall",
       "before_score": null,
       "after_score": null,
       "skill_bias": {},
@@ -36,34 +36,35 @@
       "catalog_hint": {},
       "proposal_fingerprint": "",
       "tags": [
-        "theme_probe_cooldown",
-        "saturated_claim_theme"
+        "stall_detected",
+        "perturb",
+        "flat_passes"
       ],
       "evidence": [],
       "author": null,
       "expired": false,
       "status": "candidate",
       "provenance": {
-        "source": "claim_pipeline",
-        "cycle_id": "20261220T224404Z_20bdf7",
-        "check": "theme_probe_cooldown",
+        "source": "stall",
+        "cycle_id": "20261221T014753Z_eaf36a",
+        "check": "stall",
         "evidence": []
       },
-      "scope": "mutation:vandermonde",
+      "scope": "check:stall",
       "counterexamples": [],
-      "invalidated_if": "a later Oracle/holdout verdict on `vandermonde` contradicts decision=skip"
+      "invalidated_if": "a later Oracle/holdout verdict on `stall` contradicts decision=skip"
     },
     {
-      "id": "les_Z_20bdf7_pilot",
-      "ts": "2026-12-20T22:48:23Z",
-      "cycle_id": "20261220T224404Z_20bdf7",
+      "id": "les_Z_eaf36a_stall",
+      "ts": "2026-12-21T01:51:33Z",
+      "cycle_id": "20261221T014753Z_eaf36a",
       "type": "skip",
       "decision": "skip",
-      "check": "pilot",
+      "check": "stall",
       "mutation": "",
-      "what": "empty rsi_bias pilot suppressed",
-      "source": "pilot_lane",
-      "family": "rsi",
+      "what": "PERTURB had 0 eligible picks at cycle 20261221T014753Z_eaf36a, escalating to mutation-first and a broader pool",
+      "source": "stall",
+      "family": "stall",
       "before_score": null,
       "after_score": null,
       "skill_bias": {},
@@ -71,60 +72,66 @@
       "catalog_hint": {},
       "proposal_fingerprint": "",
       "tags": [
-        "empty_rsi_bias"
+        "perturb",
+        "escalate",
+        "mutate",
+        "zero_picks"
       ],
       "evidence": [],
       "author": null,
       "expired": false,
       "status": "candidate",
       "provenance": {
-        "source": "pilot_lane",
-        "cycle_id": "20261220T224404Z_20bdf7",
-        "check": "pilot",
+        "source": "stall",
+        "cycle_id": "20261221T014753Z_eaf36a",
+        "check": "stall",
         "evidence": []
       },
-      "scope": "check:pilot",
+      "scope": "check:stall",
       "counterexamples": [],
-      "invalidated_if": "a later Oracle/holdout verdict on `pilot` contradicts decision=skip"
+      "invalidated_if": "a later Oracle/holdout verdict on `stall` contradicts decision=skip"
     },
     {
-      "id": "les_Z_6836de_dedupe",
-      "ts": "2026-12-21T01:28:07Z",
-      "cycle_id": "20261221T012637Z_6836de",
-      "type": "repeat_proposal",
-      "decision": "block",
-      "check": "dedupe",
+      "id": "les_Z_eaf36a_stall",
+      "ts": "2026-12-21T01:52:08Z",
+      "cycle_id": "20261221T014753Z_eaf36a",
+      "type": "skip",
+      "decision": "skip",
+      "check": "stall",
       "mutation": "",
-      "what": "blocked repeat: Chain+seek `lemma_hard_combinatorics` from invariant priors",
-      "source": "growth_hearing",
-      "family": "process",
+      "what": "Recovered at cycle 20261221T014753Z_eaf36a because no_candidates; cooldown 6 cycles before re-entry",
+      "source": "stall",
+      "family": "stall",
       "before_score": null,
       "after_score": null,
       "skill_bias": {},
       "genome_prior": {},
       "catalog_hint": {},
-      "proposal_fingerprint": "254f76bd3854",
+      "proposal_fingerprint": "",
       "tags": [
-        "repeat_proposal"
+        "stall_recovered",
+        "perturb",
+        "no_candidates",
+        "no_candidates"
       ],
       "evidence": [],
       "author": null,
       "expired": false,
       "status": "candidate",
       "provenance": {
-        "source": "growth_hearing",
-        "cycle_id": "20261221T012637Z_6836de",
-        "check": "dedupe",
+        "source": "stall",
+        "cycle_id": "20261221T014753Z_eaf36a",
+        "check": "stall",
         "evidence": []
       },
-      "scope": "check:dedupe",
+      "scope": "check:stall",
       "counterexamples": [],
-      "invalidated_if": "a later Oracle/holdout verdict on `dedupe` contradicts decision=block"
+      "invalidated_if": "a later Oracle/holdout verdict on `stall` contradicts decision=skip"
     },
     {
-      "id": "les_Z_6836de_conjecture",
-      "ts": "2026-12-21T01:29:13Z",
-      "cycle_id": "20261221T012637Z_6836de",
+      "id": "les_Z_eaf36a_conjecture",
+      "ts": "2026-12-21T01:53:20Z",
+      "cycle_id": "20261221T014753Z_eaf36a",
       "type": "catalog_exhausted",
       "decision": "skip",
       "check": "conjecture",
@@ -151,7 +158,7 @@
       "status": "candidate",
       "provenance": {
         "source": "conjecture_desk",
-        "cycle_id": "20261221T012637Z_6836de",
+        "cycle_id": "20261221T014753Z_eaf36a",
         "check": "conjecture",
         "evidence": []
       },
@@ -160,9 +167,9 @@
       "invalidated_if": "a later Oracle/holdout verdict on `conjecture` contradicts decision=skip"
     },
     {
-      "id": "les_Z_6836de_vandermonde",
-      "ts": "2026-12-21T01:29:28Z",
-      "cycle_id": "20261221T012637Z_6836de",
+      "id": "les_Z_eaf36a_vandermonde",
+      "ts": "2026-12-21T01:53:34Z",
+      "cycle_id": "20261221T014753Z_eaf36a",
       "type": "skip",
       "decision": "skip",
       "check": "theme_probe_cooldown",
@@ -186,7 +193,7 @@
       "status": "candidate",
       "provenance": {
         "source": "claim_pipeline",
-        "cycle_id": "20261221T012637Z_6836de",
+        "cycle_id": "20261221T014753Z_eaf36a",
         "check": "theme_probe_cooldown",
         "evidence": []
       },
@@ -195,9 +202,9 @@
       "invalidated_if": "a later Oracle/holdout verdict on `vandermonde` contradicts decision=skip"
     },
     {
-      "id": "les_Z_6836de_pilot",
-      "ts": "2026-12-21T01:29:47Z",
-      "cycle_id": "20261221T012637Z_6836de",
+      "id": "les_Z_eaf36a_pilot",
+      "ts": "2026-12-21T01:53:52Z",
+      "cycle_id": "20261221T014753Z_eaf36a",
       "type": "skip",
       "decision": "skip",
       "check": "pilot",
@@ -220,7 +227,7 @@
       "status": "candidate",
       "provenance": {
         "source": "pilot_lane",
-        "cycle_id": "20261221T012637Z_6836de",
+        "cycle_id": "20261221T014753Z_eaf36a",
         "check": "pilot",
         "evidence": []
       },
@@ -229,9 +236,9 @@
       "invalidated_if": "a later Oracle/holdout verdict on `pilot` contradicts decision=skip"
     },
     {
-      "id": "les_Z_ab33c2_conjecture",
-      "ts": "2026-12-21T01:35:28Z",
-      "cycle_id": "20261221T013240Z_ab33c2",
+      "id": "les_Z_1ad5aa_conjecture",
+      "ts": "2026-12-21T02:03:56Z",
+      "cycle_id": "20261221T020009Z_1ad5aa",
       "type": "catalog_exhausted",
       "decision": "skip",
       "check": "conjecture",
@@ -258,7 +265,7 @@
       "status": "candidate",
       "provenance": {
         "source": "conjecture_desk",
-        "cycle_id": "20261221T013240Z_ab33c2",
+        "cycle_id": "20261221T020009Z_1ad5aa",
         "check": "conjecture",
         "evidence": []
       },
@@ -267,9 +274,9 @@
       "invalidated_if": "a later Oracle/holdout verdict on `conjecture` contradicts decision=skip"
     },
     {
-      "id": "les_Z_ab33c2_vandermonde",
-      "ts": "2026-12-21T01:35:38Z",
-      "cycle_id": "20261221T013240Z_ab33c2",
+      "id": "les_Z_1ad5aa_vandermonde",
+      "ts": "2026-12-21T02:04:11Z",
+      "cycle_id": "20261221T020009Z_1ad5aa",
       "type": "skip",
       "decision": "skip",
       "check": "theme_probe_cooldown",
@@ -293,7 +300,7 @@
       "status": "candidate",
       "provenance": {
         "source": "claim_pipeline",
-        "cycle_id": "20261221T013240Z_ab33c2",
+        "cycle_id": "20261221T020009Z_1ad5aa",
         "check": "theme_probe_cooldown",
         "evidence": []
       },
@@ -302,9 +309,9 @@
       "invalidated_if": "a later Oracle/holdout verdict on `vandermonde` contradicts decision=skip"
     },
     {
-      "id": "les_Z_ab33c2_pilot",
-      "ts": "2026-12-21T01:35:57Z",
-      "cycle_id": "20261221T013240Z_ab33c2",
+      "id": "les_Z_1ad5aa_pilot",
+      "ts": "2026-12-21T02:04:29Z",
+      "cycle_id": "20261221T020009Z_1ad5aa",
       "type": "skip",
       "decision": "skip",
       "check": "pilot",
@@ -327,7 +334,7 @@
       "status": "candidate",
       "provenance": {
         "source": "pilot_lane",
-        "cycle_id": "20261221T013240Z_ab33c2",
+        "cycle_id": "20261221T020009Z_1ad5aa",
         "check": "pilot",
         "evidence": []
       },
@@ -336,9 +343,9 @@
       "invalidated_if": "a later Oracle/holdout verdict on `pilot` contradicts decision=skip"
     },
     {
-      "id": "les_Z_14d1de_conjecture",
-      "ts": "2026-12-21T01:41:31Z",
-      "cycle_id": "20261221T013844Z_14d1de",
+      "id": "les_Z_bdbc19_conjecture",
+      "ts": "2026-12-21T02:12:17Z",
+      "cycle_id": "20261221T020828Z_bdbc19",
       "type": "catalog_exhausted",
       "decision": "skip",
       "check": "conjecture",
@@ -365,7 +372,7 @@
       "status": "candidate",
       "provenance": {
         "source": "conjecture_desk",
-        "cycle_id": "20261221T013844Z_14d1de",
+        "cycle_id": "20261221T020828Z_bdbc19",
         "check": "conjecture",
         "evidence": []
       },
@@ -374,9 +381,9 @@
       "invalidated_if": "a later Oracle/holdout verdict on `conjecture` contradicts decision=skip"
     },
     {
-      "id": "les_Z_14d1de_vandermonde",
-      "ts": "2026-12-21T01:41:39Z",
-      "cycle_id": "20261221T013844Z_14d1de",
+      "id": "les_Z_bdbc19_vandermonde",
+      "ts": "2026-12-21T02:12:30Z",
+      "cycle_id": "20261221T020828Z_bdbc19",
       "type": "skip",
       "decision": "skip",
       "check": "theme_probe_cooldown",
@@ -400,7 +407,7 @@
       "status": "candidate",
       "provenance": {
         "source": "claim_pipeline",
-        "cycle_id": "20261221T013844Z_14d1de",
+        "cycle_id": "20261221T020828Z_bdbc19",
         "check": "theme_probe_cooldown",
         "evidence": []
       },
@@ -409,9 +416,9 @@
       "invalidated_if": "a later Oracle/holdout verdict on `vandermonde` contradicts decision=skip"
     },
     {
-      "id": "les_Z_14d1de_pilot",
-      "ts": "2026-12-21T01:41:58Z",
-      "cycle_id": "20261221T013844Z_14d1de",
+      "id": "les_Z_bdbc19_pilot",
+      "ts": "2026-12-21T02:12:49Z",
+      "cycle_id": "20261221T020828Z_bdbc19",
       "type": "skip",
       "decision": "skip",
       "check": "pilot",
@@ -434,7 +441,7 @@
       "status": "candidate",
       "provenance": {
         "source": "pilot_lane",
-        "cycle_id": "20261221T013844Z_14d1de",
+        "cycle_id": "20261221T020828Z_bdbc19",
         "check": "pilot",
         "evidence": []
       },
