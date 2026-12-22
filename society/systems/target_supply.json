@@ -1,7 +1,7 @@
 {
  "version": 1,
- "cycle_index": 817,
- "last_refill_index": 716,
+ "cycle_index": 820,
+ "last_refill_index": 820,
  "done_pages": {
   "4453a00f513ccdb5": {
    "cycle_id": "20261116T012311Z_c7865a",
@@ -2820,70 +2820,23 @@
   "A046961": "20261216T230712Z_e06fcd",
   "A352542": "20261219T000435Z_f32601"
  },
- "refills": 80,
+ "refills": 81,
  "added": 350,
  "last": {
-  "cycle_id": "20261219T000435Z_f32601",
+  "cycle_id": "20261222T200350Z_387bfc",
   "open_before": 7,
-  "pages_read": 8,
-  "requests": 18,
-  "new": [
-   {
-    "id": "oc_A282192_0",
-    "form": "relation",
-    "definition": false
-   },
-   {
-    "id": "oc_A282318_0",
-    "form": "relation",
-    "definition": false
-   },
-   {
-    "id": "oc_A304720_0",
-    "form": "relation",
-    "definition": false
-   },
-   {
-    "id": "oc_A257388_0",
-    "form": "relation",
-    "definition": false
-   },
-   {
-    "id": "oc_A309516_0",
-    "form": "gf",
-    "definition": false
-   },
-   {
-    "id": "oc_A198474_0",
-    "form": "gf",
-    "definition": false
-   },
-   {
-    "id": "oc_A309879_0",
-    "form": "gf",
-    "definition": false
-   },
-   {
-    "id": "oc_A295292_0",
-    "form": "gf",
-    "definition": false
-   },
-   {
-    "id": "oc_A324036_0",
-    "form": "gf",
-    "definition": false
-   }
-  ],
+  "pages_read": 0,
+  "requests": 0,
+  "new": [],
   "stats": {
-   "entries": 72,
-   "resolved_skipped": 8,
-   "keyword_skipped": 4,
-   "statements": 80,
-   "parsed": 14,
-   "no_bfile": 1,
+   "entries": 0,
+   "resolved_skipped": 0,
+   "keyword_skipped": 0,
+   "statements": 0,
+   "parsed": 0,
+   "no_bfile": 0,
    "fails_on_data": 0,
-   "kept": 9,
-   "def_candidates": 0
+   "kept": 0
   }
  }
 }
