@@ -1,36 +1,6 @@
 {
  "attempts": [
   {
-   "id": "oc_A001171_0",
-   "anum": "A001171",
-   "form": "relation",
-   "depth": 84,
-   "bfile_hi": 100,
-   "beyond": false,
-   "status": "holds_on_range",
-   "cycle_id": "20261116T051056Z_613a12",
-   "planned": 100,
-   "verified_depth": 84,
-   "prior_tested_hi": 0,
-   "extended": 0,
-   "deep_terms": 0
-  },
-  {
-   "id": "oc_A039924_0",
-   "anum": "A039924",
-   "form": "relation",
-   "depth": 499,
-   "bfile_hi": 5000,
-   "beyond": false,
-   "status": "holds_on_range",
-   "cycle_id": "20261116T053003Z_763b1a",
-   "planned": 5000,
-   "verified_depth": 499,
-   "prior_tested_hi": 0,
-   "extended": 0,
-   "deep_terms": 0
-  },
-  {
    "id": "oc_A002627_0",
    "anum": "A002627",
    "form": "relation",
@@ -6322,19 +6292,39 @@
    "prior_tested_hi": 134,
    "extended": 0,
    "deep_terms": 0
+  },
+  {
+   "id": "oc_A060649_0",
+   "anum": "A060649",
+   "form": "relation",
+   "depth": 500,
+   "bfile_hi": 1162,
+   "beyond": false,
+   "status": "holds_on_range",
+   "cycle_id": "20261223T004518Z_180ddc",
+   "planned": 1162,
+   "verified_depth": 500,
+   "prior_tested_hi": 0,
+   "extended": 0,
+   "deep_terms": 0
+  },
+  {
+   "id": "oc_A000002_0",
+   "anum": "A000002",
+   "form": "relation",
+   "depth": 500,
+   "bfile_hi": 10502,
+   "beyond": false,
+   "status": "holds_on_range",
+   "cycle_id": "20261223T005135Z_0785d7",
+   "planned": 10502,
+   "verified_depth": 500,
+   "prior_tested_hi": 500,
+   "extended": 0,
+   "deep_terms": 0
   }
  ],
  "by_cycle": {
-  "20261202T124824Z_3eadf0": [
-   "oc_A298793_0",
-   "oc_A296361_0",
-   "oc_A298040_0"
-  ],
-  "20261202T125500Z_4fa881": [
-   "oc_A298792_0",
-   "oc_A310100_0",
-   "oc_A296362_0"
-  ],
   "20261202T130402Z_23b007": [
    "oc_A310640_0"
   ],
@@ -6584,15 +6574,21 @@
   ],
   "20261223T001626Z_2ba6fa": [
    "oc_A359984_0"
+  ],
+  "20261223T004518Z_180ddc": [
+   "oc_A060649_0"
+  ],
+  "20261223T005135Z_0785d7": [
+   "oc_A000002_0"
   ]
  },
  "last_forms": [
-  "gf",
-  "relation",
   "relation",
   "gf",
   "relation",
   "gf",
+  "relation",
+  "relation",
   "relation",
   "relation",
   "relation",
