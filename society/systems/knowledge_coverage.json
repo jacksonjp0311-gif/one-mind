@@ -31,10 +31,10 @@
       "cards_formed": 4,
       "cards_kept": 0,
       "cards_tested": 0,
-      "concepts": 84,
+      "concepts": 86,
       "distinct_concepts": 7,
-      "papers": 81,
-      "reads": 56
+      "papers": 83,
+      "reads": 57
     },
     "mathematics": {
       "cards_formed": 1,
@@ -42,8 +42,8 @@
       "cards_tested": 0,
       "concepts": 1,
       "distinct_concepts": 1,
-      "papers": 290,
-      "reads": 112
+      "papers": 298,
+      "reads": 113
     },
     "meta_learning": {
       "cards_formed": 19,
@@ -91,13 +91,13 @@
       "reads": 56
     },
     "physics_complex_systems": {
-      "cards_formed": 9,
+      "cards_formed": 10,
       "cards_kept": 0,
       "cards_tested": 0,
-      "concepts": 33,
+      "concepts": 35,
       "distinct_concepts": 7,
-      "papers": 100,
-      "reads": 56
+      "papers": 106,
+      "reads": 57
     },
     "recursive_self_improvement": {
       "cards_formed": 12,
@@ -278,11 +278,11 @@
     }
   ],
   "totals": {
-    "cards_formed": 367,
+    "cards_formed": 368,
     "cards_kept": 0,
     "cards_tested": 3,
-    "concepts": 795,
-    "papers": 1582,
-    "reads": 847
+    "concepts": 799,
+    "papers": 1598,
+    "reads": 850
   }
 }
