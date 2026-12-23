@@ -66,12 +66,12 @@
       "reason": "inbox_gap"
     },
     {
-      "topic": "<https://doi.org/10.1007/s00026-025-00792-9>",
+      "topic": "`meta-learning`",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
     {
-      "topic": "`meta-learning`",
+      "topic": "agent-mediated",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2026-12-23T20:19:48Z",
-  "updated_cycle": "20261223T201640Z_6a65d8",
+  "updated_at": "2026-12-23T20:50:36Z",
+  "updated_cycle": "20261223T204616Z_44f470",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,
