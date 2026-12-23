@@ -1,8 +1,8 @@
 {
   "version": 1,
   "mile": "institution-standing-charters",
-  "updated_at": "2026-12-23T00:54:53Z",
-  "when_et": "2026-12-23 12:54 AM ET",
+  "updated_at": "2026-12-23T06:39:12Z",
+  "when_et": "2026-12-23 06:39 AM ET",
   "charters": [
     {
       "name": "Math Prize Desk",
@@ -18,8 +18,8 @@
         "easy_pad": -0.05
       },
       "autonomy_cycles": 8,
-      "cycles_pursued": 1987,
-      "cycles_remaining": 5,
+      "cycles_pursued": 1990,
+      "cycles_remaining": 2,
       "active": true,
       "status": "standing",
       "needs_human_authorize_for_accepted": true,
@@ -41,7 +41,7 @@
         "durable_accept",
         "authorize"
       ],
-      "last_cycle": "20261223T005135Z_0785d7",
+      "last_cycle": "20261223T063606Z_1e8eed",
       "renewed_at_cycle": "20261223T002450Z_ab64c0"
     },
     {
@@ -58,8 +58,8 @@
         "govern": 0.03
       },
       "autonomy_cycles": 8,
-      "cycles_pursued": 1987,
-      "cycles_remaining": 5,
+      "cycles_pursued": 1990,
+      "cycles_remaining": 2,
       "active": true,
       "status": "standing",
       "needs_human_authorize_for_accepted": true,
@@ -81,7 +81,7 @@
         "durable_accept",
         "authorize"
       ],
-      "last_cycle": "20261223T005135Z_0785d7",
+      "last_cycle": "20261223T063606Z_1e8eed",
       "renewed_at_cycle": "20261223T002450Z_ab64c0"
     },
     {
@@ -97,8 +97,8 @@
         "easy_pad": -0.08
       },
       "autonomy_cycles": 8,
-      "cycles_pursued": 1987,
-      "cycles_remaining": 5,
+      "cycles_pursued": 1990,
+      "cycles_remaining": 2,
       "active": true,
       "status": "standing",
       "needs_human_authorize_for_accepted": true,
@@ -120,7 +120,7 @@
         "durable_accept",
         "authorize"
       ],
-      "last_cycle": "20261223T005135Z_0785d7",
+      "last_cycle": "20261223T063606Z_1e8eed",
       "renewed_at_cycle": "20261223T002450Z_ab64c0"
     },
     {
@@ -135,8 +135,8 @@
         "build": 0.07
       },
       "autonomy_cycles": 8,
-      "cycles_pursued": 1987,
-      "cycles_remaining": 5,
+      "cycles_pursued": 1990,
+      "cycles_remaining": 2,
       "active": true,
       "status": "standing",
       "needs_human_authorize_for_accepted": true,
@@ -158,7 +158,7 @@
         "durable_accept",
         "authorize"
       ],
-      "last_cycle": "20261223T005135Z_0785d7",
+      "last_cycle": "20261223T063606Z_1e8eed",
       "renewed_at_cycle": "20261223T002450Z_ab64c0"
     },
     {
@@ -173,8 +173,8 @@
         "gather": 0.04
       },
       "autonomy_cycles": 8,
-      "cycles_pursued": 1987,
-      "cycles_remaining": 5,
+      "cycles_pursued": 1990,
+      "cycles_remaining": 2,
       "active": true,
       "status": "standing",
       "needs_human_authorize_for_accepted": true,
@@ -196,7 +196,7 @@
         "durable_accept",
         "authorize"
       ],
-      "last_cycle": "20261223T005135Z_0785d7",
+      "last_cycle": "20261223T063606Z_1e8eed",
       "renewed_at_cycle": "20261223T002450Z_ab64c0"
     },
     {
@@ -213,8 +213,8 @@
         "explore": 0.03
       },
       "autonomy_cycles": 8,
-      "cycles_pursued": 1987,
-      "cycles_remaining": 5,
+      "cycles_pursued": 1990,
+      "cycles_remaining": 2,
       "active": true,
       "status": "standing",
       "needs_human_authorize_for_accepted": true,
@@ -236,7 +236,7 @@
         "durable_accept",
         "authorize"
       ],
-      "last_cycle": "20261223T005135Z_0785d7",
+      "last_cycle": "20261223T063606Z_1e8eed",
       "renewed_at_cycle": "20261223T002450Z_ab64c0"
     },
     {
@@ -250,8 +250,8 @@
         "reply": 0.04
       },
       "autonomy_cycles": 8,
-      "cycles_pursued": 1987,
-      "cycles_remaining": 5,
+      "cycles_pursued": 1990,
+      "cycles_remaining": 2,
       "active": true,
       "status": "standing",
       "needs_human_authorize_for_accepted": true,
@@ -273,7 +273,7 @@
         "durable_accept",
         "authorize"
       ],
-      "last_cycle": "20261223T005135Z_0785d7",
+      "last_cycle": "20261223T063606Z_1e8eed",
       "renewed_at_cycle": "20261223T002450Z_ab64c0"
     },
     {
@@ -288,8 +288,8 @@
         "explore": 0.02
       },
       "autonomy_cycles": 8,
-      "cycles_pursued": 1987,
-      "cycles_remaining": 5,
+      "cycles_pursued": 1990,
+      "cycles_remaining": 2,
       "active": true,
       "status": "standing",
       "needs_human_authorize_for_accepted": true,
@@ -311,7 +311,7 @@
         "durable_accept",
         "authorize"
       ],
-      "last_cycle": "20261223T005135Z_0785d7",
+      "last_cycle": "20261223T063606Z_1e8eed",
       "renewed_at_cycle": "20261223T002450Z_ab64c0"
     },
     {
@@ -325,8 +325,8 @@
         "govern": 0.06
       },
       "autonomy_cycles": 8,
-      "cycles_pursued": 1987,
-      "cycles_remaining": 5,
+      "cycles_pursued": 1990,
+      "cycles_remaining": 2,
       "active": true,
       "status": "standing",
       "needs_human_authorize_for_accepted": true,
@@ -348,7 +348,7 @@
         "durable_accept",
         "authorize"
       ],
-      "last_cycle": "20261223T005135Z_0785d7",
+      "last_cycle": "20261223T063606Z_1e8eed",
       "renewed_at_cycle": "20261223T002450Z_ab64c0"
     },
     {
@@ -362,8 +362,8 @@
         "govern": 0.02
       },
       "autonomy_cycles": 8,
-      "cycles_pursued": 1987,
-      "cycles_remaining": 5,
+      "cycles_pursued": 1990,
+      "cycles_remaining": 2,
       "active": true,
       "status": "standing",
       "needs_human_authorize_for_accepted": true,
@@ -385,7 +385,7 @@
         "durable_accept",
         "authorize"
       ],
-      "last_cycle": "20261223T005135Z_0785d7",
+      "last_cycle": "20261223T063606Z_1e8eed",
       "renewed_at_cycle": "20261223T002450Z_ab64c0"
     },
     {
@@ -400,8 +400,8 @@
         "gather": 0.05
       },
       "autonomy_cycles": 8,
-      "cycles_pursued": 1987,
-      "cycles_remaining": 5,
+      "cycles_pursued": 1990,
+      "cycles_remaining": 2,
       "active": true,
       "status": "standing",
       "needs_human_authorize_for_accepted": true,
@@ -423,7 +423,7 @@
         "durable_accept",
         "authorize"
       ],
-      "last_cycle": "20261223T005135Z_0785d7",
+      "last_cycle": "20261223T063606Z_1e8eed",
       "renewed_at_cycle": "20261223T002450Z_ab64c0"
     },
     {
@@ -440,8 +440,8 @@
         "gather": 0.03
       },
       "autonomy_cycles": 8,
-      "cycles_pursued": 1987,
-      "cycles_remaining": 5,
+      "cycles_pursued": 1990,
+      "cycles_remaining": 2,
       "active": true,
       "status": "standing",
       "needs_human_authorize_for_accepted": true,
@@ -463,7 +463,7 @@
         "durable_accept",
         "authorize"
       ],
-      "last_cycle": "20261223T005135Z_0785d7",
+      "last_cycle": "20261223T063606Z_1e8eed",
       "renewed_at_cycle": "20261223T002450Z_ab64c0"
     },
     {
@@ -477,8 +477,8 @@
         "govern": 0.02
       },
       "autonomy_cycles": 8,
-      "cycles_pursued": 1987,
-      "cycles_remaining": 5,
+      "cycles_pursued": 1990,
+      "cycles_remaining": 2,
       "active": true,
       "status": "standing",
       "needs_human_authorize_for_accepted": true,
@@ -500,7 +500,7 @@
         "durable_accept",
         "authorize"
       ],
-      "last_cycle": "20261223T005135Z_0785d7",
+      "last_cycle": "20261223T063606Z_1e8eed",
       "renewed_at_cycle": "20261223T002450Z_ab64c0"
     },
     {
@@ -516,8 +516,8 @@
         "gather": 0.02
       },
       "autonomy_cycles": 8,
-      "cycles_pursued": 1987,
-      "cycles_remaining": 5,
+      "cycles_pursued": 1990,
+      "cycles_remaining": 2,
       "active": true,
       "status": "standing",
       "needs_human_authorize_for_accepted": true,
@@ -539,7 +539,7 @@
         "durable_accept",
         "authorize"
       ],
-      "last_cycle": "20261223T005135Z_0785d7",
+      "last_cycle": "20261223T063606Z_1e8eed",
       "renewed_at_cycle": "20261223T002450Z_ab64c0"
     },
     {
@@ -555,8 +555,8 @@
         "gather": 0.04
       },
       "autonomy_cycles": 8,
-      "cycles_pursued": 1987,
-      "cycles_remaining": 5,
+      "cycles_pursued": 1990,
+      "cycles_remaining": 2,
       "active": true,
       "status": "standing",
       "needs_human_authorize_for_accepted": true,
@@ -578,7 +578,7 @@
         "durable_accept",
         "authorize"
       ],
-      "last_cycle": "20261223T005135Z_0785d7",
+      "last_cycle": "20261223T063606Z_1e8eed",
       "renewed_at_cycle": "20261223T002450Z_ab64c0"
     }
   ],
@@ -595,7 +595,7 @@
   ],
   "note": "Standing remits: agenda/topic/gather autonomy for N cycles. Truth still waits for James selective authorize.",
   "count": 15,
-  "last_cycle": "20261223T005135Z_0785d7",
+  "last_cycle": "20261223T063606Z_1e8eed",
   "last_pursued": [
     "Math Prize Desk",
     "RSI Coupling Desk",
