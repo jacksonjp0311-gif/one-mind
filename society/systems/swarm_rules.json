@@ -4,6 +4,6 @@
   "n": 0,
   "note": "Active non-knob Hive rules. An empty list is a valid snapshot and must be written so the file persists.",
   "rules": [],
-  "updated_at": "2026-12-24T00:54:35Z",
+  "updated_at": "2026-12-24T01:26:28Z",
   "version": 1
 }
