@@ -1,7 +1,7 @@
 {
  "version": 1,
- "cycle_index": 847,
- "last_refill_index": 847,
+ "cycle_index": 850,
+ "last_refill_index": 850,
  "done_pages": {
   "4453a00f513ccdb5": {
    "cycle_id": "20261116T012311Z_c7865a",
@@ -2820,10 +2820,10 @@
   "A046961": "20261216T230712Z_e06fcd",
   "A352542": "20261219T000435Z_f32601"
  },
- "refills": 90,
+ "refills": 91,
  "added": 350,
  "last": {
-  "cycle_id": "20261223T204616Z_44f470",
+  "cycle_id": "20261224T005008Z_82875a",
   "open_before": 6,
   "pages_read": 0,
   "requests": 0,
