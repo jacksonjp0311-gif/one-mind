@@ -1,36 +1,6 @@
 {
  "attempts": [
   {
-   "id": "oc_A283991_0",
-   "anum": "A283991",
-   "form": "relation",
-   "depth": 500,
-   "bfile_hi": 65537,
-   "beyond": false,
-   "status": "holds_on_range",
-   "cycle_id": "20261116T063954Z_d2db8a",
-   "planned": 65537,
-   "verified_depth": 500,
-   "prior_tested_hi": 0,
-   "extended": 0,
-   "deep_terms": 0
-  },
-  {
-   "id": "oc_A097189_0",
-   "anum": "A097189",
-   "form": "relation",
-   "depth": 157,
-   "bfile_hi": 1000,
-   "beyond": false,
-   "status": "holds_on_range",
-   "cycle_id": "20261116T070332Z_d10fb3",
-   "planned": 1000,
-   "verified_depth": 157,
-   "prior_tested_hi": 0,
-   "extended": 0,
-   "deep_terms": 0
-  },
-  {
    "id": "oc_A081923_0",
    "anum": "A081923",
    "form": "relation",
@@ -6324,15 +6294,39 @@
    "fast_cfinite": true,
    "deep_terms": 20000,
    "deep_elapsed_s": 0.15
+  },
+  {
+   "id": "oc_A304034_0",
+   "anum": "A304034",
+   "form": "relation",
+   "depth": 500,
+   "bfile_hi": 10000,
+   "beyond": false,
+   "status": "holds_on_range",
+   "cycle_id": "20261225T003339Z_364323",
+   "planned": 10000,
+   "verified_depth": 500,
+   "prior_tested_hi": 0,
+   "extended": 0,
+   "deep_terms": 0
+  },
+  {
+   "id": "oc_A162972_0",
+   "anum": "A162972",
+   "form": "relation",
+   "depth": 95,
+   "bfile_hi": 200,
+   "beyond": false,
+   "status": "holds_on_range",
+   "cycle_id": "20261225T005004Z_41f648",
+   "planned": 200,
+   "verified_depth": 95,
+   "prior_tested_hi": 95,
+   "extended": 0,
+   "deep_terms": 0
   }
  ],
  "by_cycle": {
-  "20261205T010835Z_f1a009": [
-   "oc_A303539_0"
-  ],
-  "20261205T084411Z_acfab3": [
-   "oc_A379464_0"
-  ],
   "20261205T090401Z_54db27": [
    "oc_A283505_0",
    "oc_A279118_0"
@@ -6582,11 +6576,15 @@
   ],
   "20261224T204926Z_1af83a": [
    "oc_A296516_0"
+  ],
+  "20261225T003339Z_364323": [
+   "oc_A304034_0"
+  ],
+  "20261225T005004Z_41f648": [
+   "oc_A162972_0"
   ]
  },
  "last_forms": [
-  "relation",
-  "relation",
   "relation",
   "relation",
   "relation",
@@ -6604,6 +6602,8 @@
   "relation",
   "relation",
   "relation",
-  "gf"
+  "gf",
+  "relation",
+  "relation"
  ]
 }
