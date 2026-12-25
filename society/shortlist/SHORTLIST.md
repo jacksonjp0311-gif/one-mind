@@ -1,4 +1,4 @@
-# Proposal shortlist — 2026-12-25 10:23 AM ET
+# Proposal shortlist — 2026-12-25 10:52 AM ET
 
 View only: nothing here is authorized. Only James authorizes.
 
@@ -50,8 +50,8 @@ Excluded (reason: count): hearing: 2, no_oracle_pass_in_own_cycle: 31, novelty_k
 
 ## Frontier conjectures (self-chosen; report-only)
 
-Mode `shadow`. Last cycle: 13 tested, 11 survived held-out, 2 falsified, 8 machine-checked, 0 surprises; dropped 10 duplicates, 73 trivial rewrites. OEIS index: absent (OEIS unchecked). Pre-registration Brier: 0.1275.
-Totals: tested 41823, survived 23939, surprises 152, false surprises (failed later re-test) 0.
+Mode `shadow`. Last cycle: 19 tested, 12 survived held-out, 7 falsified, 10 machine-checked, 0 surprises; dropped 18 duplicates, 122 trivial rewrites. OEIS index: absent (OEIS unchecked). Pre-registration Brier: 0.1276.
+Totals: tested 41945, survived 24026, surprises 152, false surprises (failed later re-test) 0.
 Reference check (Stage 2, `shadow`): last cycle 0 explained by a reference, 0 with no reference found.
 
 | Statement | Label | Reference check | OEIS | Hunt v |
