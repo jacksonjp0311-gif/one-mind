@@ -15,7 +15,7 @@ AGI, not a novel theorem, and not a breakthrough claim.
 - Inconclusive (no signal in either window; not counted against the action): **6**
 - Proposed this snapshot: **12**
 - Waiting on a twin judgment: **0**
-- Hive decision deferred **2** times (`set_knob:direction=up:name=park_cycles:value=12`), waiting on a clean 6-cycle window (same Wilson 700‰ gate).
+- Hive decision deferred **5** times (`set_knob:direction=up:name=park_cycles:value=12`), waiting on a clean 6-cycle window (same Wilson 700‰ gate).
 - Hive shadow picks: resolved 1, correct 0, pending 199, accuracy 0‰
 
 ## Per method card
@@ -59,13 +59,13 @@ AGI, not a novel theorem, and not a breakthrough claim.
 
 ## Reading breadth (knowledge library)
 
-knowledge: 1695 papers across 14/14 fields, 845 concepts, 384 cards formed, 3 tested, 0 kept.
+knowledge: 1698 papers across 14/14 fields, 849 concepts, 386 cards formed, 3 tested, 0 kept.
 
 | Field | Papers | Concepts | Cards formed | Cards tested | Cards kept |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | automated_reasoning | 179 | 30 | 3 | 0 | 0 |
-| cognitive_science | 30 | 13 | 12 | 1 | 0 |
-| consciousness_self_models | 52 | 38 | 6 | 0 | 0 |
+| cognitive_science | 32 | 15 | 13 | 1 | 0 |
+| consciousness_self_models | 53 | 40 | 7 | 0 | 0 |
 | learning_theory | 84 | 87 | 4 | 0 | 0 |
 | mathematics | 312 | 1 | 1 | 0 | 0 |
 | meta_learning | 94 | 70 | 20 | 0 | 0 |
