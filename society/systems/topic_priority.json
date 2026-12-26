@@ -66,7 +66,7 @@
       "reason": "inbox_gap"
     },
     {
-      "topic": "<https://doi.org/10.1007/s00026-025-00792-9>",
+      "topic": "<https://doi.org/10.1007/s00009-026-03168-2>",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2026-12-26T07:22:07Z",
-  "updated_cycle": "20261226T071733Z_981866",
+  "updated_at": "2026-12-26T13:53:11Z",
+  "updated_cycle": "20261226T134948Z_a3d943",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,
