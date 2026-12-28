@@ -4,20 +4,6 @@
    "id": "oc_A227375_0",
    "anum": "A227375",
    "form": "gf",
-   "depth": 41,
-   "bfile_hi": 41,
-   "beyond": false,
-   "status": "proof_rejected",
-   "cycle_id": "20261116T081623Z_069aee",
-   "planned": 20000,
-   "verified_depth": 41,
-   "prior_tested_hi": 0,
-   "extended": 41
-  },
-  {
-   "id": "oc_A227375_0",
-   "anum": "A227375",
-   "form": "gf",
    "depth": 19999,
    "bfile_hi": 41,
    "beyond": true,
@@ -6326,14 +6312,24 @@
    "prior_tested_hi": 499,
    "extended": 0,
    "deep_terms": 0
+  },
+  {
+   "id": "oc_A257388_0",
+   "anum": "A257388",
+   "form": "relation",
+   "depth": 223,
+   "bfile_hi": 1000,
+   "beyond": false,
+   "status": "holds_on_range",
+   "cycle_id": "20261228T004812Z_72cae7",
+   "planned": 1000,
+   "verified_depth": 223,
+   "prior_tested_hi": 0,
+   "extended": 0,
+   "deep_terms": 0
   }
  ],
  "by_cycle": {
-  "20261207T034750Z_8d7f05": [
-   "oc_A325695_0",
-   "oc_A308733_0",
-   "oc_A308760_0"
-  ],
   "20261207T035241Z_d84374": [
    "oc_A308758_0",
    "oc_A325690_0"
@@ -6580,10 +6576,12 @@
   ],
   "20261227T205925Z_1ee961": [
    "oc_A285348_0"
+  ],
+  "20261228T004812Z_72cae7": [
+   "oc_A257388_0"
   ]
  },
  "last_forms": [
-  "relation",
   "gf",
   "relation",
   "relation",
@@ -6592,6 +6590,7 @@
   "relation",
   "relation",
   "gf",
+  "relation",
   "relation",
   "relation",
   "relation",
