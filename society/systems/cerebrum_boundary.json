@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-28T01:16:45Z",
+  "ts": "2026-12-28T08:02:05Z",
   "version": 1,
   "mile": "cortex-cerebrum-sidecar",
   "latest": {
@@ -20,8 +20,8 @@
     "double_gate": false,
     "can_accept_ledger": false,
     "note": "Cerebrum admits Cortex inform-only. No ledger authority. P>=0.70 human authorize remains ceiling. Not AGI.",
-    "ts": "2026-12-28T01:16:45Z",
-    "cycle_id": "20261228T011329Z_07fbc1"
+    "ts": "2026-12-28T08:02:05Z",
+    "cycle_id": "20261228T075759Z_9deea6"
   },
   "inform_only": true,
   "ledger_authority": false,
