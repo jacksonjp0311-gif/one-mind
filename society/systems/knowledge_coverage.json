@@ -42,8 +42,8 @@
       "cards_tested": 0,
       "concepts": 1,
       "distinct_concepts": 1,
-      "papers": 330,
-      "reads": 131
+      "papers": 338,
+      "reads": 132
     },
     "meta_learning": {
       "cards_formed": 22,
@@ -55,13 +55,13 @@
       "reads": 67
     },
     "multi_agent_systems": {
-      "cards_formed": 5,
+      "cards_formed": 6,
       "cards_kept": 0,
       "cards_tested": 0,
-      "concepts": 19,
+      "concepts": 21,
       "distinct_concepts": 5,
-      "papers": 52,
-      "reads": 65
+      "papers": 53,
+      "reads": 66
     },
     "neural_architecture": {
       "cards_formed": 20,
@@ -73,7 +73,7 @@
       "reads": 66
     },
     "open_endedness": {
-      "cards_formed": 176,
+      "cards_formed": 180,
       "cards_kept": 0,
       "cards_tested": 0,
       "concepts": 178,
@@ -103,10 +103,10 @@
       "cards_formed": 13,
       "cards_kept": 0,
       "cards_tested": 0,
-      "concepts": 10,
+      "concepts": 11,
       "distinct_concepts": 7,
-      "papers": 162,
-      "reads": 65
+      "papers": 170,
+      "reads": 66
     },
     "self_learning_loops": {
       "cards_formed": 24,
@@ -190,7 +190,7 @@
         "recursive_self_improvement"
       ],
       "idea": "specialist_routing",
-      "n_papers": 107
+      "n_papers": 108
     },
     {
       "description": "A challenger role that generates harder variants of solved targets for the solver desks (self-play curriculum).",
@@ -249,7 +249,7 @@
         "swarm_collective_intelligence"
       ],
       "idea": "swarm_topology",
-      "n_papers": 51
+      "n_papers": 52
     },
     {
       "description": "A meta-level desk that learns which kinds of self-heal trials tend to win and orders trials accordingly.",
@@ -279,11 +279,11 @@
     }
   ],
   "totals": {
-    "cards_formed": 405,
+    "cards_formed": 410,
     "cards_kept": 0,
     "cards_tested": 3,
-    "concepts": 898,
-    "papers": 1798,
-    "reads": 988
+    "concepts": 901,
+    "papers": 1815,
+    "reads": 991
   }
 }
