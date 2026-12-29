@@ -10,12 +10,12 @@ AGI, not a novel theorem, and not a breakthrough claim.
 
 - Method cards tried: **3**
 - Kept: **14**
-- Reverted (including twin-not-better): **29**
+- Reverted (including twin-not-better): **30**
 - Voided (environment changed mid-trial): **19**
 - Inconclusive (no signal in either window; not counted against the action): **6**
 - Proposed this snapshot: **12**
 - Waiting on a twin judgment: **0**
-- Hive decision deferred **5** times (`set_knob:direction=up:name=park_cycles:value=12`), waiting on a clean 6-cycle window (same Wilson 700‰ gate).
+- Hive decision deferred **2** times (`set_knob:direction=up:name=park_cycles:value=12`), waiting on a clean 6-cycle window (same Wilson 700‰ gate).
 - Hive shadow picks: resolved 1, correct 0, pending 199, accuracy 0‰
 
 ## Per method card
@@ -32,7 +32,7 @@ AGI, not a novel theorem, and not a breakthrough claim.
 | --- | ---: | ---: | ---: | ---: |
 | `set_knob:deep_digits` | 6 | 5 | 0 | 833‰ |
 | `set_knob:deep_seconds` | 2 | 0 | 1 | 0‰ |
-| `set_knob:evaluation_window` | 4 | 0 | 4 | 0‰ |
+| `set_knob:evaluation_window` | 5 | 0 | 5 | 0‰ |
 | `set_knob:fast_term_cap` | 7 | 4 | 0 | 571‰ |
 | `set_knob:gf_term_cap` | 7 | 3 | 1 | 428‰ |
 | `set_knob:park_cycles` | 22 | 2 | 14 | 90‰ |
@@ -44,7 +44,6 @@ AGI, not a novel theorem, and not a breakthrough claim.
 
 ## Recent outcomes
 
-- `reverted` · card `—` · family `set_knob:evaluation_window` · cycle `20261205T181407Z_518fdb` (baseline 4.0, trial 1.0)
 - `reverted` · card `—` · family `set_knob:step_size` · cycle `20261207T144534Z_716447` (baseline 4.0, trial 4.0)
 - `reverted` · card `—` · family `set_knob:park_cycles` · cycle `20261208T040702Z_563a5f` (baseline 3.0, trial 0.0)
 - `reverted` · card `mc_ce948e178945` · family `set_knob:perturb_max_cycles` · cycle `20261209T013039Z_099339` (baseline 1.0, trial 0.0)
@@ -56,24 +55,25 @@ AGI, not a novel theorem, and not a breakthrough claim.
 - `reverted` · card `—` · family `set_knob:park_cycles` · cycle `20261219T201130Z_1cb5f8` (baseline 1.0, trial 0.0)
 - `reverted` · card `—` · family `set_knob:evaluation_window` · cycle `20261223T201640Z_6a65d8` (baseline 1.0, trial 0.0)
 - `reverted` · card `—` · family `set_knob:step_size` · cycle `20261225T010121Z_09457f` (baseline 1.0, trial 0.0)
+- `reverted` · card `—` · family `set_knob:evaluation_window` · cycle `20261229T102844Z_64f844` (baseline 1.0, trial 0.0)
 
 ## Reading breadth (knowledge library)
 
-knowledge: 1757 papers across 14/14 fields, 878 concepts, 398 cards formed, 3 tested, 0 kept.
+knowledge: 1776 papers across 14/14 fields, 885 concepts, 399 cards formed, 3 tested, 0 kept.
 
 | Field | Papers | Concepts | Cards formed | Cards tested | Cards kept |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | automated_reasoning | 187 | 30 | 3 | 0 | 0 |
 | cognitive_science | 33 | 15 | 13 | 1 | 0 |
 | consciousness_self_models | 55 | 40 | 7 | 0 | 0 |
-| learning_theory | 86 | 89 | 4 | 0 | 0 |
-| mathematics | 322 | 1 | 1 | 0 | 0 |
+| learning_theory | 90 | 94 | 4 | 0 | 0 |
+| mathematics | 330 | 1 | 1 | 0 | 0 |
 | meta_learning | 98 | 73 | 22 | 0 | 0 |
 | multi_agent_systems | 52 | 19 | 5 | 0 | 0 |
 | neural_architecture | 182 | 128 | 20 | 0 | 0 |
 | open_endedness | 171 | 172 | 174 | 0 | 0 |
 | optimization_search | 154 | 167 | 70 | 0 | 0 |
-| physics_complex_systems | 111 | 36 | 10 | 0 | 0 |
+| physics_complex_systems | 118 | 38 | 11 | 0 | 0 |
 | recursive_self_improvement | 162 | 10 | 13 | 0 | 0 |
 | self_learning_loops | 104 | 62 | 24 | 2 | 0 |
 | swarm_collective_intelligence | 40 | 36 | 32 | 0 | 0 |
