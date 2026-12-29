@@ -1383,11 +1383,14 @@
     "20261229T100424Z_6b45d4",
     "20261229T101401Z_3cd4b0",
     "20261229T102255Z_ceeab1",
-    "20261229T102844Z_64f844"
+    "20261229T102844Z_64f844",
+    "20261229T174135Z_bc6d34",
+    "20261229T174757Z_eedbca",
+    "20261229T175422Z_eec73a"
   ],
   "proposal_parks": {
     "254f76bd3854": {
-      "title": "Chain+seek `lemma_hard_combinatorics` from invariant priors",
+      "title": "blocked repeat: Chain+seek `lemma_hard_combinatorics` from invariant priors",
       "action": "seek_enable:lemma_hard_combinatorics",
       "blocks": [
         "20261225T074424Z_7f3e54",
@@ -1397,40 +1400,28 @@
         "20261225T074424Z_7f3e54",
         "20261225T073426Z_b4ccfe",
         "20261225T074424Z_7f3e54",
+        "20261229T102844Z_64f844",
         "20261225T073426Z_b4ccfe",
         "20261225T074424Z_7f3e54",
+        "20261229T102844Z_64f844",
+        "20261229T174135Z_bc6d34",
         "20261225T073426Z_b4ccfe",
         "20261225T074424Z_7f3e54",
+        "20261229T102844Z_64f844",
+        "20261229T174135Z_bc6d34",
         "20261225T073426Z_b4ccfe",
         "20261225T074424Z_7f3e54",
-        "20261225T073426Z_b4ccfe",
-        "20261225T074424Z_7f3e54",
-        "20261225T073426Z_b4ccfe",
-        "20261225T074424Z_7f3e54",
-        "20261225T073426Z_b4ccfe",
-        "20261225T074424Z_7f3e54",
-        "20261229T102844Z_64f844"
+        "20261229T102844Z_64f844",
+        "20261229T174135Z_bc6d34"
       ],
-      "consecutive": 1,
-      "parked_until": 1381,
+      "consecutive": 2,
+      "parked_until": 1480,
       "duration": 96,
-      "parked_from": 1285,
-      "parked_at_cycle": "20261225T074424Z_7f3e54"
+      "parked_from": 1384,
+      "parked_at_cycle": "20261229T174135Z_bc6d34"
     }
   },
   "pass_history": [
-    {
-      "cycle_id": "20261226T010425Z_59ddef",
-      "pass_total": 590
-    },
-    {
-      "cycle_id": "20261226T011038Z_b7752b",
-      "pass_total": 590
-    },
-    {
-      "cycle_id": "20261226T062736Z_a47c4e",
-      "pass_total": 590
-    },
     {
       "cycle_id": "20261226T063602Z_2bb515",
       "pass_total": 590
@@ -1737,23 +1728,23 @@
     },
     {
       "cycle_id": "20261229T102844Z_64f844",
+      "pass_total": 590
+    },
+    {
+      "cycle_id": "20261229T174135Z_bc6d34",
+      "pass_total": 590
+    },
+    {
+      "cycle_id": "20261229T174757Z_eedbca",
+      "pass_total": 590
+    },
+    {
+      "cycle_id": "20261229T175422Z_eec73a",
       "pass_total": 590
     }
   ],
   "kill_history": [
     {
-      "cycle_id": "20261226T010425Z_59ddef",
-      "kills": []
-    },
-    {
-      "cycle_id": "20261226T011038Z_b7752b",
-      "kills": []
-    },
-    {
-      "cycle_id": "20261226T062736Z_a47c4e",
-      "kills": []
-    },
-    {
       "cycle_id": "20261226T063602Z_2bb515",
       "kills": []
     },
@@ -2059,65 +2050,23 @@
     },
     {
       "cycle_id": "20261229T102844Z_64f844",
+      "kills": []
+    },
+    {
+      "cycle_id": "20261229T174135Z_bc6d34",
+      "kills": []
+    },
+    {
+      "cycle_id": "20261229T174757Z_eedbca",
+      "kills": []
+    },
+    {
+      "cycle_id": "20261229T175422Z_eec73a",
       "kills": []
     }
   ],
   "turns": [
     {
-      "cycle_id": "20261223T203757Z_4ba186",
-      "kind": "proposal",
-      "name": "254f76bd3854",
-      "outcome": "block"
-    },
-    {
-      "cycle_id": "20261223T203757Z_4ba186",
-      "kind": "desk",
-      "name": "catalog_exhausted",
-      "outcome": "skip"
-    },
-    {
-      "cycle_id": "20261223T203757Z_4ba186",
-      "kind": "claim_theme",
-      "name": "vandermonde",
-      "outcome": "skip"
-    },
-    {
-      "cycle_id": "20261223T204616Z_44f470",
-      "kind": "proposal",
-      "name": "254f76bd3854",
-      "outcome": "block"
-    },
-    {
-      "cycle_id": "20261223T204616Z_44f470",
-      "kind": "desk",
-      "name": "catalog_exhausted",
-      "outcome": "skip"
-    },
-    {
-      "cycle_id": "20261223T204616Z_44f470",
-      "kind": "claim_theme",
-      "name": "vandermonde",
-      "outcome": "skip"
-    },
-    {
-      "cycle_id": "20261224T003817Z_e658a4",
-      "kind": "proposal",
-      "name": "254f76bd3854",
-      "outcome": "block"
-    },
-    {
-      "cycle_id": "20261224T003817Z_e658a4",
-      "kind": "desk",
-      "name": "catalog_exhausted",
-      "outcome": "skip"
-    },
-    {
-      "cycle_id": "20261224T003817Z_e658a4",
-      "kind": "claim_theme",
-      "name": "vandermonde",
-      "outcome": "skip"
-    },
-    {
       "cycle_id": "20261224T004415Z_ca2379",
       "kind": "proposal",
       "name": "254f76bd3854",
@@ -4459,6 +4408,60 @@
     },
     {
       "cycle_id": "20261229T102844Z_64f844",
+      "kind": "claim_theme",
+      "name": "vandermonde",
+      "outcome": "skip"
+    },
+    {
+      "cycle_id": "20261229T174135Z_bc6d34",
+      "kind": "proposal",
+      "name": "254f76bd3854",
+      "outcome": "block"
+    },
+    {
+      "cycle_id": "20261229T174135Z_bc6d34",
+      "kind": "desk",
+      "name": "catalog_exhausted",
+      "outcome": "skip"
+    },
+    {
+      "cycle_id": "20261229T174135Z_bc6d34",
+      "kind": "claim_theme",
+      "name": "vandermonde",
+      "outcome": "skip"
+    },
+    {
+      "cycle_id": "20261229T174757Z_eedbca",
+      "kind": "proposal",
+      "name": "254f76bd3854",
+      "outcome": "block"
+    },
+    {
+      "cycle_id": "20261229T174757Z_eedbca",
+      "kind": "desk",
+      "name": "catalog_exhausted",
+      "outcome": "skip"
+    },
+    {
+      "cycle_id": "20261229T174757Z_eedbca",
+      "kind": "claim_theme",
+      "name": "vandermonde",
+      "outcome": "skip"
+    },
+    {
+      "cycle_id": "20261229T175422Z_eec73a",
+      "kind": "proposal",
+      "name": "254f76bd3854",
+      "outcome": "block"
+    },
+    {
+      "cycle_id": "20261229T175422Z_eec73a",
+      "kind": "desk",
+      "name": "catalog_exhausted",
+      "outcome": "skip"
+    },
+    {
+      "cycle_id": "20261229T175422Z_eec73a",
       "kind": "claim_theme",
       "name": "vandermonde",
       "outcome": "skip"
@@ -5312,7 +5315,7 @@
       ]
     }
   ],
-  "stall_cycles": 6,
+  "stall_cycles": 9,
   "perturb": {
     "active": false,
     "entered_at": "20261229T101401Z_3cd4b0",
