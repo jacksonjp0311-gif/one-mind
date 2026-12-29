@@ -64,13 +64,13 @@
       "reads": 66
     },
     "neural_architecture": {
-      "cards_formed": 20,
+      "cards_formed": 22,
       "cards_kept": 0,
       "cards_tested": 0,
-      "concepts": 128,
+      "concepts": 135,
       "distinct_concepts": 12,
-      "papers": 182,
-      "reads": 66
+      "papers": 190,
+      "reads": 67
     },
     "open_endedness": {
       "cards_formed": 180,
@@ -109,22 +109,22 @@
       "reads": 66
     },
     "self_learning_loops": {
-      "cards_formed": 24,
+      "cards_formed": 26,
       "cards_kept": 0,
       "cards_tested": 2,
-      "concepts": 62,
+      "concepts": 64,
       "distinct_concepts": 9,
-      "papers": 104,
-      "reads": 66
+      "papers": 110,
+      "reads": 67
     },
     "swarm_collective_intelligence": {
-      "cards_formed": 32,
+      "cards_formed": 33,
       "cards_kept": 0,
       "cards_tested": 0,
-      "concepts": 36,
+      "concepts": 37,
       "distinct_concepts": 5,
-      "papers": 40,
-      "reads": 66
+      "papers": 42,
+      "reads": 67
     }
   },
   "fields_with_papers": 14,
@@ -190,7 +190,7 @@
         "recursive_self_improvement"
       ],
       "idea": "specialist_routing",
-      "n_papers": 108
+      "n_papers": 112
     },
     {
       "description": "A challenger role that generates harder variants of solved targets for the solver desks (self-play curriculum).",
@@ -216,7 +216,7 @@
         "self_learning_loops"
       ],
       "idea": "self_play_challenger",
-      "n_papers": 54
+      "n_papers": 56
     },
     {
       "description": "Several improver agents propose over one shared candidate pool and a vote picks one (swarm/consensus topology).",
@@ -249,7 +249,7 @@
         "swarm_collective_intelligence"
       ],
       "idea": "swarm_topology",
-      "n_papers": 52
+      "n_papers": 55
     },
     {
       "description": "A meta-level desk that learns which kinds of self-heal trials tend to win and orders trials accordingly.",
@@ -279,11 +279,11 @@
     }
   ],
   "totals": {
-    "cards_formed": 410,
+    "cards_formed": 415,
     "cards_kept": 0,
     "cards_tested": 3,
-    "concepts": 901,
-    "papers": 1815,
-    "reads": 991
+    "concepts": 911,
+    "papers": 1831,
+    "reads": 994
   }
 }

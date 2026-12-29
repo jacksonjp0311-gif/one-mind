@@ -1,14 +1,14 @@
 {
-  "ts": "2026-12-29T18:30:44Z",
+  "ts": "2026-12-29T23:21:11Z",
   "version": 1,
   "mile": "cortex-cerebrum-sidecar",
   "latest": {
     "source": "cerebrum_boundary",
     "sidecar": "cortex",
     "kind": "memory_drift",
-    "drift": 0.073671,
+    "drift": 0.073683,
     "memory_reuse": 0.75,
-    "stability_hint": 0.926329,
+    "stability_hint": 0.926317,
     "oracle_mix_delta": 0.0,
     "actuation_mix_delta": 0.0,
     "suggest_throttle_factor": 1.0,
@@ -20,8 +20,8 @@
     "double_gate": false,
     "can_accept_ledger": false,
     "note": "Cerebrum admits Cortex inform-only. No ledger authority. P>=0.70 human authorize remains ceiling. Not AGI.",
-    "ts": "2026-12-29T18:30:44Z",
-    "cycle_id": "20261229T182607Z_80684f"
+    "ts": "2026-12-29T23:21:11Z",
+    "cycle_id": "20261229T231708Z_722340"
   },
   "inform_only": true,
   "ledger_authority": false,
