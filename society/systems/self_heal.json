@@ -30,129 +30,6 @@
   "trial": null,
   "metrics": [
     {
-      "cycle_id": "20261228T003308Z_553163",
-      "new_oracle_targets": 0,
-      "new_depth": 0,
-      "oracle_passes": 590,
-      "oracle_pass_delta": 0,
-      "score": 0.0,
-      "ts": "2026-12-28T00:39:42Z",
-      "env_fingerprint": "551e326bdfe27794f4d629b558ffe66bf4cc5b3ab3109bc9634a3f0cdb76498b",
-      "environment": {
-        "code": "c0ef04533b397044de2adf261e2e4aa0e86b9aa6bba158f5ecb14874afdef555",
-        "tree": "c6fea4d21fb4462b4ec14e6ad4a3369f064a336105c4b1ef833312a055edf5b4",
-        "knobs": {
-          "park_cycles": 10,
-          "block_streak_to_park": 2,
-          "stall_cycles": 6,
-          "stall_dead_end_cycles": 3,
-          "perturb_max_cycles": 9,
-          "perturb_epsilon": 0.3,
-          "perturb_wide_epsilon": 0.5,
-          "perturb_min_targets": 2,
-          "perturb_cooldown_cycles": 6,
-          "perturb_zero_pick_cycles": 1,
-          "unused_menu_cycles": 20,
-          "family_rotation_penalty": 0.85,
-          "quarantine_cycles": 6,
-          "quarantine_fail_threshold": 2,
-          "step_size": 0.15,
-          "evaluation_window": 6,
-          "gf_term_cap": 3149,
-          "deep_term_cap": 20000,
-          "fast_term_cap": 20000,
-          "deep_digits": 12000,
-          "deep_seconds": 16.0,
-          "desk_budget": 2,
-          "curriculum_pace": 0.5,
-          "retry_policy_cycles": 3,
-          "routing_explore_weight": 0.3
-        }
-      }
-    },
-    {
-      "cycle_id": "20261228T004034Z_2e533f",
-      "new_oracle_targets": 0,
-      "new_depth": 0,
-      "oracle_passes": 590,
-      "oracle_pass_delta": 0,
-      "score": 0.0,
-      "ts": "2026-12-28T00:47:06Z",
-      "env_fingerprint": "551e326bdfe27794f4d629b558ffe66bf4cc5b3ab3109bc9634a3f0cdb76498b",
-      "environment": {
-        "code": "c0ef04533b397044de2adf261e2e4aa0e86b9aa6bba158f5ecb14874afdef555",
-        "tree": "c6fea4d21fb4462b4ec14e6ad4a3369f064a336105c4b1ef833312a055edf5b4",
-        "knobs": {
-          "park_cycles": 10,
-          "block_streak_to_park": 2,
-          "stall_cycles": 6,
-          "stall_dead_end_cycles": 3,
-          "perturb_max_cycles": 9,
-          "perturb_epsilon": 0.3,
-          "perturb_wide_epsilon": 0.5,
-          "perturb_min_targets": 2,
-          "perturb_cooldown_cycles": 6,
-          "perturb_zero_pick_cycles": 1,
-          "unused_menu_cycles": 20,
-          "family_rotation_penalty": 0.85,
-          "quarantine_cycles": 6,
-          "quarantine_fail_threshold": 2,
-          "step_size": 0.15,
-          "evaluation_window": 6,
-          "gf_term_cap": 3149,
-          "deep_term_cap": 20000,
-          "fast_term_cap": 20000,
-          "deep_digits": 12000,
-          "deep_seconds": 16.0,
-          "desk_budget": 2,
-          "curriculum_pace": 0.5,
-          "retry_policy_cycles": 3,
-          "routing_explore_weight": 0.3
-        }
-      }
-    },
-    {
-      "cycle_id": "20261228T004812Z_72cae7",
-      "new_oracle_targets": 0,
-      "new_depth": 0,
-      "oracle_passes": 590,
-      "oracle_pass_delta": 0,
-      "score": 0.0,
-      "ts": "2026-12-28T00:54:45Z",
-      "env_fingerprint": "551e326bdfe27794f4d629b558ffe66bf4cc5b3ab3109bc9634a3f0cdb76498b",
-      "environment": {
-        "code": "c0ef04533b397044de2adf261e2e4aa0e86b9aa6bba158f5ecb14874afdef555",
-        "tree": "c6fea4d21fb4462b4ec14e6ad4a3369f064a336105c4b1ef833312a055edf5b4",
-        "knobs": {
-          "park_cycles": 10,
-          "block_streak_to_park": 2,
-          "stall_cycles": 6,
-          "stall_dead_end_cycles": 3,
-          "perturb_max_cycles": 9,
-          "perturb_epsilon": 0.3,
-          "perturb_wide_epsilon": 0.5,
-          "perturb_min_targets": 2,
-          "perturb_cooldown_cycles": 6,
-          "perturb_zero_pick_cycles": 1,
-          "unused_menu_cycles": 20,
-          "family_rotation_penalty": 0.85,
-          "quarantine_cycles": 6,
-          "quarantine_fail_threshold": 2,
-          "step_size": 0.15,
-          "evaluation_window": 6,
-          "gf_term_cap": 3149,
-          "deep_term_cap": 20000,
-          "fast_term_cap": 20000,
-          "deep_digits": 12000,
-          "deep_seconds": 16.0,
-          "desk_budget": 2,
-          "curriculum_pace": 0.5,
-          "retry_policy_cycles": 3,
-          "routing_explore_weight": 0.3
-        }
-      }
-    },
-    {
       "cycle_id": "20261228T005848Z_422a41",
       "new_oracle_targets": 0,
       "new_depth": 0,
@@ -1964,6 +1841,129 @@
       "oracle_pass_delta": 0,
       "score": 0.0,
       "ts": "2026-12-30T04:22:34Z",
+      "env_fingerprint": "551e326bdfe27794f4d629b558ffe66bf4cc5b3ab3109bc9634a3f0cdb76498b",
+      "environment": {
+        "code": "c0ef04533b397044de2adf261e2e4aa0e86b9aa6bba158f5ecb14874afdef555",
+        "tree": "c6fea4d21fb4462b4ec14e6ad4a3369f064a336105c4b1ef833312a055edf5b4",
+        "knobs": {
+          "park_cycles": 10,
+          "block_streak_to_park": 2,
+          "stall_cycles": 6,
+          "stall_dead_end_cycles": 3,
+          "perturb_max_cycles": 9,
+          "perturb_epsilon": 0.3,
+          "perturb_wide_epsilon": 0.5,
+          "perturb_min_targets": 2,
+          "perturb_cooldown_cycles": 6,
+          "perturb_zero_pick_cycles": 1,
+          "unused_menu_cycles": 20,
+          "family_rotation_penalty": 0.85,
+          "quarantine_cycles": 6,
+          "quarantine_fail_threshold": 2,
+          "step_size": 0.15,
+          "evaluation_window": 6,
+          "gf_term_cap": 3149,
+          "deep_term_cap": 20000,
+          "fast_term_cap": 20000,
+          "deep_digits": 12000,
+          "deep_seconds": 16.0,
+          "desk_budget": 2,
+          "curriculum_pace": 0.5,
+          "retry_policy_cycles": 3,
+          "routing_explore_weight": 0.3
+        }
+      }
+    },
+    {
+      "cycle_id": "20261230T110512Z_cea556",
+      "new_oracle_targets": 0,
+      "new_depth": 0,
+      "oracle_passes": 590,
+      "oracle_pass_delta": 0,
+      "score": 0.0,
+      "ts": "2026-12-30T11:12:01Z",
+      "env_fingerprint": "551e326bdfe27794f4d629b558ffe66bf4cc5b3ab3109bc9634a3f0cdb76498b",
+      "environment": {
+        "code": "c0ef04533b397044de2adf261e2e4aa0e86b9aa6bba158f5ecb14874afdef555",
+        "tree": "c6fea4d21fb4462b4ec14e6ad4a3369f064a336105c4b1ef833312a055edf5b4",
+        "knobs": {
+          "park_cycles": 10,
+          "block_streak_to_park": 2,
+          "stall_cycles": 6,
+          "stall_dead_end_cycles": 3,
+          "perturb_max_cycles": 9,
+          "perturb_epsilon": 0.3,
+          "perturb_wide_epsilon": 0.5,
+          "perturb_min_targets": 2,
+          "perturb_cooldown_cycles": 6,
+          "perturb_zero_pick_cycles": 1,
+          "unused_menu_cycles": 20,
+          "family_rotation_penalty": 0.85,
+          "quarantine_cycles": 6,
+          "quarantine_fail_threshold": 2,
+          "step_size": 0.15,
+          "evaluation_window": 6,
+          "gf_term_cap": 3149,
+          "deep_term_cap": 20000,
+          "fast_term_cap": 20000,
+          "deep_digits": 12000,
+          "deep_seconds": 16.0,
+          "desk_budget": 2,
+          "curriculum_pace": 0.5,
+          "retry_policy_cycles": 3,
+          "routing_explore_weight": 0.3
+        }
+      }
+    },
+    {
+      "cycle_id": "20261230T111254Z_610213",
+      "new_oracle_targets": 0,
+      "new_depth": 0,
+      "oracle_passes": 590,
+      "oracle_pass_delta": 0,
+      "score": 0.0,
+      "ts": "2026-12-30T11:19:43Z",
+      "env_fingerprint": "551e326bdfe27794f4d629b558ffe66bf4cc5b3ab3109bc9634a3f0cdb76498b",
+      "environment": {
+        "code": "c0ef04533b397044de2adf261e2e4aa0e86b9aa6bba158f5ecb14874afdef555",
+        "tree": "c6fea4d21fb4462b4ec14e6ad4a3369f064a336105c4b1ef833312a055edf5b4",
+        "knobs": {
+          "park_cycles": 10,
+          "block_streak_to_park": 2,
+          "stall_cycles": 6,
+          "stall_dead_end_cycles": 3,
+          "perturb_max_cycles": 9,
+          "perturb_epsilon": 0.3,
+          "perturb_wide_epsilon": 0.5,
+          "perturb_min_targets": 2,
+          "perturb_cooldown_cycles": 6,
+          "perturb_zero_pick_cycles": 1,
+          "unused_menu_cycles": 20,
+          "family_rotation_penalty": 0.85,
+          "quarantine_cycles": 6,
+          "quarantine_fail_threshold": 2,
+          "step_size": 0.15,
+          "evaluation_window": 6,
+          "gf_term_cap": 3149,
+          "deep_term_cap": 20000,
+          "fast_term_cap": 20000,
+          "deep_digits": 12000,
+          "deep_seconds": 16.0,
+          "desk_budget": 2,
+          "curriculum_pace": 0.5,
+          "retry_policy_cycles": 3,
+          "routing_explore_weight": 0.3
+        }
+      }
+    },
+    {
+      "cycle_id": "20261230T112037Z_897cd1",
+      "new_oracle_targets": 0,
+      "new_depth": 0,
+      "oracle_passes": 590,
+      "oracle_pass_delta": 0,
+      "score": 0.0,
+      "ts": "2026-12-30T11:27:26Z",
       "env_fingerprint": "551e326bdfe27794f4d629b558ffe66bf4cc5b3ab3109bc9634a3f0cdb76498b",
       "environment": {
         "code": "c0ef04533b397044de2adf261e2e4aa0e86b9aa6bba158f5ecb14874afdef555",
@@ -25914,11 +25914,8 @@
   "adopted_count": 14,
   "reverted_count": 30,
   "inconclusive_count": 6,
-  "cycle_index": 1259,
+  "cycle_index": 1262,
   "cycles": [
-    "20261226T191347Z_c96448",
-    "20261226T192030Z_c44414",
-    "20261226T223730Z_04440a",
     "20261226T224512Z_2a0c5f",
     "20261226T225254Z_fd61f3",
     "20261226T230353Z_982dc9",
@@ -25995,7 +25992,10 @@
     "20261230T034226Z_a92cae",
     "20261230T035322Z_02690d",
     "20261230T040606Z_262e82",
-    "20261230T041447Z_bfcf8b"
+    "20261230T041447Z_bfcf8b",
+    "20261230T110512Z_cea556",
+    "20261230T111254Z_610213",
+    "20261230T112037Z_897cd1"
   ],
   "last_self_change": {
     "event": "revert",
@@ -26396,8 +26396,8 @@
   "trial_skip": {
     "reason": "no_signal_baseline",
     "first_cycle": "20261229T174135Z_bc6d34",
-    "last_cycle": "20261230T041447Z_bfcf8b",
-    "count": 18,
+    "last_cycle": "20261230T112037Z_897cd1",
+    "count": 21,
     "findings": [
       "dead_end_streak",
       "flat_passes",
@@ -26451,7 +26451,7 @@
       "authored": 0
     },
     "retirement_audit": {
-      "cycle_id": "20261230T041447Z_bfcf8b",
+      "cycle_id": "20261230T112037Z_897cd1",
       "n_authored": 103,
       "would_free": 0,
       "by_category": {},
@@ -26465,7 +26465,7 @@
       "mode": "live"
     }
   },
-  "cycles_dropped": 1180,
+  "cycles_dropped": 1183,
   "retired_cap_knobs": {
     "fast_term_cap": {
       "value": 20000,
@@ -26505,9 +26505,9 @@
     }
   },
   "zero_prediction_skips": {
-    "count": 18,
+    "count": 21,
     "first_cycle": "20261229T174135Z_bc6d34",
-    "last_cycle": "20261230T041447Z_bfcf8b"
+    "last_cycle": "20261230T112037Z_897cd1"
   },
   "co_binding_caps": {
     "cycle_id": "20261120T080848Z_9b16ea",
@@ -26548,5 +26548,5 @@
     []
   ],
   "build_turn": null,
-  "last_propose_cycle": "20261230T041447Z_bfcf8b"
+  "last_propose_cycle": "20261230T112037Z_897cd1"
 }
