@@ -34,7 +34,7 @@
       "concepts": 95,
       "distinct_concepts": 7,
       "papers": 91,
-      "reads": 68
+      "reads": 69
     },
     "mathematics": {
       "cards_formed": 1,
@@ -42,8 +42,8 @@
       "cards_tested": 0,
       "concepts": 1,
       "distinct_concepts": 1,
-      "papers": 362,
-      "reads": 136
+      "papers": 370,
+      "reads": 137
     },
     "meta_learning": {
       "cards_formed": 22,
@@ -91,13 +91,13 @@
       "reads": 68
     },
     "physics_complex_systems": {
-      "cards_formed": 11,
+      "cards_formed": 12,
       "cards_kept": 0,
       "cards_tested": 0,
-      "concepts": 38,
+      "concepts": 40,
       "distinct_concepts": 7,
-      "papers": 118,
-      "reads": 68
+      "papers": 123,
+      "reads": 69
     },
     "recursive_self_improvement": {
       "cards_formed": 13,
@@ -249,7 +249,7 @@
         "swarm_collective_intelligence"
       ],
       "idea": "swarm_topology",
-      "n_papers": 56
+      "n_papers": 57
     },
     {
       "description": "A meta-level desk that learns which kinds of self-heal trials tend to win and orders trials accordingly.",
@@ -279,11 +279,11 @@
     }
   ],
   "totals": {
-    "cards_formed": 427,
+    "cards_formed": 428,
     "cards_kept": 0,
     "cards_tested": 3,
-    "concepts": 937,
-    "papers": 1904,
-    "reads": 1027
+    "concepts": 939,
+    "papers": 1917,
+    "reads": 1030
   }
 }
