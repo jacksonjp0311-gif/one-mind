@@ -64,13 +64,13 @@
       "reads": 68
     },
     "neural_architecture": {
-      "cards_formed": 23,
+      "cards_formed": 24,
       "cards_kept": 0,
       "cards_tested": 0,
-      "concepts": 135,
+      "concepts": 140,
       "distinct_concepts": 12,
-      "papers": 190,
-      "reads": 68
+      "papers": 198,
+      "reads": 69
     },
     "open_endedness": {
       "cards_formed": 186,
@@ -109,13 +109,13 @@
       "reads": 68
     },
     "self_learning_loops": {
-      "cards_formed": 26,
+      "cards_formed": 27,
       "cards_kept": 0,
       "cards_tested": 2,
-      "concepts": 64,
+      "concepts": 66,
       "distinct_concepts": 9,
-      "papers": 112,
-      "reads": 68
+      "papers": 116,
+      "reads": 69
     },
     "swarm_collective_intelligence": {
       "cards_formed": 33,
@@ -124,7 +124,7 @@
       "concepts": 37,
       "distinct_concepts": 5,
       "papers": 42,
-      "reads": 68
+      "reads": 69
     }
   },
   "fields_with_papers": 14,
@@ -190,7 +190,7 @@
         "recursive_self_improvement"
       ],
       "idea": "specialist_routing",
-      "n_papers": 113
+      "n_papers": 117
     },
     {
       "description": "A challenger role that generates harder variants of solved targets for the solver desks (self-play curriculum).",
@@ -216,7 +216,7 @@
         "self_learning_loops"
       ],
       "idea": "self_play_challenger",
-      "n_papers": 56
+      "n_papers": 58
     },
     {
       "description": "Several improver agents propose over one shared candidate pool and a vote picks one (swarm/consensus topology).",
@@ -249,7 +249,7 @@
         "swarm_collective_intelligence"
       ],
       "idea": "swarm_topology",
-      "n_papers": 55
+      "n_papers": 56
     },
     {
       "description": "A meta-level desk that learns which kinds of self-heal trials tend to win and orders trials accordingly.",
@@ -279,11 +279,11 @@
     }
   ],
   "totals": {
-    "cards_formed": 425,
+    "cards_formed": 427,
     "cards_kept": 0,
     "cards_tested": 3,
-    "concepts": 927,
-    "papers": 1888,
-    "reads": 1021
+    "concepts": 934,
+    "papers": 1900,
+    "reads": 1024
   }
 }
