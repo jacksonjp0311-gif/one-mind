@@ -4,10 +4,10 @@
       "cards_formed": 3,
       "cards_kept": 0,
       "cards_tested": 0,
-      "concepts": 30,
+      "concepts": 31,
       "distinct_concepts": 5,
-      "papers": 195,
-      "reads": 67
+      "papers": 203,
+      "reads": 68
     },
     "cognitive_science": {
       "cards_formed": 13,
@@ -73,22 +73,22 @@
       "reads": 68
     },
     "open_endedness": {
-      "cards_formed": 180,
+      "cards_formed": 184,
       "cards_kept": 0,
       "cards_tested": 0,
-      "concepts": 178,
+      "concepts": 184,
       "distinct_concepts": 5,
-      "papers": 178,
-      "reads": 67
+      "papers": 184,
+      "reads": 68
     },
     "optimization_search": {
       "cards_formed": 77,
       "cards_kept": 0,
       "cards_tested": 0,
-      "concepts": 181,
+      "concepts": 182,
       "distinct_concepts": 9,
-      "papers": 166,
-      "reads": 67
+      "papers": 167,
+      "reads": 68
     },
     "physics_complex_systems": {
       "cards_formed": 11,
@@ -160,7 +160,7 @@
         "swarm_collective_intelligence"
       ],
       "idea": "novelty_archive",
-      "n_papers": 181
+      "n_papers": 187
     },
     {
       "description": "A gating step that sends each target to a specialist desk (mixture-of-experts style routing).",
@@ -190,7 +190,7 @@
         "recursive_self_improvement"
       ],
       "idea": "specialist_routing",
-      "n_papers": 112
+      "n_papers": 113
     },
     {
       "description": "A challenger role that generates harder variants of solved targets for the solver desks (self-play curriculum).",
@@ -279,11 +279,11 @@
     }
   ],
   "totals": {
-    "cards_formed": 419,
+    "cards_formed": 423,
     "cards_kept": 0,
     "cards_tested": 3,
-    "concepts": 919,
-    "papers": 1873,
-    "reads": 1015
+    "concepts": 927,
+    "papers": 1888,
+    "reads": 1018
   }
 }

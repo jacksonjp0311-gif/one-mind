@@ -1,6 +1,6 @@
 {
-  "ts": "2026-12-30T19:24:31Z",
-  "cycle_id": "20261230T192349Z_995a05",
+  "ts": "2026-12-31T00:34:27Z",
+  "cycle_id": "20261231T003351Z_d61890",
   "lemma_streaks": {
     "revert_streaks": [],
     "oracle_kills_by_theme": {},
@@ -9,8 +9,8 @@
   "trends": {
     "n": 12,
     "aggregate": {
-      "last": 0.8377,
-      "slope": 2.2e-05,
+      "last": 0.8382,
+      "slope": -4.1e-05,
       "min": 0.8377,
       "max": 0.8396
     },
@@ -41,7 +41,7 @@
   },
   "stall": {
     "stalled": false,
-    "aggregate_range": 0.0019,
+    "aggregate_range": 0.0015,
     "novelty_max": 0.6786,
     "window": 6,
     "reason": "moving"
@@ -175,33 +175,33 @@
   },
   "bench_timing": {
     "fft_microbench": {
-      "ratio": 0.954,
+      "ratio": 1.181,
       "drift": false
     },
     "fft_stress_microbench": {
-      "ratio": 0.951,
+      "ratio": 1.158,
       "drift": false
     },
     "autodiff_microbench": {
-      "ratio": 0.916,
-      "drift": false
+      "ratio": 1.567,
+      "drift": true
     },
     "lemma_microbench": {
-      "ratio": 0.907,
+      "ratio": 1.107,
       "drift": false
     },
     "kinematics_microbench": {
-      "ratio": 0.901,
+      "ratio": 1.096,
       "drift": false
     }
   },
   "frontier": {
     "n_targets": 31,
     "verified": {
-      "goldbach_even": 858205891,
+      "goldbach_even": 861405891,
       "collatz_descent": 1036600000,
-      "legendre_square_gap": 5228607,
-      "lehmer_totient": 501400001,
+      "legendre_square_gap": 5244607,
+      "lehmer_totient": 503000001,
       "erdos_straus": 2174855,
       "twin_primes_hl": 1294200000,
       "oeis_A104062_next": 518690000001
@@ -343,6 +343,7 @@
   },
   "signals": [
     "feeds: 5 OEIS sequence(s) cached → candidate cross-checks for authored checks",
+    "bench_timing_drift: autodiff_microbench",
     "instruments: 4 available (sieve.count_pattern, sieve.forecast_and_count, sieve.hl_constant, sieve.hl_predict) → measure, then let the Oracle judge"
   ],
   "note": "Sensors inform priors only; they never accept, enable, authorize or change a gate."
