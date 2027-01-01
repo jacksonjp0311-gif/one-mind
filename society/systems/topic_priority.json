@@ -71,12 +71,12 @@
       "reason": "inbox_gap"
     },
     {
-      "topic": "ai-enabled",
+      "topic": "artifact-first",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
     {
-      "topic": "artifact-first",
+      "topic": "brain-to-text",
       "priority": 1.0,
       "reason": "inbox_gap"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "source": "growth_refresh+findings_coupling",
-  "updated_at": "2026-12-31T22:26:24Z",
-  "updated_cycle": "20261231T222301Z_ef1c42",
+  "updated_at": "2027-01-01T02:45:51Z",
+  "updated_cycle": "20270101T024120Z_b3789b",
   "charter_inform": {
     "hints": 29,
     "inform_only": true,

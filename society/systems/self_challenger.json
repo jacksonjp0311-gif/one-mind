@@ -24,5 +24,5 @@
   "challenger_catches": [],
   "can_approve": false,
   "note": "Observability only: the Challenger can block, never approve; not part of aggregate fitness.",
-  "updated_at": "2026-12-31T22:26:46Z"
+  "updated_at": "2027-01-01T02:46:16Z"
 }
