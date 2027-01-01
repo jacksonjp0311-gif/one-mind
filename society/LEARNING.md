@@ -15,7 +15,7 @@ AGI, not a novel theorem, and not a breakthrough claim.
 - Inconclusive (no signal in either window; not counted against the action): **6**
 - Proposed this snapshot: **12**
 - Waiting on a twin judgment: **0**
-- Hive decision deferred **2** times (`set_knob:direction=up:name=park_cycles:value=12`), waiting on a clean 6-cycle window (same Wilson 700‰ gate).
+- Hive decision deferred **5** times (`set_knob:direction=up:name=park_cycles:value=12`), waiting on a clean 6-cycle window (same Wilson 700‰ gate).
 - Hive shadow picks: resolved 1, correct 0, pending 199, accuracy 0‰
 
 ## Per method card
@@ -59,11 +59,11 @@ AGI, not a novel theorem, and not a breakthrough claim.
 
 ## Reading breadth (knowledge library)
 
-knowledge: 1961 papers across 14/14 fields, 956 concepts, 438 cards formed, 3 tested, 0 kept.
+knowledge: 1976 papers across 14/14 fields, 967 concepts, 443 cards formed, 3 tested, 0 kept.
 
 | Field | Papers | Concepts | Cards formed | Cards tested | Cards kept |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| automated_reasoning | 211 | 33 | 4 | 0 | 0 |
+| automated_reasoning | 217 | 34 | 4 | 0 | 0 |
 | cognitive_science | 33 | 15 | 13 | 1 | 0 |
 | consciousness_self_models | 58 | 42 | 7 | 0 | 0 |
 | learning_theory | 91 | 95 | 4 | 0 | 0 |
@@ -71,8 +71,8 @@ knowledge: 1961 papers across 14/14 fields, 956 concepts, 438 cards formed, 3 te
 | meta_learning | 101 | 74 | 22 | 0 | 0 |
 | multi_agent_systems | 54 | 21 | 6 | 0 | 0 |
 | neural_architecture | 198 | 140 | 24 | 0 | 0 |
-| open_endedness | 192 | 192 | 194 | 0 | 0 |
-| optimization_search | 171 | 186 | 78 | 0 | 0 |
+| open_endedness | 196 | 197 | 198 | 0 | 0 |
+| optimization_search | 176 | 191 | 79 | 0 | 0 |
 | physics_complex_systems | 125 | 41 | 12 | 0 | 0 |
 | recursive_self_improvement | 185 | 11 | 13 | 0 | 0 |
 | self_learning_loops | 116 | 66 | 27 | 2 | 0 |
@@ -80,7 +80,7 @@ knowledge: 1961 papers across 14/14 fields, 956 concepts, 438 cards formed, 3 te
 
 ## Architecture ideas (proposals for a human-built PR; never auto-executed)
 
-- `novelty_archive` — 195 papers (consciousness_self_models, mathematics, neural_architecture, open_endedness, optimization_search, recursive_self_improvement, swarm_collective_intelligence): Keep an archive of behaviourally different claim forms and prefer under-explored ones (novelty/quality-diversity archive).
+- `novelty_archive` — 199 papers (consciousness_self_models, mathematics, neural_architecture, open_endedness, optimization_search, recursive_self_improvement, swarm_collective_intelligence): Keep an archive of behaviourally different claim forms and prefer under-explored ones (novelty/quality-diversity archive).
 - `specialist_routing` — 117 papers (automated_reasoning, meta_learning, neural_architecture, open_endedness, physics_complex_systems, recursive_self_improvement): A gating step that sends each target to a specialist desk (mixture-of-experts style routing).
 - `self_play_challenger` — 58 papers (recursive_self_improvement, self_learning_loops): A challenger role that generates harder variants of solved targets for the solver desks (self-play curriculum).
 - `swarm_topology` — 57 papers (automated_reasoning, consciousness_self_models, multi_agent_systems, neural_architecture, optimization_search, physics_complex_systems, recursive_self_improvement, self_learning_loops, swarm_collective_intelligence): Several improver agents propose over one shared candidate pool and a vote picks one (swarm/consensus topology).
