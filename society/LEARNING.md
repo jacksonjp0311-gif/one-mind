@@ -15,7 +15,7 @@ AGI, not a novel theorem, and not a breakthrough claim.
 - Inconclusive (no signal in either window; not counted against the action): **6**
 - Proposed this snapshot: **12**
 - Waiting on a twin judgment: **0**
-- Hive decision deferred **5** times (`set_knob:direction=up:name=park_cycles:value=12`), waiting on a clean 6-cycle window (same Wilson 700‰ gate).
+- Hive decision deferred **2** times (`set_knob:direction=up:name=park_cycles:value=12`), waiting on a clean 6-cycle window (same Wilson 700‰ gate).
 - Hive shadow picks: resolved 1, correct 0, pending 199, accuracy 0‰
 
 ## Per method card
@@ -59,21 +59,21 @@ AGI, not a novel theorem, and not a breakthrough claim.
 
 ## Reading breadth (knowledge library)
 
-knowledge: 2003 papers across 14/14 fields, 975 concepts, 447 cards formed, 3 tested, 0 kept.
+knowledge: 2014 papers across 14/14 fields, 977 concepts, 447 cards formed, 3 tested, 0 kept.
 
 | Field | Papers | Concepts | Cards formed | Cards tested | Cards kept |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | automated_reasoning | 217 | 34 | 4 | 0 | 0 |
 | cognitive_science | 33 | 15 | 13 | 1 | 0 |
 | consciousness_self_models | 58 | 42 | 7 | 0 | 0 |
-| learning_theory | 91 | 95 | 4 | 0 | 0 |
-| mathematics | 390 | 3 | 1 | 0 | 0 |
+| learning_theory | 93 | 97 | 4 | 0 | 0 |
+| mathematics | 398 | 3 | 1 | 0 | 0 |
 | meta_learning | 101 | 74 | 22 | 0 | 0 |
 | multi_agent_systems | 54 | 21 | 6 | 0 | 0 |
 | neural_architecture | 206 | 144 | 25 | 0 | 0 |
 | open_endedness | 196 | 197 | 198 | 0 | 0 |
 | optimization_search | 176 | 191 | 79 | 0 | 0 |
-| physics_complex_systems | 125 | 41 | 12 | 0 | 0 |
+| physics_complex_systems | 126 | 41 | 12 | 0 | 0 |
 | recursive_self_improvement | 193 | 12 | 14 | 0 | 0 |
 | self_learning_loops | 119 | 67 | 27 | 2 | 0 |
 | swarm_collective_intelligence | 44 | 39 | 35 | 0 | 0 |
